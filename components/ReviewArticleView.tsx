@@ -97,8 +97,8 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
         <div className="container relative z-2">
           <div className="row justify-content-center">
             <div className="col-lg-10">
-              <h1 className="wow fadeInUp">{review.headline}</h1>
-              <ul className="crumb wow fadeInDown">
+              <h1>{review.headline}</h1>
+              <ul className="crumb">
                 <li><Link href="/">Home</Link></li>
                 <li><Link href="/reviews">Dental Reviews</Link></li>
                 <li className="active">{review.productName}</li>
@@ -126,8 +126,8 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                       Reviewed by{' '}
                       <Link href="/about" className="id-color">Dr. Jeinner Guerra</Link>
                     </div>
-                    <div className="fs-13 text-muted mt-1">
-                      Updated {review.updatedDate}
+                    <div className="fs-12 text-muted mt-1 text-nowrap">
+                      Updated Jan 2027
                     </div>
                   </div>
                 </div>
