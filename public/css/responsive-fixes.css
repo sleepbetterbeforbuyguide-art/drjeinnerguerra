@@ -79,6 +79,78 @@ header.header-mobile:not(.header-light).smaller {
   display: none !important;
 }
 
+/* Guarantee visible buttons across all light & dark sections on desktop and mobile */
+.btn-main,
+a.btn-main,
+a.btn-main:visited,
+button.btn-main {
+  background: #4a7cd2 !important;
+  color: #ffffff !important;
+  border: 2px solid #4a7cd2 !important;
+  opacity: 1 !important;
+}
+
+.btn-main:hover,
+.btn-main:focus,
+a.btn-main:hover,
+a.btn-main:focus {
+  background: #3563b8 !important;
+  color: #ffffff !important;
+  border-color: #3563b8 !important;
+}
+
+.btn-main.btn-line,
+a.btn-main.btn-line,
+a.btn-main.btn-line:visited,
+button.btn-main.btn-line {
+  background: #ffffff !important;
+  color: #10244b !important;
+  border: 2px solid #4a7cd2 !important;
+}
+
+.btn-main.btn-line:hover,
+.btn-main.btn-line:focus,
+a.btn-main.btn-line:hover,
+a.btn-main.btn-line:focus,
+button.btn-main.btn-line:hover,
+button.btn-main.btn-line:focus {
+  background: #4a7cd2 !important;
+  color: #ffffff !important;
+  border-color: #4a7cd2 !important;
+}
+
+.text-light .btn-main.btn-line,
+.bg-dark .btn-main.btn-line,
+.section-dark .btn-main.btn-line,
+.bg-color .btn-main.btn-line,
+header:not(.header-light):not(.smaller) .btn-main.btn-line {
+  background: rgba(255, 255, 255, 0.08) !important;
+  color: #ffffff !important;
+  border: 2px solid rgba(255, 255, 255, 0.85) !important;
+}
+
+.text-light .btn-main.btn-line:hover,
+.bg-dark .btn-main.btn-line:hover,
+.section-dark .btn-main.btn-line:hover,
+.bg-color .btn-main.btn-line:hover,
+header:not(.header-light):not(.smaller) .btn-main.btn-line:hover {
+  background: #ffffff !important;
+  color: #10244b !important;
+  border-color: #ffffff !important;
+}
+
+/* Prevent fx-slide from hiding button text before/without JS data-hover */
+a.btn-main.fx-slide span,
+a.btn-main.fx-slide:hover span,
+a.btn-main.fx-slide:focus span {
+  transform: none !important;
+  opacity: 1 !important;
+}
+
+a.btn-main.fx-slide:before {
+  display: none !important;
+}
+
 /* Override Dentia template bug where .d-flex sets white-space: nowrap globally */
 .d-flex {
   white-space: normal !important;
