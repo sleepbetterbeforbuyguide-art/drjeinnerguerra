@@ -62,6 +62,7 @@ export default function Header({
                       <li><Link href="/faq">FAQ</Link></li>
                     </ul>
                   </li>
+                  <li><Link className="menu-item" href="/reviews">Reviews</Link></li>
                   <li><Link className="menu-item" href="/blog">Blog</Link></li>
                   <li><Link className="menu-item" href="/contact">Contact</Link></li>
                 </ul>

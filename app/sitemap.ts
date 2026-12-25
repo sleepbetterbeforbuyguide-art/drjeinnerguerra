@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { blogPosts } from '@/lib/blogPosts';
+import { dentalReviews } from '@/lib/reviews';
 import { siteConfig } from '@/lib/siteConfig';
 
 export const dynamic = 'force-static';
@@ -16,6 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/services/orthodontics/',
     '/services/preventive-dentistry/',
     '/materials/',
+    '/reviews/',
     '/courses/',
     '/gallery/',
     '/faq/',
@@ -40,5 +42,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.75,
   }));
 
-  return [...pageEntries, ...blogEntries];
+  const reviewEntries: MetadataRoute.Sitemap = dentalReviews.map((review) => ({
+    url: `${siteConfig.domain}/reviews/${review.slug}/`,
+    lastModified: now,
+    changeFrequency: 'monthly',
+    priority: 0.8,
+  }));
+
+  return [...pageEntries, ...reviewEntries, ...blogEntries];
 }
