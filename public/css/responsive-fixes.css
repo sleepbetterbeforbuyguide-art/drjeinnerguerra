@@ -12,7 +12,8 @@
 
 /* Guarantee crisp header/logo contrast across top & scrolled states on desktop and mobile */
 header.smaller.header-light,
-header.smaller.scroll-light.header-light {
+header.smaller.scroll-light.header-light,
+header.smaller.scroll-light:not(.header-mobile) {
   background: #ffffff !important;
   box-shadow: 0 2px 18px rgba(16, 36, 75, 0.08);
 }
