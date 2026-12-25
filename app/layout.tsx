@@ -109,7 +109,7 @@ const clinicJsonLd = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.domain),
   title: {
-    default: "Dr. Jeinner Guerra — Cosmetic Dentistry, Porcelain Veneers & Smile Design",
+    default: "Dr. Jeinner Guerra | Porcelain Veneers & Smile Design",
     template: "%s | Dr. Jeinner Guerra",
   },
   description: siteConfig.description,
@@ -138,7 +138,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Dr. Jeinner Guerra — Cosmetic Dentistry & Smile Design",
+    title: "Dr. Jeinner Guerra | Porcelain Veneers & Smile Design",
     description: siteConfig.description,
     url: `${siteConfig.domain}/`,
     siteName: siteConfig.brandName,
@@ -155,7 +155,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Dr. Jeinner Guerra — Cosmetic Dentistry & Smile Design",
+    title: "Dr. Jeinner Guerra | Porcelain Veneers & Smile Design",
     description: siteConfig.description,
     images: [`${siteConfig.domain}/images/og-clinic.jpg`],
   },

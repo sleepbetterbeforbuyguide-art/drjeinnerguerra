@@ -15,5 +15,5 @@ export const siteConfig = {
   hours: 'Mon - Sat 08:00 - 19:00',
   languages: 'English & Español',
   description:
-    'Dr. Jeinner Guerra (@odjeinnerguerra) specializes in ultra-thin porcelain veneers (lentes cerámicos), Digital Smile Design, and oral rehabilitation for patients in the USA and worldwide.',
+    'Porcelain veneers, Digital Smile Design & oral rehabilitation by Dr. Jeinner Guerra. Bilingual cosmetic dental care for USA and international patients.',
 };

@@ -2,10 +2,11 @@ import Link from 'next/link';
 import JsonLd from '@/components/JsonLd';
 import { siteConfig } from '@/lib/siteConfig';
 import { blogPosts } from '@/lib/blogPosts';
-import { buildPageMetadata } from '@/lib/seo';
+import { buildBreadcrumbSchema, buildPageMetadata } from '@/lib/seo';
 
 export const metadata = buildPageMetadata({
-  title: 'Dr. Jeinner Guerra — Cosmetic Dentistry, Porcelain Veneers & Smile Design',
+  title: 'Dr. Jeinner Guerra | Porcelain Veneers & Smile Design',
+  absoluteTitle: true,
   description: siteConfig.description,
   path: '/',
   keywords: [
@@ -56,6 +57,7 @@ export default function Home() {
   return (
     <>
       <JsonLd data={homeHowToSchema} />
+      <JsonLd data={buildBreadcrumbSchema([{ name: 'Home', path: '/' }])} />
       <section id="section-intro" className="text-light no-top no-bottom relative overflow-hidden">
         <div className="relative">
           <div className="abs abs-centered w-100 z-2">
@@ -78,6 +80,8 @@ export default function Home() {
                   <div className="swiper-inner relative overflow-hidden">
                     <img
                       src="/images/slider/1.jpg"
+                      width={1440}
+                      height={960}
                       alt="Dr. Jeinner Guerra — Porcelain Veneers and Digital Smile Design"
                       fetchPriority="high"
                       decoding="sync"
@@ -144,7 +148,7 @@ export default function Home() {
                   <div className="row g-4">
                     <div className="col-lg-12">
                       <div className=" rounded-1 overflow-hidden wow zoomIn">
-                        <img src="/images/misc/p1.webp" loading="lazy" decoding="async" className="w-100 wow scaleIn" alt="Dental Consultation at Dr. Jeinner Guerra Studio" />
+                        <img src="/images/misc/p1.webp" width={580} height={783} decoding="async" className="w-100 wow scaleIn" style={{ height: 'auto' }} alt="Dental Consultation at Dr. Jeinner Guerra Studio" />
                       </div>
                     </div>
                   </div>
@@ -154,7 +158,7 @@ export default function Home() {
                     <div className="spacer-single sm-hide"></div>
                     <div className="col-lg-12">
                       <div className=" rounded-1 overflow-hidden wow zoomIn" data-wow-delay=".3s">
-                        <img src="/images/misc/p2.webp" loading="lazy" decoding="async" className="w-100 wow scaleIn" alt="Comfortable Patient Care" data-wow-delay=".3s" />
+                        <img src="/images/misc/p2.webp" width={580} height={783} decoding="async" className="w-100 wow scaleIn" style={{ height: 'auto' }} alt="Comfortable Patient Care" data-wow-delay=".3s" />
                       </div>
                     </div>
                   </div>
@@ -318,16 +322,16 @@ export default function Home() {
               <div className="row g-4 align-items-center">
                 <div className="col-6 text-end">
                   <div className="w-80 rounded-1 overflow-hidden mb-25 wow zoomIn d-inline-block">
-                    <img src="/images/editorial/veneers-craft.jpg" loading="lazy" decoding="async" className="w-100 wow scaleIn" style={{ aspectRatio: '4 / 3', objectFit: 'cover' }} alt="Porcelain Veneers and Shade Guide" />
+                    <img src="/images/editorial/veneers-craft.jpg" width={760} height={428} decoding="async" className="w-100 wow scaleIn" style={{ aspectRatio: '4 / 3', height: 'auto', objectFit: 'cover' }} alt="Porcelain Veneers and Shade Guide" />
                   </div>
                   <div className="w-100 rounded-1 overflow-hidden mb-25 wow zoomIn d-inline-block">
-                    <img src="/images/editorial/digital-smile-3d.jpg" loading="lazy" decoding="async" className="w-100 wow scaleIn" style={{ aspectRatio: '4 / 3', objectFit: 'cover' }} alt="3D Digital Smile Design Studio" />
+                    <img src="/images/editorial/digital-smile-3d.jpg" width={760} height={428} decoding="async" className="w-100 wow scaleIn" style={{ aspectRatio: '4 / 3', height: 'auto', objectFit: 'cover' }} alt="3D Digital Smile Design Studio" />
                   </div>
                 </div>
 
                 <div className="col-6">
                   <div className="w-100 rounded-1 overflow-hidden mb-25 wow zoomIn d-inline-block">
-                    <img src="/images/editorial/smile-lifestyle.jpg" loading="lazy" decoding="async" className="w-100 wow scaleIn" style={{ aspectRatio: '4 / 5', objectFit: 'cover', objectPosition: 'center top' }} alt="Natural Confident Smile Design Result" />
+                    <img src="/images/editorial/smile-lifestyle.jpg" width={760} height={428} decoding="async" className="w-100 wow scaleIn" style={{ aspectRatio: '4 / 5', height: 'auto', objectFit: 'cover', objectPosition: 'center top' }} alt="Natural Confident Smile Design Result" />
                   </div>
                 </div>
               </div>
@@ -416,7 +420,8 @@ export default function Home() {
                     <span className="visually-hidden">{post.title}</span>
                     <img
                       src={post.image}
-                      loading="lazy"
+                      width={760}
+                      height={428}
                       decoding="async"
                       className="w-100"
                       style={{ height: '210px', objectFit: 'cover' }}
