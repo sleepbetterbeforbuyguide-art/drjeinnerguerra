@@ -173,7 +173,7 @@ export default function RootLayout({
         <link href="/css/swiper.css" rel="stylesheet" type="text/css" />
         <link href="/css/style.css?v=2027" rel="stylesheet" type="text/css" />
         <link id="colors" href="/css/colors/scheme-01.css" rel="stylesheet" type="text/css" />
-        <link href="/css/responsive-fixes.css?v=2027b" rel="stylesheet" type="text/css" />
+        <link href="/css/responsive-fixes.css?v=2027c" rel="stylesheet" type="text/css" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(clinicJsonLd) }}

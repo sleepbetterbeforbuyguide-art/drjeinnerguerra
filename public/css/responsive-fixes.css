@@ -96,6 +96,17 @@ video {
 }
 
 @media (max-width: 991.98px) {
+  h1 {
+    font-size: clamp(1.75rem, 6vw, 2.65rem) !important;
+    line-height: 1.22 !important;
+  }
+
+  #subheader h1 {
+    font-size: clamp(1.65rem, 5.5vw, 2.4rem) !important;
+    line-height: 1.25 !important;
+    margin-bottom: 12px !important;
+  }
+
   .mh-800 {
     min-height: 540px !important;
   }
