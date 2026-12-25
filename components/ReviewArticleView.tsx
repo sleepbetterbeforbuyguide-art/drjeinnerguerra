@@ -165,9 +165,6 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                       >
                         <span>Visit Official {review.productName} Site</span>
                       </a>
-                      <Link href="/booking" className="btn-main btn-line">
-                        <span>Ask a Dentist First</span>
-                      </Link>
                     </div>
                   </div>
                 </div>
