@@ -34,6 +34,14 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        <meta name="google-site-verification" content="9EFcB0dtXdA8TNnLRBYviT7gwfQQjOF30Z6B0jyf41s" />
+        <meta name="msvalidate.01" content="DE99200810174477BF8CEFB4BAE4C3E5" />
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PS3Q8TJS"></script>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag('js', new Date());`,
+          }}
+        />
         <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
         <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
         <link rel="shortcut icon" href="/favicon.ico" />
