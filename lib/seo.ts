@@ -35,9 +35,20 @@ export function buildPageMetadata({
     title: absoluteTitle ? { absolute: title } : title,
     description,
     keywords,
+    authors: [{ name: 'Dr. Jeinner Guerra', url: `${siteConfig.domain}/about/` }],
+    creator: 'Dr. Jeinner Guerra',
+    publisher: siteConfig.brandName,
     alternates: {
       canonical: canonicalUrl,
     },
+    ...(type === 'article'
+      ? {
+          other: {
+            'article:publisher': `${siteConfig.domain}/`,
+            'article:author': 'Dr. Jeinner Guerra',
+          },
+        }
+      : {}),
     openGraph: {
       title,
       description,
@@ -50,6 +61,30 @@ export function buildPageMetadata({
       card: 'summary_large_image',
       title,
       description,
+    },
+  };
+}
+
+export function buildPublisherSchema() {
+  return {
+    '@type': 'Organization',
+    '@id': `${siteConfig.domain}/#clinic`,
+    name: siteConfig.brandName,
+    url: `${siteConfig.domain}/`,
+    logo: {
+      '@type': 'ImageObject',
+      url: `${siteConfig.domain}/images/brand-logo-dark.png`,
+    },
+    email: siteConfig.email,
+    telephone: siteConfig.phone,
+    sameAs: [siteConfig.instagramUrl],
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress:
+        'Centro empresarial Las Americas III, Cl. 77 #59-35, Nte. Centro Historico',
+      addressLocality: 'Barranquilla',
+      addressRegion: 'Atlántico',
+      addressCountry: 'CO',
     },
   };
 }

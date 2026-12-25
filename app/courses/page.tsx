@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import JsonLd from '@/components/JsonLd';
 import { siteConfig } from '@/lib/siteConfig';
-import { buildBreadcrumbSchema, buildPageMetadata } from '@/lib/seo';
+import { buildBreadcrumbSchema, buildPageMetadata, buildPublisherSchema } from '@/lib/seo';
 
 export const metadata = buildPageMetadata({
   title: 'Dental Veneers Training & Clinical Courses — Dr. Jeinner Guerra',
@@ -24,9 +24,11 @@ const courseJsonLd = {
     'Hands-on continuing dental education covering minimally invasive preparation, Digital Smile Design mock-up workflows, rubber-dam adhesive cementation, and dental photography.',
   provider: {
     '@type': 'Person',
+    '@id': `${siteConfig.domain}/#doctor`,
     name: 'Dr. Jeinner Guerra',
     sameAs: siteConfig.instagramUrl,
   },
+  publisher: buildPublisherSchema(),
   inLanguage: ['es', 'en'],
   url: `${siteConfig.domain}/courses/`,
 };

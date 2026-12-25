@@ -2,7 +2,7 @@ import Link from 'next/link';
 import JsonLd from '@/components/JsonLd';
 import { blogPosts, type BlogPost } from '@/lib/blogPosts';
 import { siteConfig } from '@/lib/siteConfig';
-import { buildBreadcrumbSchema } from '@/lib/seo';
+import { buildBreadcrumbSchema, buildPublisherSchema } from '@/lib/seo';
 
 export default function BlogArticleView({ post }: { post: BlogPost }) {
   const otherPosts = blogPosts.filter((p) => p.slug !== post.slug).slice(0, 4);
@@ -17,14 +17,11 @@ export default function BlogArticleView({ post }: { post: BlogPost }) {
     mainEntityOfPage: `${siteConfig.domain}/blog/${post.slug}/`,
     author: {
       '@type': 'Person',
+      '@id': `${siteConfig.domain}/#doctor`,
       name: 'Dr. Jeinner Guerra',
       url: `${siteConfig.domain}/about/`,
     },
-    publisher: {
-      '@type': 'Organization',
-      name: siteConfig.brandName,
-      url: `${siteConfig.domain}/`,
-    },
+    publisher: buildPublisherSchema(),
     datePublished: post.dateFull,
     dateModified: post.dateFull,
   };

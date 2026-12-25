@@ -45,6 +45,11 @@ const clinicJsonLd = {
       "@id": `${siteConfig.domain}/#clinic`,
       name: siteConfig.brandName,
       url: `${siteConfig.domain}/`,
+      logo: {
+        "@type": "ImageObject",
+        url: `${siteConfig.domain}/images/brand-logo-dark.png`,
+      },
+      image: `${siteConfig.domain}/images/brand-logo-dark.png`,
       description: siteConfig.description,
       telephone: siteConfig.phone,
       email: siteConfig.email,
@@ -120,6 +125,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Dr. Jeinner Guerra", url: `${siteConfig.domain}/about/` }],
   creator: "Dr. Jeinner Guerra",
+  publisher: siteConfig.brandName,
   robots: {
     index: true,
     follow: true,
@@ -167,6 +173,7 @@ export default function RootLayout({
         <link rel="shortcut icon" href="/favicon.ico" />
         <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
         <meta name="apple-mobile-web-app-title" content="Dr. Jeinner Guerra" />
+        <link rel="publisher" href={`${siteConfig.domain}/`} />
         <link rel="manifest" href="/site.webmanifest" />
         <link href="/css/bootstrap.min.css" rel="stylesheet" type="text/css" id="bootstrap" />
         <link href="/css/plugins.css" rel="stylesheet" type="text/css" />

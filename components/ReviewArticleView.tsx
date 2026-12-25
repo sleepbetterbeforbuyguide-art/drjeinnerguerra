@@ -3,7 +3,7 @@ import JsonLd from '@/components/JsonLd';
 import ReviewFaqAccordion from '@/components/ReviewFaqAccordion';
 import { blogPosts } from '@/lib/blogPosts';
 import type { DentalReview } from '@/lib/reviews';
-import { buildBreadcrumbSchema } from '@/lib/seo';
+import { buildBreadcrumbSchema, buildPublisherSchema } from '@/lib/seo';
 import { siteConfig } from '@/lib/siteConfig';
 
 export default function ReviewArticleView({ review }: { review: DentalReview }) {
@@ -23,6 +23,8 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
     { id: 'faq', label: `${review.productName} FAQ` },
   ];
 
+  const publisherSchema = buildPublisherSchema();
+
   const reviewJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Product',
@@ -40,7 +42,7 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
       '@type': 'Review',
       name: review.headline,
       reviewBody: review.summary,
-      datePublished: '2027-01-15',
+      datePublished: '2026-12-25',
       reviewRating: {
         '@type': 'Rating',
         ratingValue: review.overallScore.toFixed(1),
@@ -49,14 +51,11 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
       },
       author: {
         '@type': 'Person',
+        '@id': `${siteConfig.domain}/#doctor`,
         name: 'Dr. Jeinner Guerra',
         url: `${siteConfig.domain}/about/`,
       },
-      publisher: {
-        '@type': 'Organization',
-        name: siteConfig.brandName,
-        url: `${siteConfig.domain}/`,
-      },
+      publisher: publisherSchema,
       positiveNotes: {
         '@type': 'ItemList',
         itemListElement: review.pros.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p })),
@@ -66,6 +65,25 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
         itemListElement: review.cons.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c })),
       },
     },
+  };
+
+  const articleSchemaJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: review.headline,
+    description: review.metaDescription,
+    keywords: review.keywords.join(', '),
+    inLanguage: 'en-US',
+    mainEntityOfPage: `${siteConfig.domain}/reviews/${review.slug}/`,
+    datePublished: '2026-12-25',
+    dateModified: '2026-12-26',
+    author: {
+      '@type': 'Person',
+      '@id': `${siteConfig.domain}/#doctor`,
+      name: 'Dr. Jeinner Guerra',
+      url: `${siteConfig.domain}/about/`,
+    },
+    publisher: publisherSchema,
   };
 
   const faqJsonLd = {
@@ -84,6 +102,7 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
   return (
     <>
       <JsonLd data={reviewJsonLd} />
+      <JsonLd data={articleSchemaJsonLd} />
       <JsonLd data={faqJsonLd} />
       <JsonLd
         data={buildBreadcrumbSchema([
