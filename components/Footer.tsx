@@ -31,6 +31,8 @@ export default function Footer() {
                   <ul>
                     <li><Link href="/">Home</Link></li>
                     <li><Link href="/dentists">Dr. Guerra &amp; Team</Link></li>
+                    <li><Link href="/materials">Ceramic Materials &amp; Lab</Link></li>
+                    <li><Link href="/courses">Dental Courses</Link></li>
                     <li><Link href="/gallery">Smile Gallery</Link></li>
                     <li><Link href="/about">About Us</Link></li>
                     <li><Link href="/testimonials">Testimonials</Link></li>

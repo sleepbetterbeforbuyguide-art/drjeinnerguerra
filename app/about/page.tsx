@@ -86,7 +86,7 @@ export default function About() {
                     <h3 className="mb-1">Dr. Jeinner Guerra</h3>
                     <p className="fw-600 mb-3">Cosmetic Dentistry, Porcelain Veneers (Lentes Cerámicos) &amp; Oral Rehabilitation</p>
                     <p className="mb-3">
-                      Practicing at Centro Empresarial Las Américas III in Barranquilla, Colombia and serving as an international veneer faculty instructor at Biodentium Academy, Dr. Jeinner Guerra leads a bilingual team welcoming patients from across the USA and worldwide.
+                      Practicing at Centro Empresarial Las Américas III in Barranquilla, Colombia with his in-house ceramic laboratory (<strong>Porcelainveneers LAB S.A.S.</strong>) and collaborating internationally in Madrid, Spain—including faculty instruction at Biodentium Academy—Dr. Jeinner Guerra leads a bilingual team welcoming patients from across the USA and worldwide.
                     </p>
                     <Link href="/dentists" className="btn-main me-2"><span>Full Profile</span></Link>
                     <Link href="/booking" className="btn-main btn-line"><span>Book Consultation</span></Link>

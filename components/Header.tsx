@@ -45,6 +45,7 @@ export default function Header({
                     <ul>
                       <li><Link href="/services/cosmetic-dentistry">Porcelain Veneers &amp; Cosmetic</Link></li>
                       <li><Link href="/services/restorative-dentistry">Oral Rehabilitation</Link></li>
+                      <li><Link href="/materials">E.max &amp; Zirconia Lab</Link></li>
                       <li><Link href="/services/general-dentistry">General Dentistry</Link></li>
                       <li><Link href="/services/orthodontics">Orthodontics &amp; Alignment</Link></li>
                       <li><Link href="/services/preventive-dentistry">Preventive Dentistry</Link></li>
@@ -57,6 +58,7 @@ export default function Header({
                     <Link className="menu-item" href="/about">About</Link>
                     <ul>
                       <li><Link href="/about">About Dr. Guerra</Link></li>
+                      <li><Link href="/courses">Dental Courses</Link></li>
                       <li><Link href="/gallery">Smile Gallery</Link></li>
                       <li><Link href="/testimonials">Testimonials</Link></li>
                       <li><Link href="/faq">FAQ</Link></li>
