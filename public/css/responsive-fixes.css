@@ -6,6 +6,42 @@
 :root {
   --body-font: var(--font-inter), "Inter", Helvetica, Arial, sans-serif;
   --heading-font: var(--font-urbanist), "Urbanist", Helvetica, Arial, sans-serif;
+  --logo-width: 210px;
+  --logo-footer-width: 220px;
+}
+
+/* Guarantee crisp header/logo contrast across top & scrolled states on desktop and mobile */
+header.smaller.header-light,
+header.smaller.scroll-light.header-light {
+  background: #ffffff !important;
+  box-shadow: 0 2px 18px rgba(16, 36, 75, 0.08);
+}
+
+header.header-mobile.header-light,
+header.header-mobile.header-light.smaller {
+  background: #ffffff !important;
+  box-shadow: 0 2px 14px rgba(16, 36, 75, 0.08);
+}
+
+header.header-mobile:not(.header-light),
+header.header-mobile:not(.header-light).smaller {
+  background: #10244b !important;
+}
+
+@media (min-width: 993px) {
+  header.header-light:not(.smaller) .logo-main {
+    display: inline-block !important;
+  }
+  header.header-light:not(.smaller) .logo-scroll,
+  header.header-light:not(.smaller) .logo-2 {
+    display: none !important;
+  }
+  header.header-light.smaller .logo-main {
+    display: none !important;
+  }
+  header.header-light.smaller .logo-scroll {
+    display: inline-block !important;
+  }
 }
 
 /* Eliminate preloader LCP delay completely */
