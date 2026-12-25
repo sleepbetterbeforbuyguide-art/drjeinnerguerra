@@ -195,19 +195,45 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                 </div>
               </div>
 
-              {/* Editorial Deep Dive Part 1 (Why People Read ProDentim Reviews) */}
+              {/* Editorial Deep Dive Part 1 */}
               {review.editorialIntroSections.slice(0, 2).map((sec) => (
                 <div key={sec.id} id={sec.id} className="mb-5">
                   <h2 className="mb-3">{sec.heading}</h2>
                   {sec.paragraphs.map((p, idx) => (
-                    <p key={idx} className="mb-3">{p}</p>
+                    <p key={idx} className="mb-3" style={{ lineHeight: 1.7 }}>{p}</p>
                   ))}
+                  {sec.highlightStat && (
+                    <div className="bg-color-op-1 p-4 rounded-1 mb-3 border-start border-4 border-primary">
+                      <span className="badge bg-color text-white px-2 py-1 mb-2">{sec.highlightStat.badge}</span>
+                      <div className="fs-22 fw-bold text-dark mb-1">{sec.highlightStat.stat}</div>
+                      <p className="mb-0 fs-14">{sec.highlightStat.detail}</p>
+                    </div>
+                  )}
+                  {sec.cards && sec.cards.length > 0 && (
+                    <div className="row g-3 mb-3">
+                      {sec.cards.map((card) => (
+                        <div key={card.title} className={sec.cards && sec.cards.length % 3 === 0 ? 'col-md-4' : 'col-md-6'}>
+                          <div className="bg-light p-3 p-md-4 rounded-1 h-100 border">
+                            {card.tag && <div className="fs-12 fw-bold id-color mb-1">{card.tag}</div>}
+                            <h4 className="fs-17 mb-2">{card.title}</h4>
+                            <p className="fs-14 mb-0">{card.detail}</p>
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  )}
                   {sec.bullets && (
-                    <ul className="ul-check mb-0">
+                    <ul className="ul-check mb-3">
                       {sec.bullets.map((b) => (
                         <li key={b} className="mb-2">{b}</li>
                       ))}
                     </ul>
+                  )}
+                  {sec.callout && (
+                    <div className="bg-light p-4 rounded-1 border-start border-4 border-primary">
+                      <div className="fw-bold text-dark mb-1">{sec.callout.title}</div>
+                      <p className="mb-0 fs-15">{sec.callout.text}</p>
+                    </div>
                   )}
                 </div>
               ))}
@@ -231,13 +257,32 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                 </div>
               </div>
 
-              {/* Editorial Deep Dive Part 2 (What Is ProDentim & How It Works) */}
+              {/* Editorial Deep Dive Part 2 */}
               {review.editorialIntroSections.slice(2).map((sec) => (
                 <div key={sec.id} id={sec.id} className="mb-5">
                   <h2 className="mb-3">{sec.heading}</h2>
                   {sec.paragraphs.map((p, idx) => (
-                    <p key={idx} className="mb-3">{p}</p>
+                    <p key={idx} className="mb-3" style={{ lineHeight: 1.7 }}>{p}</p>
                   ))}
+                  {sec.cards && sec.cards.length > 0 && (
+                    <div className="row g-3 mb-3">
+                      {sec.cards.map((card) => (
+                        <div key={card.title} className="col-md-4">
+                          <div className="bg-light p-3 p-md-4 rounded-1 h-100 border">
+                            {card.tag && <div className="fs-12 fw-bold id-color mb-1">{card.tag}</div>}
+                            <h4 className="fs-17 mb-2">{card.title}</h4>
+                            <p className="fs-14 mb-0">{card.detail}</p>
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                  {sec.callout && (
+                    <div className="bg-color-op-1 p-4 rounded-1 border-start border-4 border-primary">
+                      <div className="fw-bold text-dark mb-1">{sec.callout.title}</div>
+                      <p className="mb-0 fs-15">{sec.callout.text}</p>
+                    </div>
+                  )}
                 </div>
               ))}
 
@@ -439,9 +484,32 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                   </div>
                 )}
 
-                <h3 className="fs-22 mb-2">Is {review.productName} Worth the Money? Daily Cost Breakdown</h3>
+                <h3 className="fs-22 mb-3">Is {review.productName} Worth the Money? Daily Cost Snapshot</h3>
+                <div className="row g-3 mb-3 text-center">
+                  <div className="col-md-4">
+                    <div className="bg-light p-3 rounded-1 border h-100">
+                      <div className="fs-12 fw-bold text-muted">2-Bottle Starter</div>
+                      <div className="fs-24 fw-bold text-dark my-1">$2.80 / day</div>
+                      <div className="fs-13 text-muted">Includes $9.99 US shipping · 60-day trial window</div>
+                    </div>
+                  </div>
+                  <div className="col-md-4">
+                    <div className="bg-color-op-1 p-3 rounded-1 border border-primary h-100">
+                      <div className="fs-12 fw-bold id-color">3-Bottle Most Popular</div>
+                      <div className="fs-24 fw-bold text-dark my-1">$2.30 / day</div>
+                      <div className="fs-13 text-muted">Free US shipping + 2 free bonus e-books</div>
+                    </div>
+                  </div>
+                  <div className="col-md-4">
+                    <div className="bg-light p-3 rounded-1 border h-100">
+                      <div className="fs-12 fw-bold text-muted">6-Bottle Best Value</div>
+                      <div className="fs-24 fw-bold text-dark my-1">$1.63 / day</div>
+                      <div className="fs-13 text-muted">Lowest daily rate + all 3 free digital guides</div>
+                    </div>
+                  </div>
+                </div>
                 {review.valueAnalysisParagraphs.map((p, idx) => (
-                  <p key={idx} className="mb-3">{p}</p>
+                  <p key={idx} className="mb-3" style={{ lineHeight: 1.7 }}>{p}</p>
                 ))}
 
                 <div className="bg-color-op-1 p-4 rounded-1">
@@ -521,8 +589,21 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                   <div key={sec.id} className="mb-4">
                     <h3 className="fs-22 mb-2">{sec.heading}</h3>
                     {sec.paragraphs.map((p, idx) => (
-                      <p key={idx} className="mb-3">{p}</p>
+                      <p key={idx} className="mb-3" style={{ lineHeight: 1.7 }}>{p}</p>
                     ))}
+                    {sec.cards && sec.cards.length > 0 && (
+                      <div className="row g-3 mb-2">
+                        {sec.cards.map((card) => (
+                          <div key={card.title} className="col-md-4">
+                            <div className="bg-color-op-1 p-3 p-md-4 rounded-1 h-100">
+                              {card.tag && <div className="fs-12 fw-bold id-color mb-1">{card.tag}</div>}
+                              <h4 className="fs-17 mb-2">{card.title}</h4>
+                              <p className="fs-14 mb-0">{card.detail}</p>
+                            </div>
+                          </div>
+                        ))}
+                      </div>
+                    )}
                     {sec.bullets && (
                       <ul className="ul-check mb-0">
                         {sec.bullets.map((b) => (

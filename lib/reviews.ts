@@ -50,6 +50,20 @@ export interface ReviewLongSection {
   id: string;
   heading: string;
   paragraphs: string[];
+  highlightStat?: {
+    badge: string;
+    stat: string;
+    detail: string;
+  };
+  cards?: Array<{
+    title: string;
+    tag?: string;
+    detail: string;
+  }>;
+  callout?: {
+    title: string;
+    text: string;
+  };
   bullets?: string[];
 }
 
@@ -227,46 +241,129 @@ export const dentalReviews: DentalReview[] = [
         id: 'why-readers-search',
         heading: 'Why So Many US Adults Are Searching for Honest ProDentim Reviews',
         paragraphs: [
-          'Most of us grew up hearing the exact same advice at every checkup: brush twice a day, floss before bed, and you are covered. For basic cavity prevention, that rule is timeless. Yet in clinical practice, Dr. Jeinner Guerra routinely hears the same frustration from careful, diligent brushers across the United States. Even when people never skip a night of brushing, many still wake up with stale morning breath, notice subtle redness along the gumline, or feel like harsh drugstore mouthwashes only mask odor for thirty minutes before dry mouth sets in.',
-          'That exact everyday gap explains why ProDentim reviews have exploded in popularity over the past few years. Rather than trying to sterilize the entire mouth with high-alcohol rinses that wipe out helpful and harmful microbes indiscriminately, ProDentim approaches oral care through microbiome balance. Your mouth hosts hundreds of microbial species living in complex communities on enamel surfaces, gingival crevices, and the back of the tongue. Most of those resident bacteria are completely harmless, and many actively defend your tissues by keeping opportunistic odor-producing microbes in check.',
-          'When frequent snacking, hidden dry mouth from everyday medications, high stress, smoking, or small missed spaces between molars tip that ecosystem off balance, tougher anaerobic bacteria gain the upper hand. Plaque matures faster, delicate gum tissue becomes reactive, and volatile sulfur compounds become noticeable on your breath. Looking closely at real ProDentim reviews, the biggest appeal is clear: people want an easy, pleasant daily habit that works with oral biology instead of declaring chemical war on every microbe in sight.',
-          'Population data underscores why everyday gingival awareness matters so much in the United States. According to the Centers for Disease Control and Prevention (CDC), roughly 4 in 10 US adults aged 30 and older—about 42 percent—live with some degree of periodontitis, climbing above 60 percent in adults over 65. Advanced periodontitis always demands in-office clinical care because no supplement can rebuild lost jawbone on its own. Still, supporting healthy soft tissues early alongside disciplined home hygiene and professional cleanings gives patients a far stronger foundation.',
-          'Having personally researched ProDentim and recommended it to appropriate dental patients looking for an oral probiotic boost, Dr. Guerra’s clinical perspective is grounded in what actually happens in the chair. Patients who pair a ProDentim tablet with solid brushing, tongue care, and consistent hygiene visits frequently share encouraging feedback—less morning dry-mouth taste, calmer day-to-day breath, and a cleaner mouthfeel that makes sticking to good habits easier.',
+          'Most of us heard the exact same rule at every checkup: brush twice a day and floss before bed. Yet in clinical practice, Dr. Jeinner Guerra routinely hears the same frustration from careful brushers across the United States.',
+          'Even people who never skip a night still wake up with stale morning breath or notice mild redness along the gumline. Harsh alcohol mouthwashes often mask odor briefly before leaving the mouth even drier.',
+          'That gap explains why ProDentim reviews have surged across the US. Instead of nuking every bacterium in sight, ProDentim supports balanced oral flora across your teeth, gums, and tongue—helping beneficial microbes outnumber odor-causing bacteria naturally.',
         ],
+        highlightStat: {
+          badge: 'CDC US Oral Health Data',
+          stat: '42% of US Adults (Age 30+)',
+          detail:
+            'Roughly 4 in 10 American adults age 30+ show some degree of periodontitis, climbing above 60% after age 65. Supporting daily gum ecology early alongside regular dental cleanings helps protect healthy tissue.',
+        },
+        callout: {
+          title: 'Clinical Perspective From Dr. Jeinner Guerra',
+          text: 'Having personally researched ProDentim and recommended it to appropriate dental patients looking for an oral probiotic boost, our chairside observations match top ProDentim reviews: patients pairing ProDentim with consistent brushing and tongue care report fresher morning breath and calmer day-to-day mouthfeel.',
+        },
       },
       {
         id: 'root-causes',
         heading: 'Common Reasons Behind Morning Breath and Sensitive Gums',
         paragraphs: [
-          'Even among well-informed patients who read dozens of ProDentim reviews before visiting our practice, cost-vs-benefit transparency matters. Below is a full breakdown of how ProDentim works, every label detail, real ProDentim reviews insights, porcelain veneer compatibility, side effects, and exact official package pricing.',
-          'Before ordering any supplement—even after reading dozens of glowing ProDentim reviews—smart patients look at all six mechanical and medical factors that drive breath and gum irritation. A dissolvable ProDentim tablet focuses specifically on supporting beneficial microbial balance, which works best when obvious physical triggers are not sabotaging your efforts behind the scenes.',
-          'If unpleasant breath or tender spots linger beyond two or three weeks despite meticulous brushing and flossing, schedule an in-person exam and digital imaging first. Identifying a hidden crack, leaky filling, or localized calculus deposit early saves months of frustration and lets supportive daily routines like ProDentim shine under the right conditions.',
+          'Before ordering any supplement—even after reading glowing ProDentim reviews—it helps to pinpoint what is driving breath odor or gum tenderness in the first place.',
+          'A ProDentim tablet supports beneficial bacteria, so checking these six physical triggers ensures nothing hidden undermines your daily oral routine:',
         ],
-        bullets: [
-          'Bacterial buildup on the back of the tongue: Anaerobic microbes nestled deep on the dorsal tongue surface produce volatile sulfur gases; pairing gentle daily tongue scraping with an oral probiotic helps tackle both sides of the problem.',
-          'Interdental plaque pockets: Standard toothbrush bristles cannot reach tight contact points between molars or around porcelain veneer margins, making daily flossing or soft interdental picks non-negotiable.',
-          'Medication-related dry mouth: Hundreds of common US prescriptions—including antihistamines, blood-pressure drugs, and antidepressants—reduce protective salivary flow, allowing acids and odor bacteria to linger longer.',
-          'Tobacco and vaping exposure: Nicotine restricts healthy blood flow inside gum tissue, masks early bleeding signs, dries mucosal surfaces, and heavily favors harmful periodontal bacteria.',
-          'Hidden decay or aging restorations: Food debris trapped beneath an old overhanging silver filling or worn crown margin creates localized odor that only a dentist can repair cleanly.',
-          'Systemic or sinus triggers: Chronic post-nasal drip, acid reflux (GERD), or poorly controlled blood sugar routinely show up first in oral comfort and breath quality.',
+        cards: [
+          {
+            title: '1. Back-of-Tongue Biofilm',
+            tag: 'Most Common Cause',
+            detail:
+              'Anaerobic bacteria deep on the tongue surface produce volatile sulfur gases. Pairing gentle daily tongue scraping with an oral probiotic tackles both root sources.',
+          },
+          {
+            title: '2. Tight Interdental Plaque',
+            tag: 'Between Teeth & Veneers',
+            detail:
+              'Toothbrush bristles miss tight contact zones between molars and veneer margins, making nightly flossing or soft interdental picks essential.',
+          },
+          {
+            title: '3. Medication Dry Mouth',
+            tag: 'Reduced Saliva Flow',
+            detail:
+              'Over-the-counter antihistamines, blood-pressure prescriptions, and antidepressants lower protective saliva, allowing food acids and odor microbes to linger.',
+          },
+          {
+            title: '4. Tobacco & Vaping',
+            tag: 'Gum Circulation Risk',
+            detail:
+              'Nicotine restricts gingival blood flow, masks early bleeding signals, dries mucosal tissue, and favors stubborn periodontal bacteria.',
+          },
+          {
+            title: '5. Hidden Decay or Old Work',
+            tag: 'Needs Clinical Exam',
+            detail:
+              'Food trapped around an aging silver filling or worn crown margin creates localized odor that only a dental restoration can seal cleanly.',
+          },
+          {
+            title: '6. Sinus or Reflux Triggers',
+            tag: 'Systemic Overlap',
+            detail:
+              'Post-nasal drip, acid reflux (GERD), or elevated blood sugar frequently appear first in oral comfort and persistent morning breath.',
+          },
         ],
+        callout: {
+          title: 'Two-Week Dental Rule',
+          text: 'If unpleasant breath or bleeding gums last longer than 2–3 weeks despite steady brushing and flossing, schedule an exam and X-rays first so supportive tools like ProDentim work on a healthy foundation.',
+        },
       },
       {
         id: 'how-it-works',
-        heading: 'What Is ProDentim and How Is It Meant to Support Oral Health?',
+        heading: 'What Is ProDentim and How Does It Support Oral Health?',
         paragraphs: [
-          'ProDentim is a soft, strawberry-mint chewable dietary supplement formulated around beneficial probiotic bacteria and chicory-derived inulin fiber. Like all over-the-counter nutritional supplements sold in the United States, ProDentim falls under dietary supplement rules rather than pre-market FDA drug approval, and it is intended to support everyday wellness rather than diagnose or cure dental disease.',
-          'To picture why dentists pay attention to the delivery format in a ProDentim review, imagine caring for a front lawn. Brushing and flossing pull out overgrown weeds and clear debris. A standard swallowed probiotic capsule drops straight past your teeth into stomach acid, never lingering where plaque and morning odor form. Because each ProDentim tablet slowly melts and disperses across your saliva, cheeks, gums, and tongue, its helpful bacteria come into direct contact with the exact mucosal surfaces they are meant to support.',
-          'In oral microbiology research, beneficial lactic-acid bacteria support the local ecosystem through three practical mechanisms: competing for attachment sites on oral surfaces, consuming simple nutrients before undesirable bacteria ferment them, and producing gentle organic peptides or bacteriocins that help maintain a balanced microbial neighborhood. Because saliva constantly washes oral surfaces, steady daily consistency matters far more than taking extra tablets sporadically.',
+          'ProDentim is a soft, strawberry-mint dissolvable probiotic tablet combining beneficial lactic-acid bacteria with 100 mg of chicory root inulin fiber.',
+          'Think of your gums like a garden: brushing clears overgrown plaque, while melting a ProDentim tablet bathes teeth, gums, and cheeks directly instead of dropping straight into stomach acid like a swallowed gut capsule.',
         ],
+        cards: [
+          {
+            title: 'Space Competition',
+            tag: 'Mechanism 01',
+            detail:
+              'Helpful probiotic bacteria adhere along oral mucosa, leaving less open real estate for odor-forming bacteria to colonize.',
+          },
+          {
+            title: 'Resource Sharing',
+            tag: 'Mechanism 02',
+            detail:
+              'Beneficial flora consume simple carbohydrates alongside prebiotic inulin before undesirable bacteria ferment them into sour byproducts.',
+          },
+          {
+            title: 'Microbiome Comfort',
+            tag: 'Mechanism 03',
+            detail:
+              'Daily dissolvable exposure supports healthy gingival immunity and fresher morning mouthfeel when taken consistently.',
+          },
+        ],
+        callout: {
+          title: 'Why Dissolving Slowly Matters in This ProDentim Review',
+          text: 'Because saliva washes oral surfaces continuously all day, letting one ProDentim soft tablet melt slowly after breakfast maximizes local probiotic contact time.',
+        },
       },
       {
         id: 'evaluating-online-feedback',
         heading: 'How to Read Real ProDentim Reviews and Patient Feedback Wisely',
         paragraphs: [
-          'If you search online for ProDentim reviews, you will quickly see two extremes: five-star celebration posts that sound like television commercials and angry one-star threads expecting a chewable tablet to cure severe toothaches overnight. As a clinical dentist, Dr. Jeinner Guerra advises patients to read ProDentim reviews with the same balanced eye you bring to any oral care product. Authentic ProDentim reviews from everyday adults tend to sound grounded and practical—users most often mention waking up with less stale morning breath, noticing a cleaner feeling between brushings, and appreciating how easy ProDentim is to dissolve after breakfast.',
-          'On the flip side, skeptical ProDentim reviews usually come down to three realistic issues: expecting instant results within forty-eight hours, missing the 60-day refund cutoff, or ordering from unverified third-party listings. When you filter out extremes, credible ProDentim reviews line up closely with what we see in our dental clinic. Patients who already brush well, floss daily, and maintain healthy checkups get the best experience from ProDentim—while anyone hoping a probiotic tablet replaces a deep cleaning ends up disappointed.',
-          'When reading ProDentim reviews across US forums, trust commentary that states clearly how long the reviewer used ProDentim, what brushing routine stayed consistent, and whether a dentist checked for cavities or tartar beforehand. A clear-eyed ProDentim review should also lay out cost-per-day honestly, explain every label detail transparently, and walk you through veneer and crown compatibility rather than dodging tough dental questions. Keeping those benchmarks in mind helps make every ProDentim review you read far more useful.',
+          'Search online for ProDentim reviews and you will immediately spot loud extremes—over-hyped promo hype on one side and one-star frustration from users expecting instant cavity relief on the other.',
+          'Dr. Jeinner Guerra advises patients to filter ProDentim reviews using simple clinical common sense:',
+        ],
+        cards: [
+          {
+            title: 'What Grounded Users Praise',
+            tag: 'Authentic Feedback',
+            detail:
+              'Credible ProDentim reviews most often highlight fresher morning breath, cleaner mouthfeel between cleanings, pleasant flavor, and easy once-a-day consistency.',
+          },
+          {
+            title: 'Why Complaints Happen',
+            tag: 'Common Missteps',
+            detail:
+              'Skeptical ProDentim reviews usually stem from expecting overnight fixes, skipping daily flossing, or buying from unverified look-alike sites instead of the official portal.',
+          },
+          {
+            title: 'Checklist for Honest Reviews',
+            tag: 'Smart Reader Benchmarks',
+            detail:
+              'Trust any ProDentim review that clearly shares usage consistency, ingredient breakdown, porcelain veneer safety, and real daily cost.',
+          },
         ],
       },
     ],
@@ -491,13 +588,28 @@ export const dentalReviews: DentalReview[] = [
         id: 'daily-protocol',
         heading: 'A Dentist-Approved Daily Routine That Helps ProDentim Perform Best',
         paragraphs: [
-          'Even the finest probiotic lozenge works noticeably better when it lands on clean enamel and calm gums instead of competing against stale food debris. During patient consultations, Dr. Jeinner Guerra emphasizes keeping your daily routine wonderfully simple so you never burn out after two weeks.',
-          'Notice one small detail many ProDentim reviews miss: timing mouthwash. If your dentist prescribed a strong antibacterial rinse or you enjoy an antiseptic gargle, separate it from your morning ProDentim tablet by several hours (for example, using therapeutic rinses at night only if advised, while keeping ProDentim in the morning).',
+          'Even top oral probiotics perform noticeably better on clean enamel. Keeping your daily schedule simple ensures you stay consistent every morning and night.',
+          'One tip many ProDentim reviews skip: separate antibacterial mouthwash from your morning tablet by a few hours so antiseptic rinses do not wash away fresh probiotic cultures.',
         ],
-        bullets: [
-          'Morning: Brush two full minutes with a soft toothbrush and fluoride paste, gently clean the back of your tongue, and slowly dissolve one ProDentim tablet.',
-          'Midday: Sip plain water consistently—especially if indoor air conditioning or medications dry your mouth—and save sugary drinks or coffee for mealtimes rather than slow sipping all afternoon.',
-          'Night: Floss or use soft interdental picks between every tooth and veneer margin, brush two minutes again, spit excess foam without heavy water rinsing so protective fluoride stays overnight, and wear your custom occlusal nightguard if prescribed.',
+        cards: [
+          {
+            title: 'Morning Reset',
+            tag: 'Step 1',
+            detail:
+              'Brush two minutes with soft bristles and fluoride paste, gently clean your tongue, and let one ProDentim tablet dissolve slowly.',
+          },
+          {
+            title: 'Midday Habits',
+            tag: 'Step 2',
+            detail:
+              'Drink plain water consistently to fight medication dry mouth, and keep coffee or sweet snacks to mealtimes.',
+          },
+          {
+            title: 'Evening Care',
+            tag: 'Step 3',
+            detail:
+              'Floss carefully around molars and porcelain veneer margins, brush two minutes, spit without heavy rinsing, and wear your nightguard.',
+          },
         ],
       },
     ],
@@ -606,8 +718,9 @@ export const dentalReviews: DentalReview[] = [
       },
     ],
     finalVerdictParagraphs: [
-      'After researching ProDentim thoroughly, reviewing published oral microbiology studies, and recommending ProDentim as a supportive daily habit for suitable patients in our dental practice, our ProDentim review conclusion is straightforward and practical. Across detailed ProDentim reviews, ProDentim stands out because of its pleasant slow-dissolve tablet design, its targeted oral probiotic lineup (Lactobacillus reuteri, Lactobacillus paracasei, Bifidobacterium lactis BL-04, and Streptococcus salivarius paired with 100 mg chicory inulin), and its gentle compatibility with both natural enamel and cosmetic porcelain veneers.',
-      'No supplement replaces two minutes of fluoride brushing, clean flossing, or six-month checkups—and any unexplained bleeding, pain, or loose dental work always belongs in a dental chair first. Yet once your oral foundation is healthy, adding ProDentim into your morning routine is one of the easiest, best-tolerated ways to nurture beneficial mouth flora and enjoy fresher confidence throughout the day. Unlike overly promotional ProDentim reviews online, this ProDentim review focuses on real clinical context: order directly through the verified link, start with the 2-bottle or 3-bottle pack if it is your first time, track your 30-day progress, and keep your receipt handy under the 60-day guarantee.',
+      'After researching ProDentim thoroughly and recommending ProDentim to suitable dental patients, our ProDentim review takeaway is clear: ProDentim excels as an easy, pleasant mouth-dissolving probiotic combining L. reuteri, L. paracasei, B. lactis BL-04, and S. salivarius with 100 mg chicory inulin.',
+      'Across honest ProDentim reviews, the biggest wins are fresher morning breath, cleaner day-to-day mouthfeel, and non-abrasive safety around natural enamel and porcelain veneers—all backed by a 60-day money-back guarantee.',
+      'Remember the right order of care: fix any pain or bleeding gums in the dental chair first, keep brushing and flossing daily, and use this ProDentim review to pick the 2-bottle or 3-bottle starter pack on the official page with confidence.',
     ],
     clinicalSources: [
       {
