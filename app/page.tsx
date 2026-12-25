@@ -101,7 +101,7 @@ export default function Home() {
                   <div className="row g-4">
                     <div className="col-lg-12">
                       <div className=" rounded-1 overflow-hidden wow zoomIn">
-                        <img src="/images/doctor/dr-jeinner-guerra.jpg" className="w-100 wow scaleIn" alt="Dr. Jeinner Guerra" />
+                        <img src="/images/misc/p1.webp" className="w-100 wow scaleIn" alt="Dental Consultation at Dr. Jeinner Guerra Studio" />
                       </div>
                     </div>
                   </div>
@@ -111,7 +111,7 @@ export default function Home() {
                     <div className="spacer-single sm-hide"></div>
                     <div className="col-lg-12">
                       <div className=" rounded-1 overflow-hidden wow zoomIn" data-wow-delay=".3s">
-                        <img src="/images/doctor/veneer-3.jpg" className="w-100 wow scaleIn" alt="Porcelain Veneers by Dr. Jeinner Guerra" data-wow-delay=".3s" />
+                        <img src="/images/misc/p2.webp" className="w-100 wow scaleIn" alt="Comfortable Patient Care" data-wow-delay=".3s" />
                       </div>
                     </div>
                   </div>
@@ -306,16 +306,16 @@ export default function Home() {
               <div className="row g-4 align-items-center">
                 <div className="col-6 text-end">
                   <div className="w-80 rounded-1 overflow-hidden mb-25 wow zoomIn d-inline-block">
-                    <img src="/images/doctor/veneer-1.jpg" className="w-100 wow scaleIn" alt="Porcelain Veneers Smile Result" />
+                    <img src="/images/editorial/veneers-craft.jpg" className="w-100 wow scaleIn" style={{ aspectRatio: '4 / 3', objectFit: 'cover' }} alt="Porcelain Veneers and Shade Guide" />
                   </div>
                   <div className="w-100 rounded-1 overflow-hidden mb-25 wow zoomIn d-inline-block">
-                    <img src="/images/doctor/veneer-2.jpg" className="w-100 wow scaleIn" alt="Ceramic Veneers Side Profile" />
+                    <img src="/images/editorial/digital-smile-3d.jpg" className="w-100 wow scaleIn" style={{ aspectRatio: '4 / 3', objectFit: 'cover' }} alt="3D Digital Smile Design Studio" />
                   </div>
                 </div>
 
                 <div className="col-6">
                   <div className="w-100 rounded-1 overflow-hidden mb-25 wow zoomIn d-inline-block">
-                    <img src="/images/doctor/veneer-6.jpg" className="w-100 wow scaleIn" alt="Natural Smile Design Result" />
+                    <img src="/images/editorial/smile-lifestyle.jpg" className="w-100 wow scaleIn" style={{ aspectRatio: '4 / 5', objectFit: 'cover', objectPosition: 'center top' }} alt="Natural Confident Smile Design Result" />
                   </div>
                 </div>
               </div>

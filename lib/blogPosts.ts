@@ -38,7 +38,7 @@ export const blogPosts: BlogPost[] = [
     dateDay: '18',
     dateMonth: 'Dec',
     dateFull: 'December 18, 2026',
-    image: '/images/doctor/veneer-3.jpg',
+    image: '/images/editorial/veneers-craft.jpg',
     excerpt:
       'Understand the real clinical differences between ultra-thin ceramic veneers and composite resin bonding before choosing your smile transformation.',
     intro:
@@ -89,7 +89,7 @@ export const blogPosts: BlogPost[] = [
     dateDay: '14',
     dateMonth: 'Dec',
     dateFull: 'December 14, 2026',
-    image: '/images/doctor/veneer-1.jpg',
+    image: '/images/editorial/smile-lifestyle.jpg',
     excerpt:
       'Discover how ultra-thin ceramic "contact lenses" enhance tooth harmony without aggressive shaving when case selection is done properly.',
     intro:
@@ -137,7 +137,7 @@ export const blogPosts: BlogPost[] = [
     dateDay: '10',
     dateMonth: 'Dec',
     dateFull: 'December 10, 2026',
-    image: '/images/doctor/dr-jeinner-guerra.jpg',
+    image: '/images/editorial/digital-smile-3d.jpg',
     excerpt:
       'Never guess how your finished smile will look. Learn how 3D scanning and live mock-ups put you in control of tooth shape, length, and shade.',
     intro:
@@ -185,7 +185,7 @@ export const blogPosts: BlogPost[] = [
     dateDay: '05',
     dateMonth: 'Dec',
     dateFull: 'December 05, 2026',
-    image: '/images/doctor/veneer-2.jpg',
+    image: '/images/misc/p3.webp',
     excerpt:
       'How bilingual pre-screening, diagnostic X-rays, mock-up approval, and master ceramic lab turnaround fit smoothly into a single week.',
     intro:
@@ -235,7 +235,7 @@ export const blogPosts: BlogPost[] = [
     dateDay: '29',
     dateMonth: 'Nov',
     dateFull: 'November 29, 2026',
-    image: '/images/doctor/veneer-6.jpg',
+    image: '/images/blog/l3.webp',
     excerpt:
       'Simple daily habits keep ceramic veneers glossy, protect gum margins, and prevent nighttime grinding fractures for well over a decade.',
     intro:
@@ -283,7 +283,7 @@ export const blogPosts: BlogPost[] = [
     dateDay: '22',
     dateMonth: 'Nov',
     dateFull: 'November 22, 2026',
-    image: '/images/doctor/veneer-4.jpg',
+    image: '/images/blog/l1.webp',
     excerpt:
       'Cosmetic aesthetics fail without functional harmony. Learn how restoring vertical bite height and jaw balance protects your smile long-term.',
     intro:
