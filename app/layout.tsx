@@ -16,12 +16,20 @@ export const metadata: Metadata = {
     template: "%s | Dr. Jeinner Guerra",
   },
   description: siteConfig.description,
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/icon.png", type: "image/png", sizes: "256x256" },
+    ],
+    apple: [{ url: "/apple-icon.png", type: "image/png", sizes: "180x180" }],
+  },
   openGraph: {
     title: "Dr. Jeinner Guerra — Cosmetic Dentistry & Smile Design",
     description: siteConfig.description,
     url: siteConfig.domain,
     siteName: siteConfig.brandName,
     type: "website",
+    images: ["/images/doctor/dr-jeinner-guerra.jpg"],
   },
 };
 
