@@ -85,7 +85,7 @@ Dr. Jeinner Guerra teaches hands-on postgraduate clinical modules for dentists i
 ---
 
 ## 5.5. Clinician-Evaluated Dental Supplement Reviews (`/reviews/`)
-- **ProDentim Dentist Review (`/reviews/prodentim-reviews/`, Score: 3.9/5.0):** Evaluates ProDentim's 3.5 billion CFU chewable oral probiotic blend (*Lactobacillus paracasei*, *Bifidobacterium lactis BL-04*, *Lactobacillus reuteri*, *Streptococcus salivarius*, plus inulin, malic acid, tricalcium phosphate, and peppermint/spearmint). Notes strain-level PubMed context alongside lack of finished-product RCTs and undisclosed per-strain CFU dosages. Includes cosmetic dentistry guidance for porcelain veneers (dissolve slowly, avoid aggressive biting on anterior edges, wait before brushing after mild malic acid contact) and transparent 60-day money-back policy terms ($69 single bottle, $177 3-pack, $294 6-pack).
+- **ProDentim Dentist Review (`/reviews/prodentim-reviews/`, Score: 3.9/5.0):** Evaluates ProDentim's 3.5 billion CFU chewable oral probiotic blend (*Lactobacillus paracasei*, *Bifidobacterium lactis BL-04*, *Lactobacillus reuteri*, *Streptococcus salivarius*, plus inulin, malic acid, tricalcium phosphate, and peppermint/spearmint). Notes strain-level PubMed context alongside lack of finished-product RCTs and undisclosed per-strain CFU dosages. Includes cosmetic dentistry guidance for porcelain veneers (dissolve slowly, avoid aggressive biting on anterior edges, wait before brushing after mild malic acid contact) and transparent 60-day money-back policy terms (2 bottles $158 / $79 per bottle, 3 bottles $207 / $69 per bottle, 6 bottles $294 / $49 per bottle).
 
 ---
 

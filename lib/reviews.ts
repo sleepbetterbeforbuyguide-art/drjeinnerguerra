@@ -30,6 +30,8 @@ export interface ReviewPricingTier {
   totalPrice: string;
   perBottle: string;
   shipping: string;
+  image: string;
+  imageAlt: string;
   recommended?: boolean;
 }
 
@@ -54,6 +56,13 @@ export interface DentalReview {
   updatedDate: string;
   readTime: string;
   image: string;
+  imageAlt: string;
+  blendImage?: string;
+  blendImageAlt?: string;
+  certificationsImage?: string;
+  certificationsImageAlt?: string;
+  guaranteeImage?: string;
+  guaranteeImageAlt?: string;
   officialUrl: string;
   overallScore: number;
   verdictTitle: string;
@@ -95,9 +104,18 @@ export const dentalReviews: DentalReview[] = [
     ],
     updatedDate: 'January 2027',
     readTime: '8 min read',
-    image: '/images/reviews/prodentim-editorial.jpg',
-    // Client configurable official / tracking destination URL:
-    officialUrl: 'https://prodentim.com/',
+    image: '/images/reviews/prodentim/prodentim-hero.png',
+    imageAlt:
+      'ProDentim Advanced Oral Probiotics 30 soft tablets bottle with mint leaves, strawberries, and beneficial oral probiotic graphic',
+    blendImage: '/images/reviews/prodentim/prodentim-blend.png',
+    blendImageAlt:
+      'ProDentim botanical and mineral blend scoops including chicory root inulin, malic acid, and tricalcium phosphate',
+    certificationsImage: '/images/reviews/prodentim/prodentim-certifications.png',
+    certificationsImageAlt:
+      'ProDentim GMP Certified, FDA Registered Facility, 100% Natural Ingredients, Made in USA, and GMO-Free quality seals',
+    guaranteeImage: '/images/reviews/prodentim/prodentim-60-day-guarantee.png',
+    guaranteeImageAlt: 'ProDentim 60-day money-back satisfaction guarantee badge',
+    officialUrl: 'https://df48abid31upami9xbtb0nw8fe.hop.clickbank.net',
     overallScore: 3.9,
     verdictTitle: 'Promising Oral Microbiome Adjunct — Best Paired With Proven Daily Hygiene',
     summary:
@@ -121,7 +139,7 @@ export const dentalReviews: DentalReview[] = [
       {
         label: 'Transparency & Value',
         score: 3.3,
-        note: 'Single-bottle price ($69) is steep; 60-day refund window is shorter than 90-day consistency claims.',
+        note: 'Starter 2-bottle price ($79/bottle + shipping) is steep; multi-bottle tiers lower cost to $49–$69/bottle.',
       },
     ],
     quickOverview: [
@@ -129,7 +147,7 @@ export const dentalReviews: DentalReview[] = [
       { label: 'Core Active Blend', value: 'Proprietary 3.5 Billion CFU blend (L. paracasei, B. lactis BL-04, L. reuteri, S. salivarius)' },
       { label: 'Prebiotics & Minerals', value: 'Inulin (~100 mg chicory root), Malic Acid, Tricalcium / Dicalcium Phosphate, Peppermint & Spearmint' },
       { label: 'Primary Goal', value: 'Support beneficial oral bacteria, gum comfort, and fresh breath' },
-      { label: 'Single / Bundle Pricing', value: '$69 (1 bottle) · $59/bottle (3-pack) · $49/bottle (6-pack)' },
+      { label: 'Official Package Tiers', value: '$79/bottle (2-pack: $158) · $69/bottle (3-pack: $207) · $49/bottle (6-pack: $294)' },
       { label: 'Refund Guarantee', value: '60-day money-back guarantee from delivery date (via official site)' },
       { label: 'Clinical Proof Status', value: 'Ingredient-level PubMed literature exists; no finished-product RCTs published' },
     ],
@@ -221,40 +239,46 @@ export const dentalReviews: DentalReview[] = [
     },
     pricingTiers: [
       {
-        tier: 'Starter Package',
-        supply: '1 Bottle (30-Day Supply)',
-        totalPrice: '$69',
-        perBottle: '$69 / bottle',
-        shipping: 'Standard US shipping fee applies',
+        tier: 'Basic Starter',
+        supply: '2 Bottles (60-Day Supply)',
+        totalPrice: '$158',
+        perBottle: '$79 / bottle',
+        shipping: '+ $9.99 US shipping',
+        image: '/images/reviews/prodentim/prodentim-2-bottles.png',
+        imageAlt: 'ProDentim 2-bottle 60-day supply package at $79 per bottle',
       },
       {
         tier: 'Most Popular',
-        supply: '3 Bottles (90-Day Supply)',
-        totalPrice: '$177',
-        perBottle: '$59 / bottle',
+        supply: '3 Bottles · 2 + 1 (90-Day Supply)',
+        totalPrice: '$207',
+        perBottle: '$69 / bottle',
         shipping: 'Free US shipping included',
+        image: '/images/reviews/prodentim/prodentim-3-bottles.png',
+        imageAlt: 'ProDentim 3-bottle 90-day supply Most Popular bundle with 2 bonus guides at $69 per bottle',
         recommended: true,
       },
       {
-        tier: 'Best Value Bundle',
-        supply: '6 Bottles (180-Day Supply)',
+        tier: 'Best Value',
+        supply: '6 Bottles · 3 + 3 (180-Day Supply)',
         totalPrice: '$294',
         perBottle: '$49 / bottle',
-        shipping: 'Free US shipping + digital bonus guides',
+        shipping: 'Free US shipping + 3 bonus guides',
+        image: '/images/reviews/prodentim/prodentim-6-bottles.png',
+        imageAlt: 'ProDentim 6-bottle 180-day supply Best Value bundle with 3 bonus e-books at $49 per bottle',
       },
     ],
     guaranteeDetails:
-      'Official website purchases include a 60-day money-back guarantee starting from the delivery date. Keep your order confirmation and delivery date handy: while oral probiotic marketing often mentions 60 to 90 days for full evaluation, refund requests must be initiated within the strict 60-day window (check return instructions for empty or unopened bottles).',
+      'Official ClickBank vendor orders include a 60-day money-back guarantee starting from the delivery date. Keep your order confirmation and delivery date handy: while oral probiotic marketing often mentions 60 to 90 days for full evaluation, refund requests must be initiated within the strict 60-day window (US shipping typically arrives in 5–7 business days).',
     pros: [
       'Chewable tablet maximizes direct mouth-surface contact rather than bypassing the oral cavity in a swallowed capsule',
       'Combines oral-studied probiotic species (L. reuteri, S. salivarius, L. paracasei, BL-04) with prebiotic inulin',
-      'Alcohol-free and free of abrasive charcoal or staining synthetic dyes, making it gentler around cosmetic dental work',
-      'Backed by a clear 60-day refund policy when ordered directly from the official manufacturer portal',
+      'Alcohol-free, GMO-free, and free of abrasive charcoal or staining synthetic dyes, making it gentler around cosmetic dental work',
+      'Backed by a clear 60-day refund policy and GMP/FDA-registered US manufacturing standards via the official portal',
     ],
     cons: [
       'Proprietary blend hides exact CFU amounts for each individual probiotic strain',
       'No peer-reviewed randomized clinical trials published on the finished ProDentim tablet itself',
-      'Single-bottle cost ($69 + shipping) is higher than standard retail oral lozenges',
+      'Entry-level 2-bottle package ($158 + $9.99 shipping) costs more upfront than single-bottle retail lozenges',
       'Cannot fix gum disease, tartar buildup, cavities, or sensitivity requiring hands-on clinical dental care',
     ],
     usageSteps: [
@@ -339,7 +363,7 @@ export const dentalReviews: DentalReview[] = [
       {
         question: 'What is the refund policy if ProDentim does not work for me?',
         answer:
-          'Orders placed through the official website are covered by a 60-day money-back guarantee from the date of delivery. Always save your confirmation email and contact support before day 60 if you decide to request a refund.',
+          'Orders placed through the official ClickBank vendor page are covered by a 60-day money-back guarantee from the date of delivery. Always save your confirmation email and contact support before day 60 if you decide to request a refund.',
       },
       {
         question: 'Can ProDentim cure cavities, receding gums, or severe tooth sensitivity?',
@@ -349,19 +373,19 @@ export const dentalReviews: DentalReview[] = [
       {
         question: 'How long does one bottle last and which package makes sense?',
         answer:
-          'Each bottle contains 30 chewable tablets (a 30-day supply at one tablet daily). A single bottle ($69 + shipping) lets you verify taste and tolerance safely within the 60-day refund window, while the 3-bottle bundle lowers per-bottle cost to $59 with free US shipping.',
+          'Each bottle contains 30 soft chewable tablets (a 30-day supply at one tablet daily). On the official offer page, the Basic tier includes 2 bottles ($158 total, $79/bottle + $9.99 US shipping), the Most Popular 3-bottle tier lowers per-bottle price to $69 ($207 total with free US shipping), and the 6-bottle tier is $49/bottle ($294 total with free US shipping and 3 digital bonuses).',
       },
       {
         question: 'Where should I buy ProDentim to avoid counterfeit bottles?',
         answer:
-          'Purchase strictly through the official ProDentim website rather than unverified third-party marketplace resellers, where probiotic viability (heat exposure) and the 60-day money-back guarantee may not be honored.',
+          'Purchase strictly through the official verified ProDentim order page rather than unverified third-party marketplace resellers, where probiotic viability (heat exposure) and the 60-day money-back guarantee may not be honored.',
       },
     ],
     clinicalSources: [
       'PubMed / NIH Literature on Lactobacillus reuteri oral probiotic modulation in mild gingival inflammation',
       'Peer-reviewed oral microbiology studies on Streptococcus salivarius colonization and volatile sulfur compound reduction',
       'American Dental Association (ADA) daily oral hygiene & non-abrasive restoration maintenance guidelines',
-      'Manufacturer Supplement Facts overview (3.5 Billion CFU blend, Inulin, Malic Acid, Tricalcium Phosphate, 60-day official policy)',
+      'Official ProDentim ClickBank Vendor Offer & Supplement Overview (3.5 Billion CFU blend, Inulin, Malic Acid, Tricalcium Phosphate, 2/3/6-bottle packages, 60-day guarantee)',
     ],
   },
 ];

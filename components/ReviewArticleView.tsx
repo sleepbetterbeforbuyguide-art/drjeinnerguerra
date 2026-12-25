@@ -28,8 +28,8 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
     category: review.category,
     offers: {
       '@type': 'AggregateOffer',
-      lowPrice: '49',
-      highPrice: '69',
+      lowPrice: '158',
+      highPrice: '294',
       priceCurrency: 'USD',
       offerCount: '3',
     },
@@ -139,13 +139,15 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
               <div className="bg-color-op-1 rounded-1 p-4 mb-4">
                 <div className="row g-4 align-items-center">
                   <div className="col-md-5">
-                    <img
-                      src={review.image}
-                      decoding="async"
-                      className="w-100 rounded-1"
-                      style={{ aspectRatio: '4 / 3', objectFit: 'cover' }}
-                      alt={`${review.productName} Chewable Oral Probiotic Review`}
-                    />
+                    <div className="bg-white rounded-1 p-3 text-center">
+                      <img
+                        src={review.image}
+                        decoding="async"
+                        className="w-100"
+                        style={{ maxHeight: '280px', objectFit: 'contain' }}
+                        alt={review.imageAlt}
+                      />
+                    </div>
                   </div>
                   <div className="col-md-7">
                     <div className="subtitle id-color mb-1">Clinical Verdict Summary</div>
@@ -166,6 +168,18 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                     </div>
                   </div>
                 </div>
+                {review.certificationsImage && (
+                  <div className="bg-white rounded-1 p-3 mt-3 text-center">
+                    <img
+                      src={review.certificationsImage}
+                      loading="lazy"
+                      decoding="async"
+                      className="img-fluid"
+                      style={{ maxHeight: '72px', objectFit: 'contain' }}
+                      alt={review.certificationsImageAlt || `${review.productName} manufacturing certifications`}
+                    />
+                  </div>
+                )}
                 <div className="mt-3 pt-3 border-top fs-13 text-muted">
                   <strong>Disclosure &amp; Medical Note:</strong> Our clinic may earn a referral commission at no extra cost to you if you purchase via official links on this page. Supplements do not diagnose, treat, cure, or replace professional dental care.
                 </div>
@@ -239,8 +253,24 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                   </table>
                 </div>
                 <div className="bg-color-op-1 p-4 rounded-1">
-                  <h4 className="fs-18 mb-2">Proprietary Blend &amp; Label Transparency Note</h4>
-                  <p className="mb-0">{review.proprietaryBlendNote}</p>
+                  <div className="row g-4 align-items-center">
+                    {review.blendImage && (
+                      <div className="col-md-4">
+                        <img
+                          src={review.blendImage}
+                          loading="lazy"
+                          decoding="async"
+                          className="w-100 rounded-1 bg-white p-2"
+                          style={{ maxHeight: '190px', objectFit: 'contain' }}
+                          alt={review.blendImageAlt || `${review.productName} proprietary ingredient blend`}
+                        />
+                      </div>
+                    )}
+                    <div className={review.blendImage ? 'col-md-8' : 'col-12'}>
+                      <h4 className="fs-18 mb-2">Proprietary Blend &amp; Label Transparency Note</h4>
+                      <p className="mb-0">{review.proprietaryBlendNote}</p>
+                    </div>
+                  </div>
                 </div>
               </div>
 
@@ -269,6 +299,16 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                       >
                         <div className="subtitle id-color mb-1">{tier.tier}</div>
                         <h4 className="fs-18 mb-2">{tier.supply}</h4>
+                        <div className="bg-white rounded-1 p-2 mb-3">
+                          <img
+                            src={tier.image}
+                            loading="lazy"
+                            decoding="async"
+                            className="w-100"
+                            style={{ height: '165px', objectFit: 'contain' }}
+                            alt={tier.imageAlt}
+                          />
+                        </div>
                         <div className="fs-32 fw-bold text-dark mb-1">{tier.perBottle}</div>
                         <div className="fs-14 text-muted mb-2">Total: {tier.totalPrice}</div>
                         <p className="fs-13 mb-4 flex-grow-1">{tier.shipping}</p>
@@ -285,8 +325,24 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                   ))}
                 </div>
                 <div className="bg-light p-4 rounded-1 border">
-                  <h4 className="fs-18 mb-2">60-Day Money-Back Guarantee Fine Print</h4>
-                  <p className="mb-0">{review.guaranteeDetails}</p>
+                  <div className="row g-3 align-items-center">
+                    {review.guaranteeImage && (
+                      <div className="col-md-4 text-center">
+                        <img
+                          src={review.guaranteeImage}
+                          loading="lazy"
+                          decoding="async"
+                          className="img-fluid"
+                          style={{ maxHeight: '70px', objectFit: 'contain' }}
+                          alt={review.guaranteeImageAlt || `${review.productName} 60-day money-back guarantee`}
+                        />
+                      </div>
+                    )}
+                    <div className={review.guaranteeImage ? 'col-md-8' : 'col-12'}>
+                      <h4 className="fs-18 mb-2">60-Day Money-Back Guarantee Fine Print</h4>
+                      <p className="mb-0">{review.guaranteeDetails}</p>
+                    </div>
+                  </div>
                 </div>
               </div>
 

@@ -52,14 +52,14 @@ export default function ReviewsHubClient({ reviews }: { reviews: DentalReview[] 
           {filtered.map((review) => (
             <div key={review.slug} className="col-lg-4 col-md-6">
               <div className="bg-light rounded-1 overflow-hidden h-100 d-flex flex-column border">
-                <Link href={`/reviews/${review.slug}`}>
+                <Link href={`/reviews/${review.slug}`} className="bg-white p-3 d-block border-bottom">
                   <img
                     src={review.image}
                     loading="lazy"
                     decoding="async"
                     className="w-100"
-                    style={{ height: '230px', objectFit: 'cover' }}
-                    alt={`${review.productName} Dentist Review`}
+                    style={{ height: '220px', objectFit: 'contain' }}
+                    alt={review.imageAlt}
                   />
                 </Link>
                 <div className="p-4 d-flex flex-column flex-grow-1">
