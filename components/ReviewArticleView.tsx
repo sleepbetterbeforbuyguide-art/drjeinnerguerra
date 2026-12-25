@@ -640,28 +640,56 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
               </div>
 
               {/* Final Dentist Score & Verdict */}
-              <div id="verdict" className="mb-5 bg-color-op-1 p-40 rounded-1">
-                <div className="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
-                  <h2 className="mb-0">Final {review.productName} Review Verdict &amp; Clinician Rubric</h2>
-                  <span className="bg-color text-white px-3 py-2 rounded-1 fw-bold">
-                    Overall: {review.overallScore.toFixed(1)} / 5.0
-                  </span>
+              <div id="verdict" className="mb-5 bg-color-op-1 p-3 p-md-4 rounded-2 border">
+                <div className="bg-white p-3 p-md-4 rounded-2 border mb-4">
+                  <div className="row g-3 align-items-center">
+                    <div className="col-sm-8">
+                      <div className="subtitle id-color mb-1">Clinical Evaluation Scorecard</div>
+                      <h2 className="fs-26 mb-1">Final {review.productName} Review Verdict</h2>
+                      <div className="fs-14 text-muted">
+                        Daily Oral Microbiome &amp; Veneer-Safe Probiotic Rating
+                      </div>
+                    </div>
+                    <div className="col-sm-4 text-sm-end">
+                      <div className="d-inline-block bg-color text-white px-4 py-3 rounded-2 text-center">
+                        <div className="fs-32 fw-bold lh-1">
+                          {review.overallScore.toFixed(1)}
+                          <span className="fs-16 fw-normal opacity-75"> / 5.0</span>
+                        </div>
+                        <div className="fs-12 mt-1 text-warning">★★★★★</div>
+                      </div>
+                    </div>
+                  </div>
                 </div>
+
                 <div className="row g-3 mb-4">
                   {review.subScores.map((sub) => (
                     <div key={sub.label} className="col-md-6">
-                      <div className="bg-white p-3 rounded-1 h-100">
-                        <div className="d-flex justify-content-between fw-bold text-dark mb-1">
+                      <div className="bg-white p-3 rounded-2 border h-100">
+                        <div className="d-flex justify-content-between align-items-center fw-bold text-dark mb-2">
                           <span>{sub.label}</span>
                           <span className="id-color">{sub.score.toFixed(1)} / 5</span>
+                        </div>
+                        <div
+                          className="w-100 rounded-pill overflow-hidden mb-2"
+                          style={{ height: '6px', background: '#e5ebf5' }}
+                        >
+                          <div
+                            className="h-100 rounded-pill"
+                            style={{
+                              width: `${Math.min(100, Math.round((sub.score / 5) * 100))}%`,
+                              background: '#4a7cd2',
+                            }}
+                          />
                         </div>
                         <p className="fs-13 text-muted mb-0">{sub.note}</p>
                       </div>
                     </div>
                   ))}
                 </div>
+
                 {review.finalVerdictParagraphs.map((p, idx) => (
-                  <p key={idx} className="mb-3">{p}</p>
+                  <p key={idx} className="mb-3" style={{ lineHeight: 1.7 }}>{p}</p>
                 ))}
                 <div className="d-flex flex-wrap gap-2">
                   <a
