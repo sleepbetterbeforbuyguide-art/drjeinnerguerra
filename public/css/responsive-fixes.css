@@ -3,11 +3,27 @@
    Loaded after style.css & scheme-01.css
    ========================================================================== */
 
+* {
+  --body-font-color: #273449;
+  --body-font-color-dark: rgba(255, 255, 255, 0.85);
+}
+
 :root {
   --body-font: var(--font-inter), "Inter", Helvetica, Arial, sans-serif;
   --heading-font: var(--font-urbanist), "Urbanist", Helvetica, Arial, sans-serif;
   --logo-width: 210px;
   --logo-footer-width: 220px;
+  --body-font-color: #273449;
+  --body-font-color-dark: rgba(255, 255, 255, 0.85);
+}
+
+/* Strengthen muted/opacity contrast on light backgrounds */
+#content .text-muted {
+  color: #475569 !important;
+}
+
+#content .op-8 {
+  opacity: 0.94 !important;
 }
 
 /* Guarantee crisp header/logo contrast across top & scrolled states on desktop and mobile */
