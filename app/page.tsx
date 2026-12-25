@@ -10,26 +10,11 @@ export default function Home() {
           <div className="abs abs-centered w-100 z-2">
             <div className="container">
               <div className="row g-4 align-items-center justify-content-between">
-                <div className="col-lg-6">
+                <div className="col-lg-7">
                   <div className="spacer-single sm-hide"></div>
                   <div className="subtitle">Dr. Jeinner Guerra · {siteConfig.languages}</div>
                   <h1>Crafting Natural Smiles With Porcelain Veneers &amp; Digital Smile Design</h1>
                   <Link className="btn-main btn-line fx-slide" href="/booking"><span>Book Consultation</span></Link>
-                </div>
-
-                <div className="d-lg-flex align-items-center">
-                  <div className="me-3">Patient Satisfaction</div>
-                  <div className="de-flex justify-content-start align-items-center">
-                    <div className="me-3">5.0</div>
-                    <div className="d-flex fs-14 d-rating me-3">
-                      <i className="fa fa-solid fa-star m-1"></i>
-                      <i className="fa fa-solid fa-star m-1"></i>
-                      <i className="fa fa-solid fa-star m-1"></i>
-                      <i className="fa fa-solid fa-star m-1"></i>
-                      <i className="fa fa-solid fa-star m-1"></i>
-                    </div>
-                  </div>
-                  <div className="me-3">Trusted by USA &amp; International Patients</div>
                 </div>
               </div>
             </div>
@@ -188,9 +173,9 @@ export default function Home() {
                 <div className="bg-white h-100 p-40 rounded-1">
                   <img src="/images/icons/tooth-1.png" className="w-70px mb-3 wow scaleIn" alt="" />
                   <div className="relative mt-4 wow fadeInUp">
-                    <h4>General &amp; Laser Care</h4>
-                    <p>Diagnostic precision, cleanings, and enamel-safe whitening treatments.</p>
-                    <Link className="btn-plus" href="/services/general-dentistry">
+                    <h4>E.max &amp; Zirconia Lab</h4>
+                    <p>Custom translucent ceramics crafted in-house by Porcelainveneers LAB S.A.S.</p>
+                    <Link className="btn-plus" href="/materials">
                       <i className="fa fa-plus"></i>
                       <span>Read more</span>
                     </Link>
@@ -217,37 +202,6 @@ export default function Home() {
 
             <div className="col-lg-12 mt-5 text-center">
               <Link className="btn-main fx-slide" href="/services"><span>View All Services</span></Link>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="bg-dark text-light pt-60 pb-60">
-        <div className="container">
-          <div className="row g-4">
-            <div className="col-md-3 col-sm-6 text-center">
-              <div className="de_count wow fadeInRight" data-wow-delay=".0s">
-                <h3 className="fs-40 mb-0"><span className="timer" data-to="8500" data-speed="3000">0</span>+</h3>
-                Smiles Transformed
-              </div>
-            </div>
-            <div className="col-md-3 col-sm-6 text-center">
-              <div className="de_count wow fadeInRight" data-wow-delay=".2s">
-                <h3 className="fs-40 mb-0"><span className="timer" data-to="4000" data-speed="3500">0</span>+</h3>
-                Ceramic Veneer Cases
-              </div>
-            </div>
-            <div className="col-md-3 col-sm-6 text-center">
-              <div className="de_count wow fadeInRight" data-wow-delay=".4s">
-                <h3 className="fs-40 mb-0"><span className="timer" data-to="1200" data-speed="3000">0</span>+</h3>
-                International Patients
-              </div>
-            </div>
-            <div className="col-md-3 col-sm-6 text-center">
-              <div className="de_count wow fadeInRight" data-wow-delay=".6s">
-                <h3 className="fs-40 mb-0"><span className="timer" data-to="12" data-speed="3000">0</span>+</h3>
-                Years of Clinical Excellence
-              </div>
             </div>
           </div>
         </div>
@@ -380,117 +334,6 @@ export default function Home() {
                   <i className="fa fa-plus"></i>
                   <span>Care guide</span>
                 </Link>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section>
-        <div className="container">
-          <div className="row g-4">
-            <div className="col-lg-5">
-              <div className="subtitle id-color wow fadeInUp" data-wow-delay=".0s">Everything You Need to Know</div>
-              <h2 className="wow fadeInUp" data-wow-delay=".2s">Frequently Asked Questions</h2>
-            </div>
-
-            <div className="col-lg-7">
-              <div className="accordion s2 wow fadeInUp">
-                <div className="accordion-section">
-                  <div className="accordion-section-title" data-tab="#accordion-a1">
-                    How do porcelain veneers (lentes cerámicos) work?
-                  </div>
-                  <div className="accordion-section-content" id="accordion-a1">Ultra-thin custom ceramic shells are bonded to the front surface of your teeth using minimally invasive techniques to refine color, shape, symmetry, and proportion while preserving natural enamel.
-                  </div>
-                  <div className="accordion-section-title" data-tab="#accordion-a2">
-                    Can I start my consultation from the USA before traveling?
-                  </div>
-                  <div className="accordion-section-content" id="accordion-a2">
-                    Yes. Our bilingual concierge coordinates virtual photo and X-ray evaluations so Dr. Jeinner Guerra can design a preliminary treatment plan and timeline before your visit.
-                  </div>
-                  <div className="accordion-section-title" data-tab="#accordion-a3">
-                    How long does a Digital Smile Design transformation take?
-                  </div>
-                  <div className="accordion-section-content" id="accordion-a3">
-                    Most porcelain veneer and smile design cases are completed within 5 to 7 business days once diagnostic records and 3D smile mock-ups are approved.
-                  </div>
-                  <div className="accordion-section-title" data-tab="#accordion-a4">
-                    Do you speak both English and Spanish?
-                  </div>
-                  <div className="accordion-section-content" id="accordion-a4">
-                    Yes—Dr. Jeinner Guerra and our patient concierge team communicate fluently in both English and Español throughout your evaluation, treatment, and follow-up.
-                  </div>
-                  <div className="accordion-section-title" data-tab="#accordion-a5">
-                    Is teeth whitening safe before or alongside veneers?
-                  </div>
-                  <div className="accordion-section-content" id="accordion-a5">
-                    Yes. We evaluate enamel health first and use clinician-supervised whitening protocols to establish a bright, balanced shade prior to shade-matching restorations.
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="bg-color-op-1">
-        <div className="container">
-          <div className="row">
-            <div className="col-lg-6 offset-lg-3 text-center">
-              <div className="subtitle wow fadeInUp mb-3">Patient Experiences</div>
-              <h2 className="wow fadeInUp" data-wow-delay=".2s">Trusted by USA &amp; International Patients</h2>
-              <p className="wow fadeInUp">Discover how Digital Smile Design, minimal-prep porcelain veneers, and bilingual patient coordination deliver natural, lasting confidence.</p>
-              <div className="spacer-single"></div>
-            </div>
-          </div>
-        </div>
-        <div className="container-fluid">
-          <div className="row">
-            <div className="owl-carousel owl-theme wow fadeInUp four-cols-center-dots text-center">
-              <div className="item">
-                <div className="gradient-white-top p-40 py-4 rounded-1">
-                  <blockquote>
-                    <i className="fs-32 icofont-quote-left absolute start-0 mt-2 p-0 id-color"></i>
-                    <div className="de_testi_by">
-                      <img className="circle" alt="Camila R." src="/images/testimonial/1.webp" /> <div>Camila R.<span>Porcelain Veneers</span></div>
-                    </div>
-                    <p className="mt-4 mb-0 text-dark op-6">&quot;Seeing the 3D Digital Smile Design mock-up before touching my teeth gave me complete peace of mind. The final ceramic veneers look completely natural.&quot;
-                    </p>
-                  </blockquote>
-                </div>
-              </div>
-              <div className="item">
-                <div className="gradient-white-top p-40 py-4 rounded-1">
-                  <blockquote>
-                    <i className="fs-32 icofont-quote-left absolute start-0 mt-2 p-0 id-color"></i>
-                    <div className="de_testi_by">
-                      <img className="circle" alt="Daniel M." src="/images/testimonial/2.webp" /> <div>Daniel M.<span>USA Patient · Miami</span></div>
-                    </div>
-                    <p className="mt-4 mb-0 text-dark op-6">&quot;Flying in from the US, the bilingual concierge planned my virtual pre-evaluation and 6-day clinic schedule smoothly from day one.&quot;</p>
-                  </blockquote>
-                </div>
-              </div>
-              <div className="item">
-                <div className="gradient-white-top p-40 py-4 rounded-1">
-                  <blockquote>
-                    <i className="fs-32 icofont-quote-left absolute start-0 mt-2 p-0 id-color"></i>
-                    <div className="de_testi_by">
-                      <img className="circle" alt="Sofia G." src="/images/testimonial/3.webp" /> <div>Sofia G.<span>Lentes Cerámicos</span></div>
-                    </div>
-                    <p className="mt-4 mb-0 text-dark op-6">&quot;Dr. Jeinner Guerra preserved my natural tooth structure and matched subtle edge translucency—my smile looks bright yet believable.&quot;</p>
-                  </blockquote>
-                </div>
-              </div>
-               <div className="item">
-                <div className="gradient-white-top p-40 py-4 rounded-1">
-                  <blockquote>
-                    <i className="fs-32 icofont-quote-left absolute start-0 mt-2 p-0 id-color"></i>
-                    <div className="de_testi_by">
-                      <img className="circle" alt="Carlos V." src="/images/testimonial/4.webp" /> <div>Carlos V.<span>Oral Rehabilitation</span></div>
-                    </div>
-                    <p className="mt-4 mb-0 text-dark op-6">&quot;Dr. Guerra restored my worn bite balance before placing veneers. Chewing feels effortless and I leave with complete care records.&quot;</p>
-                  </blockquote>
-                </div>
               </div>
             </div>
           </div>

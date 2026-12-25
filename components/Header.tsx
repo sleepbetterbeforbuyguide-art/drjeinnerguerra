@@ -59,7 +59,6 @@ export default function Header({
                       <li><Link href="/about">About Dr. Guerra</Link></li>
                       <li><Link href="/courses">Dental Courses</Link></li>
                       <li><Link href="/gallery">Smile Gallery</Link></li>
-                      <li><Link href="/testimonials">Testimonials</Link></li>
                       <li><Link href="/faq">FAQ</Link></li>
                     </ul>
                   </li>

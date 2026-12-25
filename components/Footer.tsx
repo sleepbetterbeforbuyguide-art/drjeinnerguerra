@@ -30,12 +30,11 @@ export default function Footer() {
                   <h5>Practice</h5>
                   <ul>
                     <li><Link href="/">Home</Link></li>
+                    <li><Link href="/about">About Us</Link></li>
                     <li><Link href="/dentists">Dr. Guerra &amp; Team</Link></li>
                     <li><Link href="/materials">Ceramic Materials &amp; Lab</Link></li>
                     <li><Link href="/courses">Dental Courses</Link></li>
                     <li><Link href="/gallery">Smile Gallery</Link></li>
-                    <li><Link href="/about">About Us</Link></li>
-                    <li><Link href="/testimonials">Testimonials</Link></li>
                     <li><Link href="/contact">Contact</Link></li>
                   </ul>
                 </div>
@@ -80,9 +79,10 @@ export default function Footer() {
             <div className="col-md-12">
               <div className="de-flex">
                 <div className="de-flex-col">
-                  Copyright {new Date().getFullYear()} - {siteConfig.brandName} ({siteConfig.domainLabel})
+                  Copyright 2027 - {siteConfig.brandName} ({siteConfig.domainLabel})
                 </div>
                 <ul className="menu-simple">
+                  <li><Link href="/blog">Dental Guides</Link></li>
                   <li><Link href="/faq">Patient FAQ</Link></li>
                   <li><Link href="/booking">Book Consultation</Link></li>
                 </ul>
