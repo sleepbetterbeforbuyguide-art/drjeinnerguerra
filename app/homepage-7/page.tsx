@@ -18,12 +18,12 @@ export default function Homepage7() {
                     <img src="/images/testimonial/3.webp" className="w-50px circle ms-min-20" alt="" />
                     <img src="/images/testimonial/4.webp" className="w-50px circle ms-min-20" alt="" />
                   </div>
-                  <div className="fw-600 fs-14 lh-1-5">Trusted by 23k customers</div>
+                  <div className="fw-600 fs-14 lh-1-5">Trusted by USA &amp; International Patients</div>
                 </div>
                 <div className="spacer-double"></div>
-                <h1 className="fs-72 fs-xs-12vw wow fadeInUp" data-wow-delay=".4s">Unforgettable Dental With Expert And Caring</h1>
-                <p className="wow fadeInUp" data-wow-delay=".6s">Ullamco in eiusmod sint sint irure esse in aliquip consequat officia.</p>
-                <Link className="btn-main me-4 wow fadeInUp" data-wow-delay=".8s" href="/booking">Book Appointment</Link>
+                <h1 className="fs-72 fs-xs-12vw wow fadeInUp" data-wow-delay=".4s">Precision Smile Design &amp; Porcelain Veneers</h1>
+                <p className="wow fadeInUp" data-wow-delay=".6s">Ultra-thin ceramic veneers, Digital Smile Design, and bilingual dental care led by Dr. Jeinner Guerra.</p>
+                <Link className="btn-main me-4 wow fadeInUp" data-wow-delay=".8s" href="/booking">Book Consultation</Link>
               </div>
 
               <div className="col-lg-4">

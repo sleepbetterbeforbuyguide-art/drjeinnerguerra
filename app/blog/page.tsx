@@ -1,4 +1,12 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
+import { blogPosts } from '@/lib/blogPosts';
+
+export const metadata: Metadata = {
+  title: 'Dental Education Blog — Porcelain Veneers & Smile Design Guides',
+  description:
+    'Evidence-based patient guides by Dr. Jeinner Guerra covering minimal-prep porcelain veneers, lentes cerámicos, Digital Smile Design, USA dental travel timelines, and veneer care.',
+};
 
 export default function Blog() {
   return (
@@ -7,7 +15,8 @@ export default function Blog() {
         <div className="container relative z-2">
           <div className="row align-items-center">
             <div className="col-lg-12">
-              <h1 className="wow fadeInUp">Our Blog</h1>
+              <div className="subtitle mb-2">Patient Education &amp; Guides</div>
+              <h1 className="wow fadeInUp">Smile Design &amp; Veneer Guides</h1>
               <div className="border-bottom my-3"></div>
               <ul className="crumb wow fadeInDown">
                 <li><Link href="/">Home</Link></li>
@@ -21,144 +30,45 @@ export default function Blog() {
       <section>
         <div className="container">
           <div className="row g-4 gy-5">
-            <div className="col-lg-4">
-              <div className="overflow-hidden">
-                <div className="relative">
-                  <div className="abs z-2 bg-color rounded-2 text-white p-3 pb-2 m-4 text-center fw-600">
-                    <h4 className="fs-36 mb-0 lh-1">20</h4>
-                    <span>Jun</span>
+            {blogPosts.map((post) => (
+              <div key={post.slug} className="col-lg-4 col-md-6">
+                <div className="overflow-hidden h-100 d-flex flex-column">
+                  <div className="relative">
+                    <div className="abs z-2 bg-color rounded-2 text-white p-3 pb-2 m-4 text-center fw-600">
+                      <h4 className="fs-36 mb-0 lh-1">{post.dateDay}</h4>
+                      <span>{post.dateMonth}</span>
+                    </div>
+                    <Link href={`/blog/${post.slug}`}>
+                      <img
+                        src={post.image}
+                        className="rounded-1 w-100"
+                        style={{ height: '240px', objectFit: 'cover' }}
+                        alt={post.title}
+                      />
+                    </Link>
                   </div>
-                  <img src="/images/blog/l1.webp" className="rounded-1 w-100" alt="" />
-                </div>
 
-                <div className="pt-4">
-                  <Link href="/blog/single">
-                    <h4 className="mb-3">Discover 10 Easy Tips to Maintain a Healthier and Brighter Smile Today</h4>
-                  </Link>
-                  <div>
-                    <img src="/images/testimonial/1.webp" className="w-20px me-2 circle" alt="" />
-                    <div className="d-inline fs-14 me-3">Brunilda Doniger</div>
-                    <div className="d-inline fs-14"><i className="icofont-tags id-color me-2"></i>Health Care</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div className="col-lg-4">
-              <div className="overflow-hidden">
-                <div className="relative">
-                  <div className="abs z-2 bg-color rounded-2 text-white p-3 pb-2 m-4 text-center fw-600">
-                    <h4 className="fs-36 mb-0 lh-1">20</h4>
-                    <span>Jun</span>
-                  </div>
-                  <img src="/images/blog/l2.webp" className="rounded-1 w-100" alt="" />
-                </div>
-
-                <div className="pt-4">
-                  <Link href="/blog/single">
-                    <h4 className="mb-3">Is Teeth Whitening Safe and Effective? Here’s What You Need to Know</h4>
-                  </Link>
-                  <div>
-                    <img src="/images/testimonial/1.webp" className="w-20px me-2 circle" alt="" />
-                    <div className="d-inline fs-14 me-3">Brunilda Doniger</div>
-                    <div className="d-inline fs-14"><i className="icofont-tags id-color me-2"></i>Health Care</div>
+                  <div className="pt-4 d-flex flex-column flex-grow-1">
+                    <Link href={`/blog/${post.slug}`}>
+                      <h4 className="mb-2">{post.title}</h4>
+                    </Link>
+                    <p className="mb-3 op-8">{post.excerpt}</p>
+                    <div className="mt-auto">
+                      <img
+                        src="/images/doctor/dr-jeinner-guerra.jpg"
+                        className="w-20px me-2 circle"
+                        alt="Dr. Jeinner Guerra"
+                      />
+                      <div className="d-inline fs-14 me-3">Dr. Jeinner Guerra</div>
+                      <div className="d-inline fs-14">
+                        <i className="icofont-tags id-color me-2"></i>
+                        {post.category}
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>
-            </div>
-
-            <div className="col-lg-4">
-              <div className="overflow-hidden">
-                <div className="relative">
-                  <div className="abs z-2 bg-color rounded-2 text-white p-3 pb-2 m-4 text-center fw-600">
-                    <h4 className="fs-36 mb-0 lh-1">20</h4>
-                    <span>Jun</span>
-                  </div>
-                  <img src="/images/blog/l3.webp" className="rounded-1 w-100" alt="" />
-                </div>
-
-                <div className="pt-4">
-                  <Link href="/blog/single">
-                    <h4 className="mb-3">Braces vs. Clear Aligners: Which Orthodontic Option Fits You Best?</h4>
-                  </Link>
-                  <div>
-                    <img src="/images/testimonial/1.webp" className="w-20px me-2 circle" alt="" />
-                    <div className="d-inline fs-14 me-3">Brunilda Doniger</div>
-                    <div className="d-inline fs-14"><i className="icofont-tags id-color me-2"></i>Health Care</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div className="col-lg-4">
-              <div className="overflow-hidden">
-                <div className="relative">
-                  <div className="abs z-2 bg-color rounded-2 text-white p-3 pb-2 m-4 text-center fw-600">
-                    <h4 className="fs-36 mb-0 lh-1">20</h4>
-                    <span>Jun</span>
-                  </div>
-                  <img src="/images/blog/l4.webp" className="rounded-1 w-100" alt="" />
-                </div>
-
-                <div className="pt-4">
-                  <Link href="/blog/single">
-                    <h4 className="mb-3">What to Expect During Your First Visit to the Dentist’s Office</h4>
-                  </Link>
-                  <div>
-                    <img src="/images/testimonial/1.webp" className="w-20px me-2 circle" alt="" />
-                    <div className="d-inline fs-14 me-3">Brunilda Doniger</div>
-                    <div className="d-inline fs-14"><i className="icofont-tags id-color me-2"></i>Health Care</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div className="col-lg-4">
-              <div className="overflow-hidden">
-                <div className="relative">
-                  <div className="abs z-2 bg-color rounded-2 text-white p-3 pb-2 m-4 text-center fw-600">
-                    <h4 className="fs-36 mb-0 lh-1">20</h4>
-                    <span>Jun</span>
-                  </div>
-                  <img src="/images/blog/l5.webp" className="rounded-1 w-100" alt="" />
-                </div>
-
-                <div className="pt-4">
-                  <Link href="/blog/single">
-                    <h4 className="mb-3">5 Warning Signs You May Need a Root Canal and Why It&apos;s Not So Bad</h4>
-                  </Link>
-                  <div>
-                    <img src="/images/testimonial/1.webp" className="w-20px me-2 circle" alt="" />
-                    <div className="d-inline fs-14 me-3">Brunilda Doniger</div>
-                    <div className="d-inline fs-14"><i className="icofont-tags id-color me-2"></i>Health Care</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div className="col-lg-4">
-              <div className="overflow-hidden">
-                <div className="relative">
-                  <div className="abs z-2 bg-color rounded-2 text-white p-3 pb-2 m-4 text-center fw-600">
-                    <h4 className="fs-36 mb-0 lh-1">20</h4>
-                    <span>Jun</span>
-                  </div>
-                  <img src="/images/blog/l6.webp" className="rounded-1 w-100" alt="" />
-                </div>
-
-                <div className="pt-4">
-                  <Link href="/blog/single">
-                    <h4 className="mb-3">How to Protect Your Child’s Teeth and Prevent Cavities Early On</h4>
-                  </Link>
-                  <div>
-                    <img src="/images/testimonial/1.webp" className="w-20px me-2 circle" alt="" />
-                    <div className="d-inline fs-14 me-3">Brunilda Doniger</div>
-                    <div className="d-inline fs-14"><i className="icofont-tags id-color me-2"></i>Health Care</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
+            ))}
           </div>
         </div>
       </section>

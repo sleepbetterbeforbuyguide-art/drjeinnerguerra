@@ -35,7 +35,7 @@ export default function Homepage3() {
                           <i className="fa fa-solid fa-star m-1"></i>
                         </div>
                       </div>
-                      <div className="me-3">Based on 23k Reviews</div>
+                      <div className="me-3">USA & International Patients</div>
                     </div>
                   </div>
                 </div>

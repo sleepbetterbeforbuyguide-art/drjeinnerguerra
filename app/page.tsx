@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { siteConfig } from '@/lib/siteConfig';
+import { blogPosts } from '@/lib/blogPosts';
 
 export default function Home() {
   return (
@@ -444,9 +445,9 @@ export default function Home() {
         <div className="container">
           <div className="row">
             <div className="col-lg-6 offset-lg-3 text-center">
-              <div className="subtitle wow fadeInUp mb-3">Testimonials</div>
-              <h2 className="wow fadeInUp" data-wow-delay=".2s">Our Happy Customers</h2>
-              <p className="wow fadeInUp">Join thousands of happy patients who trust us for gentle, expert care and beautiful smiles. Your perfect dental experience starts here!</p>
+              <div className="subtitle wow fadeInUp mb-3">Patient Experiences</div>
+              <h2 className="wow fadeInUp" data-wow-delay=".2s">Trusted by USA &amp; International Patients</h2>
+              <p className="wow fadeInUp">Discover how Digital Smile Design, minimal-prep porcelain veneers, and bilingual patient coordination deliver natural, lasting confidence.</p>
               <div className="spacer-single"></div>
             </div>
           </div>
@@ -459,9 +460,9 @@ export default function Home() {
                   <blockquote>
                     <i className="fs-32 icofont-quote-left absolute start-0 mt-2 p-0 id-color"></i>
                     <div className="de_testi_by">
-                      <img className="circle" alt="" src="/images/testimonial/1.webp" /> <div>Michael S.<span>Customer</span></div>
+                      <img className="circle" alt="Camila R." src="/images/testimonial/1.webp" /> <div>Camila R.<span>Porcelain Veneers</span></div>
                     </div>
-                    <p className="mt-4 mb-0 text-dark op-6">&quot;I’ve always been nervous about dental visits, but the staff made me feel completely comfortable. Their gentle care and attention to detail truly stand out.&quot;
+                    <p className="mt-4 mb-0 text-dark op-6">&quot;Seeing the 3D Digital Smile Design mock-up before touching my teeth gave me complete peace of mind. The final ceramic veneers look completely natural.&quot;
                     </p>
                   </blockquote>
                 </div>
@@ -471,9 +472,9 @@ export default function Home() {
                   <blockquote>
                     <i className="fs-32 icofont-quote-left absolute start-0 mt-2 p-0 id-color"></i>
                     <div className="de_testi_by">
-                      <img className="circle" alt="" src="/images/testimonial/2.webp" /> <div>Robert L.<span>Customer</span></div>
+                      <img className="circle" alt="Daniel M." src="/images/testimonial/2.webp" /> <div>Daniel M.<span>USA Patient · Miami</span></div>
                     </div>
-                    <p className="mt-4 mb-0 text-dark op-6">&quot;My family and I have been coming here for years. The service is exceptional, and the team always goes the extra mile to make sure we’re happy and well taken care of.&quot;</p>
+                    <p className="mt-4 mb-0 text-dark op-6">&quot;Flying in from the US, the bilingual concierge planned my virtual pre-evaluation and 6-day clinic schedule smoothly from day one.&quot;</p>
                   </blockquote>
                 </div>
               </div>
@@ -482,9 +483,9 @@ export default function Home() {
                   <blockquote>
                     <i className="fs-32 icofont-quote-left absolute start-0 mt-2 p-0 id-color"></i>
                     <div className="de_testi_by">
-                      <img className="circle" alt="" src="/images/testimonial/3.webp" /> <div>Jake M.<span>Customer</span></div>
+                      <img className="circle" alt="Sofia G." src="/images/testimonial/3.webp" /> <div>Sofia G.<span>Lentes Cerámicos</span></div>
                     </div>
-                    <p className="mt-4 mb-0 text-dark op-6">&quot;I came in for a whitening treatment and left with a brand new level of confidence. The results were amazing, and the staff made it such a relaxing experience.&quot;</p>
+                    <p className="mt-4 mb-0 text-dark op-6">&quot;Dr. Jeinner Guerra preserved my natural tooth structure and matched subtle edge translucency—my smile looks bright yet believable.&quot;</p>
                   </blockquote>
                 </div>
               </div>
@@ -493,9 +494,9 @@ export default function Home() {
                   <blockquote>
                     <i className="fs-32 icofont-quote-left absolute start-0 mt-2 p-0 id-color"></i>
                     <div className="de_testi_by">
-                      <img className="circle" alt="" src="/images/testimonial/4.webp" /> <div>Alex P.<span>Customer</span></div>
+                      <img className="circle" alt="Carlos V." src="/images/testimonial/4.webp" /> <div>Carlos V.<span>Oral Rehabilitation</span></div>
                     </div>
-                    <p className="mt-4 mb-0 text-dark op-6">&quot;They’re professional, friendly, and genuinely care about your dental health. I trust them completely and recommend them to anyone looking for great care.&quot;</p>
+                    <p className="mt-4 mb-0 text-dark op-6">&quot;Dr. Guerra restored my worn bite balance before placing veneers. Chewing feels effortless and I leave with complete care records.&quot;</p>
                   </blockquote>
                 </div>
               </div>
@@ -504,14 +505,57 @@ export default function Home() {
         </div>
       </section>
 
+      <section>
+        <div className="container">
+          <div className="row g-4 justify-content-center">
+            <div className="col-lg-8 text-center">
+              <div className="subtitle id-color wow fadeInUp mb-3">Patient Education</div>
+              <h2 className="wow fadeInUp" data-wow-delay=".2s">Veneer &amp; Smile Design Guides</h2>
+              <p className="col-lg-9 offset-lg-2 mb-0 wow fadeInUp">Honest, research-backed guides written to help USA and international patients compare treatments, plan timelines, and care for porcelain veneers.</p>
+              <div className="spacer-single"></div>
+            </div>
+          </div>
+          <div className="row g-4">
+            {blogPosts.slice(0, 3).map((post) => (
+              <div key={post.slug} className="col-lg-4 col-md-6">
+                <div className="bg-light rounded-1 overflow-hidden h-100 d-flex flex-column">
+                  <Link href={`/blog/${post.slug}`}>
+                    <img
+                      src={post.image}
+                      className="w-100"
+                      style={{ height: '210px', objectFit: 'cover' }}
+                      alt={post.title}
+                    />
+                  </Link>
+                  <div className="p-4 d-flex flex-column flex-grow-1">
+                    <div className="fs-14 id-color mb-2">{post.category} · {post.readTime}</div>
+                    <Link href={`/blog/${post.slug}`}>
+                      <h4 className="mb-2">{post.title}</h4>
+                    </Link>
+                    <p className="mb-3 op-8">{post.excerpt}</p>
+                    <div className="mt-auto">
+                      <Link className="btn-plus" href={`/blog/${post.slug}`}>
+                        <i className="fa fa-plus"></i>
+                        <span>Read guide</span>
+                      </Link>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="bg-color text-light pt-40 pb-40">
         <div className="container">
-          <div className="row g-4">
-            <div className="col-md-9">
-              <h3 className="mb-0 fs-32">Ready to book your dental care session?</h3>
+          <div className="row g-4 align-items-center">
+            <div className="col-md-8">
+              <h3 className="mb-0 fs-32">Ready to plan your porcelain veneers or smile consultation?</h3>
             </div>
-            <div className="col-lg-3 text-lg-end">
-              <Link className="btn-main btn-line fx-slide" href="/booking"><span>Book Appointment</span></Link>
+            <div className="col-md-4 text-md-end">
+              <Link className="btn-main btn-line fx-slide me-2" href="/blog"><span>Read Guides</span></Link>
+              <Link className="btn-main btn-line fx-slide" href="/booking"><span>Book Consultation</span></Link>
             </div>
           </div>
         </div>

@@ -23,7 +23,7 @@ export default function Homepage4() {
                         <img src="/images/testimonial/3.webp" className="w-50px circle ms-min-10" alt="" />
                       </div>
 
-                      <div className="fw-600 fs-14 lh-1-5"><span className="fs-16 fw-bold">23k</span><br />happy customers</div>
+                      <div className="fw-600 fs-14 lh-1-5"><span className="fs-16 fw-bold">8,500+</span><br />smiles transformed</div>
                     </div>
                   </div>
                   <p>Experience personalized, comprehensive dental care for all ages in a warm, welcoming environment. Your healthiest, brightest smile starts here.</p>

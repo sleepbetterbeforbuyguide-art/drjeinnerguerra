@@ -49,9 +49,9 @@ export default function Gallery() {
             <div className="col-md-12 text-center">
               <ul id="filters" className="wow fadeInUp" data-wow-delay="0s">
                 <li><a href="#" onClick={(e) => { e.preventDefault(); setFilter('*'); }} className={filter === '*' ? "selected" : ""}>View All</a></li>
-                <li><a href="#" onClick={(e) => { e.preventDefault(); setFilter('dentists'); }} className={filter === 'dentists' ? "selected" : ""}>dentists</a></li>
-                <li><a href="#" onClick={(e) => { e.preventDefault(); setFilter('facilities'); }} className={filter === 'facilities' ? "selected" : ""}>facilities</a></li>
-                <li><a href="#" onClick={(e) => { e.preventDefault(); setFilter('services'); }} className={filter === 'services' ? "selected" : ""}>services</a></li>
+                <li><a href="#" onClick={(e) => { e.preventDefault(); setFilter('dentists'); }} className={filter === 'dentists' ? "selected" : ""}>Dr. Jeinner Guerra</a></li>
+                <li><a href="#" onClick={(e) => { e.preventDefault(); setFilter('services'); }} className={filter === 'services' ? "selected" : ""}>Veneer Results</a></li>
+                <li><a href="#" onClick={(e) => { e.preventDefault(); setFilter('facilities'); }} className={filter === 'facilities' ? "selected" : ""}>Clinic &amp; Care</a></li>
               </ul>
             </div>
           </div>
