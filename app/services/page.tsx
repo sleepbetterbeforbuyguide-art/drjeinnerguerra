@@ -63,9 +63,9 @@ export default function Services() {
                 <div className="bg-color-op-1 h-100 p-40 rounded-1">
                   <img src="/images/icons/tooth-3.png" className="w-70px mb-3 wow scaleIn" alt="" />
                   <div className="relative mt-4 wow fadeInUp">
-                    <h4>Pediatric Dentistry</h4>
-                    <p>Gentle and fun dental care for kids to grow healthy, happy smiles.</p>
-                    <Link className="btn-plus" href="/services/pediatric-dentistry">
+                    <h4>E.max &amp; Zirconia Lab</h4>
+                    <p>Custom translucent ceramics crafted in-house by Porcelainveneers LAB S.A.S.</p>
+                    <Link className="btn-plus" href="/materials">
                       <i className="fa fa-plus"></i>
                       <span>Read more</span>
                     </Link>

@@ -49,7 +49,7 @@ export default function Footer() {
                     <li><Link href="/services/general-dentistry">General Dentistry</Link></li>
                     <li><Link href="/services/orthodontics">Orthodontics</Link></li>
                     <li><Link href="/services/preventive-dentistry">Preventive Care</Link></li>
-                    <li><Link href="/services/pediatric-dentistry">Pediatric Dentistry</Link></li>
+                    <li><Link href="/materials">E.max &amp; Zirconia</Link></li>
                   </ul>
                 </div>
               </div>

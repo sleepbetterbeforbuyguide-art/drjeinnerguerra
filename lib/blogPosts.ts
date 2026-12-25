@@ -172,7 +172,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'flying-from-usa-for-porcelain-veneers-5-to-7-day-timeline',
-    title: 'Flying From the USA for Porcelain Veneers: Realistic 5-to-7 Day Clinic Timeline',
+    title: 'Flying From the USA for Porcelain Veneers: 2027 Step-by-Step 5-to-7 Day Clinic Timeline',
     metaDescription:
       'Planning cosmetic dental care from the US? Review a realistic day-by-day 5 to 7 business day schedule for porcelain veneers, diagnostics, try-in, and follow-up.',
     keywords: [

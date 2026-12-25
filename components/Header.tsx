@@ -49,7 +49,6 @@ export default function Header({
                       <li><Link href="/services/general-dentistry">General Dentistry</Link></li>
                       <li><Link href="/services/orthodontics">Orthodontics &amp; Alignment</Link></li>
                       <li><Link href="/services/preventive-dentistry">Preventive Dentistry</Link></li>
-                      <li><Link href="/services/pediatric-dentistry">Pediatric Dentistry</Link></li>
                       <li><Link href="/services">All Services</Link></li>
                     </ul>
                   </li>

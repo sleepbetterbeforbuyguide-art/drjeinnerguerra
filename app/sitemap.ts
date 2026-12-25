@@ -15,7 +15,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/services/general-dentistry/',
     '/services/orthodontics/',
     '/services/preventive-dentistry/',
-    '/services/pediatric-dentistry/',
     '/materials/',
     '/courses/',
     '/gallery/',

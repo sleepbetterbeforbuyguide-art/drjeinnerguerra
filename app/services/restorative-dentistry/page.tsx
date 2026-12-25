@@ -217,10 +217,10 @@ export default function RestorativeDentistry() {
                     Call our office immediately. We offer same-day emergency care for issues like severe pain, broken teeth, or swelling.
                   </div>
                   <div className="accordion-section-title" data-tab="#accordion-a3">
-                    Do you offer services for kids?
+                    Do you assist USA & international patients in English?
                   </div>
                   <div className="accordion-section-content" id="accordion-a3">
-                    Absolutely! We provide gentle, friendly pediatric dental care for children of all ages.
+                    Yes. Our bilingual clinical and concierge team communicates fluently in English and Español, coordinating virtual pre-evaluations before you travel.
                   </div>
                   <div className="accordion-section-title" data-tab="#accordion-a4">
                     What are my options for replacing missing teeth?
