@@ -103,31 +103,31 @@ export default function Home() {
         <div className="container relative">
           <div className="row g-4 grid-divider">
             <div className="col-lg-4 col-md-6 mb-sm-30">
-              <div className="d-flex justify-content-start justify-content-md-center">
-                <i className="fs-60 id-color icon_phone"></i>
-                <div className="ms-3">
+              <div className="d-flex align-items-start justify-content-start justify-content-md-center">
+                <i className="fs-60 id-color icon_phone flex-shrink-0"></i>
+                <div className="ms-3 min-w-0">
                   <h4 className="mb-0">Patient Concierge &amp; WhatsApp</h4>
-                  <p>Call: {siteConfig.phone}</p>
+                  <p className="mb-0">Call: {siteConfig.phone}</p>
                 </div>
               </div>
             </div>
 
             <div className="col-lg-4 col-md-6 mb-sm-30">
-              <div className="d-flex justify-content-start justify-content-md-center">
-                <i className="fs-60 id-color icon_clock"></i>
-                <div className="ms-3">
+              <div className="d-flex align-items-start justify-content-start justify-content-md-center">
+                <i className="fs-60 id-color icon_clock flex-shrink-0"></i>
+                <div className="ms-3 min-w-0">
                   <h4 className="mb-0">Consultation Hours</h4>
-                  <p>{siteConfig.hours}</p>
+                  <p className="mb-0">{siteConfig.hours}</p>
                 </div>
               </div>
             </div>
 
             <div className="col-lg-4 col-md-6 mb-sm-30">
-              <div className="d-flex justify-content-start justify-content-md-center">
-                <i className="fs-60 id-color icon_mail"></i>
-                <div className="ms-3">
+              <div className="d-flex align-items-start justify-content-start justify-content-md-center">
+                <i className="fs-60 id-color icon_mail flex-shrink-0"></i>
+                <div className="ms-3 min-w-0">
                   <h4 className="mb-0">Email Us</h4>
-                  <p>{siteConfig.email}</p>
+                  <p className="mb-0">{siteConfig.email}</p>
                 </div>
               </div>
             </div>

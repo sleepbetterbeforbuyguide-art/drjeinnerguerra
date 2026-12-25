@@ -143,6 +143,21 @@ video {
     padding: 24px !important;
   }
 
+  .fs-60 {
+    font-size: 40px !important;
+    line-height: 1 !important;
+  }
+
+  .grid-divider .d-flex > .ms-3 {
+    min-width: 0;
+    flex: 1;
+  }
+
+  .grid-divider h4 {
+    font-size: 18px !important;
+    line-height: 1.3 !important;
+  }
+
   .cols-2 {
     column-count: 1 !important;
   }

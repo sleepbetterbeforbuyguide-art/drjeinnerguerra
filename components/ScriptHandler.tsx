@@ -273,37 +273,14 @@ export default function ScriptHandler() {
 
       const closeMenu = () => {
         if (window.innerWidth > 992) return;
-        $('header').removeClass('menu-open');
+        const header = document.querySelector('header');
+        header?.classList.remove('menu-open');
         resetMobileHeaderState();
       };
 
-      const bindMenuButton = () => {
-        // Remove existing handlers to prevent conflicts (fix "3 actions")
-        $('#menu-btn').off('click');
-        $(document).off('click', '#menu-btn');
-        $(document).off('click.mobileDentiaMenuBtn', '#menu-btn');
-
-        // Attach new handler via delegation (robust to re-renders)
-        $(document).on('click.mobileDentiaMenuBtn', '#menu-btn', function (this: any, e: any) {
-          if (window.innerWidth > 992) return;
-          e.preventDefault();
-          e.stopPropagation();
-          e.stopImmediatePropagation();
-          
-          const isOpen = $('header').hasClass('menu-open');
-          if (isOpen) {
-            closeMenu();
-          } else {
-            // Open menu
-            $('header').addClass('menu-open');
-            $('body').addClass('no-scroll');
-            $('#menu-btn').addClass('menu-open');
-            resetMobileHeaderState();
-          }
-        });
-      };
-
-      bindMenuButton();
+      $('#menu-btn').off('click');
+      $(document).off('click', '#menu-btn');
+      $(document).off('click.mobileDentiaMenuBtn', '#menu-btn');
 
       $(document).on('click.mobileDentiaMenu', '#mainmenu a', () => {
         closeMenu();
@@ -405,6 +382,30 @@ export default function ScriptHandler() {
     resetMobileHeaderState();
     window.addEventListener('resize', resetMobileHeaderState);
 
+    // Native single-tap mobile menu toggle (works instantly even before jQuery/on3step load)
+    const handleNativeMenuToggle = (e: MouseEvent) => {
+      const target = e.target as HTMLElement | null;
+      const menuBtn = target?.closest('#menu-btn');
+      if (!menuBtn || window.innerWidth > 992) return;
+      e.preventDefault();
+      e.stopPropagation();
+
+      const header = document.querySelector('header');
+      if (!header) return;
+      const isOpen = header.classList.contains('menu-open');
+      if (isOpen) {
+        header.classList.remove('menu-open');
+        document.body.classList.remove('no-scroll');
+        menuBtn.classList.remove('menu-open');
+      } else {
+        header.classList.add('menu-open');
+        document.body.classList.add('no-scroll');
+        menuBtn.classList.add('menu-open');
+      }
+      resetMobileHeaderState();
+    };
+    document.addEventListener('click', handleNativeMenuToggle);
+
     const handleMenuClick = () => {
       document.body.classList.add('no-scroll');
     };
@@ -426,6 +427,7 @@ export default function ScriptHandler() {
       clearTimeout(timerE);
       clearTimeout(timerF);
       window.removeEventListener('resize', resetMobileHeaderState);
+      document.removeEventListener('click', handleNativeMenuToggle);
       if (btnExtra) btnExtra.removeEventListener('click', handleMenuClick);
       if (btnClose) btnClose.removeEventListener('click', handleCloseClick);
       if (cleanupMobileMenu) cleanupMobileMenu();

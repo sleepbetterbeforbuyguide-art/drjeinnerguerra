@@ -1335,22 +1335,7 @@
          // --------------------------------------------------
          // navigation for mobile
          // --------------------------------------------------
-         jQuery('#menu-btn').on("click", function() {
-
-            var h = jQuery('header')[0].scrollHeight;
-			
-             if (mobile_menu_show === 0) {
-                 jQuery('header').addClass('menu-open');
-                 jQuery('header').css('height',$(window).innerHeight());
-                 mobile_menu_show = 1;
-                 jQuery(this).addClass("menu-open");
-             } else {
-                jQuery('header').removeClass('menu-open');
-                jQuery('header').css('height','auto');
-                 mobile_menu_show = 0;
-                 jQuery(this).removeClass("menu-open");
-             }
-         })
+         /* #menu-btn click handled by React ScriptHandler */
          jQuery("a.btn").on("click", function(evn) {
              if (this.href.indexOf('#') === -1) {
                  evn.preventDefault();
