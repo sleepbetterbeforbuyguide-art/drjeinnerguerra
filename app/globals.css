@@ -82,3 +82,13 @@ body.no-scroll {
   background-color: rgba(255,255,255,0.2);
   border-radius: 3px;
 }
+
+/* Deter casual image dragging/saving while keeping all text selectable & readable */
+img {
+  -webkit-user-drag: none;
+  -khtml-user-drag: none;
+  -moz-user-drag: none;
+  -o-user-drag: none;
+  user-drag: none;
+  -webkit-touch-callout: none;
+}

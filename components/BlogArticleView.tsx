@@ -4,9 +4,33 @@ import { siteConfig } from '@/lib/siteConfig';
 
 export default function BlogArticleView({ post }: { post: BlogPost }) {
   const otherPosts = blogPosts.filter((p) => p.slug !== post.slug).slice(0, 4);
+  const articleJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: post.title,
+    description: post.metaDescription,
+    articleSection: post.category,
+    keywords: post.keywords.join(', '),
+    mainEntityOfPage: `${siteConfig.domain}/blog/${post.slug}/`,
+    author: {
+      '@type': 'Person',
+      name: 'Dr. Jeinner Guerra',
+      url: `${siteConfig.domain}/about/`,
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: siteConfig.brandName,
+      url: siteConfig.domain,
+    },
+    datePublished: post.dateFull,
+  };
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
+      />
       <section id="subheader" className="bg-color-op-1 text-center">
         <div className="container relative z-2">
           <div className="row justify-content-center">

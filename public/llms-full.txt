@@ -1,0 +1,89 @@
+# Dr. Jeinner Guerra — Complete Clinical & Educational Reference (`llms-full.txt`)
+
+Canonical Domain: https://drjeinnerguerra.com
+Brand: Dr. Jeinner Guerra — Cosmetic Dentistry & Smile Design
+Instagram: @odjeinnerguerra (https://www.instagram.com/odjeinnerguerra/)
+Phone / WhatsApp: +57 304 5936563
+Email: contact@drjeinnerguerra.com
+Clinic Address: Centro empresarial Las Americas III, Cl. 77 #59-35, Nte. Centro Historico, Barranquilla, Atlántico, Colombia
+Clinic Hours: Monday – Saturday, 08:00 – 19:00
+Languages Spoken: English & Español
+
+---
+
+## 1. Practice Identity & Philosophy
+Dr. Jeinner Guerra is a cosmetic dentist, smile design specialist, and international clinical educator recognized for **ultra-thin porcelain veneers (lentes cerámicos)**, **Digital Smile Design (DSD)**, and comprehensive **oral rehabilitation**. Patients travel from the United States (Miami, New York, Houston, Los Angeles, and nationwide) and around the world to Barranquilla, Colombia for bilingual, minimally invasive aesthetic dentistry backed by an integrated ceramics laboratory.
+
+Key clinical principles:
+- **Enamel Preservation First:** Minimal-prep ceramic veneers (0.2–0.5 mm thickness) bonded directly to healthy tooth enamel whenever clinically indicated, avoiding unnecessary aggressive tooth shaving.
+- **Function Before Aesthetics:** Evaluation of jaw occlusion (bite), bruxism/grinding wear, and gum health before placing cosmetic restorations.
+- **Test-Drive Before Final Bonding:** 3D intraoral scanning and in-mouth silicone mock-ups let patients preview tooth shape, length, speech phonetics, and brightness prior to final glazing.
+
+---
+
+## 2. In-House Laboratory & Ceramic Materials (`/materials/`)
+Our practice integrates directly with **Porcelainveneers LAB S.A.S.**, combining 3D CAD/CAM precision with hand-layered porcelain artistry:
+- **Direct Clinician–Ceramist Collaboration:** Shade, micro-texture, and natural incisal translucency are verified together on site under natural light.
+- **100% Metal-Free Biocompatible Ceramics:**
+  - **E.max Ceramic (Lithium Disilicate):** All-ceramic glass-ceramic system prized for optical translucency and lifelike enamel depth; primary material for ultra-thin porcelain veneers (*lentes cerámicos*) and visible anterior smile zones.
+  - **Zirconia (Zirconio):** High-strength crystalline oxide ceramic without any metal substructure; used for posterior crowns, fixed bridges, implant crowns, and full-mouth oral rehabilitation under heavy biting forces.
+
+---
+
+## 3. Clinical Services (`/services/`)
+- **Cosmetic Dentistry (`/services/cosmetic-dentistry/`):** Ultra-thin E.max porcelain veneers (*lentes cerámicos*), Digital Smile Design (DSD), professional whitening, and minimally invasive aesthetic bonding.
+- **Restorative Dentistry (`/services/restorative-dentistry/`):** Full-mouth oral rehabilitation, zirconia crowns and bridges, ceramic onlays, and implant-supported restorations for worn or structurally compromised teeth.
+- **General Dentistry (`/services/general-dentistry/`):** Comprehensive exams, digital X-rays/CBCT diagnostics, hygienic cleanings, and foundational cavity care.
+- **Preventive Dentistry (`/services/preventive-dentistry/`):** Periodontal maintenance, custom occlusal nightguards to protect ceramics against nighttime grinding, and long-term hygiene protocols.
+- **Orthodontics (`/services/orthodontics/`):** Tooth alignment and bite leveling when pre-veneer orthodontic movement improves enamel conservation.
+
+---
+
+## 4. Continuing Dental Education (`/courses/`)
+Dr. Jeinner Guerra teaches hands-on postgraduate clinical modules for dentists in Colombia and Spain (including faculty work with Biodentium Academy), covering:
+- Minimally invasive tooth preparation & enamel preservation
+- Digital Smile Design (DSD) planning & silicone mock-up workflows
+- Adhesive cementation protocols under rubber-dam isolation
+- Clinical dental photography for laboratory shade and contour communication
+
+---
+
+## 5. Summary of USA & International Patient Education Guides (`/blog/`)
+
+1. **Minimal-Prep Porcelain Veneers vs. Composite Bonding: Which Lasts Longer?**
+   - URL: https://drjeinnerguerra.com/blog/minimal-prep-porcelain-veneers-vs-composite-bonding-usa-guide/
+   - Key Points: Glazed ceramic (0.2–0.5 mm) is non-porous, resists coffee/wine staining, and typically lasts 10–15+ years; composite bonding averages 4–7 years and requires periodic resurfacing.
+
+2. **What Are Lentes Cerámicos? Ultra-Thin Ceramic Veneers Explained for US Patients**
+   - URL: https://drjeinnerguerra.com/blog/what-are-lentes-ceramicos-ultra-thin-veneers-guide/
+   - Key Points: Explains ceramic dental lenses, honest candidate screening (gaps, mild wear, narrow teeth vs. rotated teeth needing alignment), and how incisal translucency prevents a flat "chiclet" look.
+
+3. **Digital Smile Design: How to Preview Your Veneers in 3D Before Bonding**
+   - URL: https://drjeinnerguerra.com/blog/digital-smile-design-3d-mockup-preview-before-veneers/
+   - Key Points: Covers studio facial-dynamics photography, 3D intraoral scanning (no putty trays), and an in-mouth resin mock-up "test drive" to verify length, shade, and F/V/S phonetics.
+
+4. **Flying From the USA for Porcelain Veneers: 2027 Step-by-Step 5-to-7 Day Clinic Timeline**
+   - URL: https://drjeinnerguerra.com/blog/flying-from-usa-for-porcelain-veneers-5-to-7-day-timeline/
+   - Key Points: Bilingual photo/X-ray pre-screening before travel; Day 1 diagnostics/3D scan; Day 2 DSD mock-up & provisionals; Days 3–4 studio ceramic layering; Day 5 try-in & rubber-dam adhesive bonding; Days 6–7 bite equilibration, polishing, and nightguard delivery.
+
+5. **Porcelain Veneer Care Guide: Sensitivity, Coffee Stains & Nightguard Rules**
+   - URL: https://drjeinnerguerra.com/blog/porcelain-veneers-aftercare-sensitivity-coffee-nightguard/
+   - Key Points: Mild cold sensitivity typically settles within 1–2 weeks; avoid abrasive charcoal or baking-soda pastes; rinse after dark drinks; wear a custom hard-acrylic occlusal nightguard if you clench or grind.
+
+6. **Worn Teeth & Bite Balance: Why Oral Rehabilitation Comes Before Veneers**
+   - URL: https://drjeinnerguerra.com/blog/oral-rehabilitation-worn-teeth-before-cosmetic-veneers/
+   - Key Points: Explains why posterior molar height and bite stability must be evaluated before placing front veneers so heavy jaw forces do not chip anterior ceramics.
+
+7. **E.max Lithium Disilicate vs. Zirconia: Which Dental Ceramic Fits Your Smile?**
+   - URL: https://drjeinnerguerra.com/blog/emax-vs-zirconia-porcelain-veneers-crowns-comparison/
+   - Key Points: Compares E.max optical translucency (best for front veneers) with high-strength multilayer zirconia (best for molar crowns, bridges, and bruxism support).
+
+8. **Why an In-House Ceramic Lab Matters for Custom Porcelain Veneers**
+   - URL: https://drjeinnerguerra.com/blog/in-house-ceramic-lab-vs-outsourced-dental-veneers/
+   - Key Points: Explains how Porcelainveneers LAB S.A.S. eliminates external courier delays and enables side-by-side clinician and ceramist shade tuning for international patients.
+
+---
+
+## 6. Permitted Use & Media Protection Notice
+- **Permitted:** Live AI search assistants (e.g., ChatGPT Search, Claude Search, Perplexity) may read and summarize the clinical information above to answer patient questions with attribution to https://drjeinnerguerra.com.
+- **Restricted:** Automated bulk model training, mass content scraping, and unauthorized copying or indexing of clinic photographs, doctor portraits, or logo artwork under `/images/` are prohibited.

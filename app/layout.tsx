@@ -7,7 +7,50 @@ import Preloader from "@/components/Preloader";
 import Footer from "@/components/Footer";
 import ScriptHandler from "@/components/ScriptHandler";
 import BrandLogo from "@/components/BrandLogo";
+import ImageProtection from "@/components/ImageProtection";
 import { siteConfig } from "@/lib/siteConfig";
+
+const clinicJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["Dentist", "MedicalBusiness"],
+      "@id": `${siteConfig.domain}/#clinic`,
+      name: siteConfig.brandName,
+      url: siteConfig.domain,
+      description: siteConfig.description,
+      telephone: siteConfig.phone,
+      email: siteConfig.email,
+      priceRange: "$$$",
+      medicalSpecialty: ["Cosmetic Dentistry", "Prosthodontics", "Oral Rehabilitation"],
+      availableLanguage: ["English", "Spanish"],
+      openingHours: "Mo-Sa 08:00-19:00",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "Centro empresarial Las Americas III, Cl. 77 #59-35, Nte. Centro Historico",
+        addressLocality: "Barranquilla",
+        addressRegion: "Atlántico",
+        addressCountry: "CO",
+      },
+      sameAs: [siteConfig.instagramUrl],
+    },
+    {
+      "@type": "Person",
+      "@id": `${siteConfig.domain}/#doctor`,
+      name: "Dr. Jeinner Guerra",
+      jobTitle: "Cosmetic Dentist & Smile Design Specialist",
+      worksFor: { "@id": `${siteConfig.domain}/#clinic` },
+      sameAs: [siteConfig.instagramUrl],
+      knowsAbout: [
+        "Porcelain Veneers",
+        "Lentes Cerámicos",
+        "Digital Smile Design",
+        "E.max Lithium Disilicate",
+        "Zirconia Oral Rehabilitation",
+      ],
+    },
+  ],
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.domain),
@@ -53,8 +96,13 @@ export default function RootLayout({
         <link href="/css/swiper.css" rel="stylesheet" type="text/css" />
         <link href="/css/style.css" rel="stylesheet" type="text/css" />
         <link id="colors" href="/css/colors/scheme-01.css" rel="stylesheet" type="text/css" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(clinicJsonLd) }}
+        />
       </head>
       <body>
+        <ImageProtection />
         <ScriptHandler />
         <div id="wrapper">
           <a href="#" id="back-to-top"></a>
