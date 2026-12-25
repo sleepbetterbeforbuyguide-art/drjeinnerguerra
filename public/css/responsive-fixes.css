@@ -18,6 +18,19 @@
 }
 
 /* Strengthen muted/opacity contrast on light backgrounds */
+/* Compact, balanced subheader & section spacing on desktop and mobile */
+#subheader {
+  padding: 118px 0 42px 0 !important;
+}
+
+#subheader .crumb {
+  margin-top: 10px !important;
+}
+
+#subheader + section {
+  padding-top: 42px !important;
+}
+
 #content .text-muted {
   color: #475569 !important;
 }
@@ -170,7 +183,11 @@ video {
   }
 
   #subheader {
-    padding: 115px 0 48px 0 !important;
+    padding: 76px 0 24px 0 !important;
+  }
+
+  #subheader + section {
+    padding-top: 28px !important;
   }
 
   #subheader .crumb {
@@ -178,6 +195,7 @@ video {
     flex-wrap: wrap;
     justify-content: center;
     gap: 4px 10px;
+    margin-top: 8px !important;
   }
 
   /* Comfortable touch targets on mobile header */

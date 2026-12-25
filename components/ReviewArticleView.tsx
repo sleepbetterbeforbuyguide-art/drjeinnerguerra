@@ -97,11 +97,7 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
         <div className="container relative z-2">
           <div className="row justify-content-center">
             <div className="col-lg-10">
-              <div className="subtitle mb-2">
-                {review.category} · US Clinical Guide · {review.readTime}
-              </div>
               <h1 className="wow fadeInUp">{review.headline}</h1>
-              <div className="border-bottom my-3"></div>
               <ul className="crumb wow fadeInDown">
                 <li><Link href="/">Home</Link></li>
                 <li><Link href="/reviews">Dental Reviews</Link></li>
@@ -596,9 +592,6 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                   >
                     <span>Get {review.productName} From Official Website</span>
                   </a>
-                  <Link href="/booking" className="btn-main btn-line">
-                    <span>Book Dental Consultation</span>
-                  </Link>
                 </div>
               </div>
 
@@ -611,7 +604,7 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
               {/* Sources & General Dental Education Note */}
               <div className="bg-light p-4 rounded-1 border">
                 <h4 className="fs-18 mb-2">Clinical Sources &amp; Medical References</h4>
-                <ul className="fs-14 mb-3 ps-3">
+                <ul className="fs-14 mb-0 ps-3">
                   {review.clinicalSources.map((src) => (
                     <li key={src.url} className="mb-1">
                       <a
@@ -625,9 +618,6 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                     </li>
                   ))}
                 </ul>
-                <p className="fs-13 text-muted mb-0">
-                  Educational Information: This guide shares general clinical dental information for educational purposes and does not replace an individualized diagnosis or in-person dental examination.
-                </p>
               </div>
             </div>
 
@@ -646,16 +636,6 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                       </li>
                     ))}
                   </ul>
-                </div>
-
-                <div className="p-4 bg-color-op-1 rounded-1 mb-4">
-                  <h4 className="mb-2">Planning Smile Design or Veneers?</h4>
-                  <p className="fs-14 mb-3">
-                    Oral probiotics help keep your microbiome balanced, while ultra-thin porcelain veneers and clinical cleanings transform smile aesthetics and structural strength.
-                  </p>
-                  <Link href="/booking" className="btn-main w-100 text-center">
-                    <span>Book Consultation</span>
-                  </Link>
                 </div>
 
                 <div className="p-4 bg-light rounded-1 border">
