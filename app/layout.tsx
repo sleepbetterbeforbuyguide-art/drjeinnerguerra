@@ -1,0 +1,113 @@
+import type { Metadata } from "next";
+import Script from "next/script";
+import Link from "next/link";
+import "./globals.css";
+import HeaderWrapper from "@/components/HeaderWrapper";
+import Preloader from "@/components/Preloader";
+import Footer from "@/components/Footer";
+import ScriptHandler from "@/components/ScriptHandler";
+import BrandLogo from "@/components/BrandLogo";
+import { siteConfig } from "@/lib/siteConfig";
+
+export const metadata: Metadata = {
+  metadataBase: new URL(siteConfig.domain),
+  title: {
+    default: "Dr. Jeinner Guerra — Cosmetic Dentistry, Porcelain Veneers & Smile Design",
+    template: "%s | Dr. Jeinner Guerra",
+  },
+  description: siteConfig.description,
+  openGraph: {
+    title: "Dr. Jeinner Guerra — Cosmetic Dentistry & Smile Design",
+    description: siteConfig.description,
+    url: siteConfig.domain,
+    siteName: siteConfig.brandName,
+    type: "website",
+  },
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en">
+      <head>
+        <link href="/css/bootstrap.min.css" rel="stylesheet" type="text/css" id="bootstrap" />
+        <link href="/css/plugins.css" rel="stylesheet" type="text/css" />
+        <link href="/css/swiper.css" rel="stylesheet" type="text/css" />
+        <link href="/css/style.css" rel="stylesheet" type="text/css" />
+        <link id="colors" href="/css/colors/scheme-01.css" rel="stylesheet" type="text/css" />
+      </head>
+      <body>
+        <ScriptHandler />
+        <div id="wrapper">
+          <a href="#" id="back-to-top"></a>
+
+          {/* preloader begin */}
+          <Preloader />
+          {/* preloader end */}
+
+          <HeaderWrapper />
+          
+          {/* content begin */}
+          <div className="no-bottom no-top" id="content">
+            <div id="top"></div>
+            {children}
+          </div>
+          {/* content end */}
+
+          <Footer />
+        </div>
+        
+        {/* overlay content begin */}
+        <div id="extra-wrap" className="text-light">
+            <div id="btn-close">
+                <span></span>
+                <span></span>
+            </div>
+
+            <div id="extra-content">
+                <BrandLogo variant="white" />
+
+                <div className="spacer-30-line"></div>
+
+                <h5>Signature Treatments</h5>
+                <ul className="ul-check">
+                    <li><Link href="/services/cosmetic-dentistry">Porcelain Veneers (Lentes Cerámicos)</Link></li>
+                    <li><Link href="/services/cosmetic-dentistry">Digital Smile Design</Link></li>
+                    <li><Link href="/services/restorative-dentistry">Oral Rehabilitation</Link></li>
+                    <li><Link href="/services/general-dentistry">General Dentistry</Link></li>
+                    <li><Link href="/services/preventive-dentistry">Preventive Dentistry</Link></li>
+                    <li><Link href="/services/orthodontics">Orthodontics</Link></li>
+                </ul>
+
+                <div className="spacer-30-line"></div>
+
+                <h5>Contact &amp; Concierge</h5>
+                <div><i className="icofont-clock-time me-2 op-5"></i>{siteConfig.hours} ({siteConfig.languages})</div>
+                <div><i className="icofont-location-pin me-2 op-5"></i>{siteConfig.address}</div>
+                <div><i className="icofont-envelope me-2 op-5"></i>{siteConfig.email}</div>
+
+                <div className="spacer-30-line"></div>
+
+                <h5>About Dr. Jeinner Guerra</h5>
+                <p>Led by Dr. Jeinner Guerra ({siteConfig.instagramHandle}), our practice is renowned for minimally invasive porcelain veneers, Digital Smile Design, and aesthetic oral rehabilitation—welcoming patients from the USA and worldwide.</p>
+
+                <div className="social-icons">
+                    <a href={siteConfig.instagramUrl} target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i className="fa-brands fa-instagram"></i></a>
+                    <a href={siteConfig.whatsappUrl} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i className="fa-brands fa-whatsapp"></i></a>
+                    <Link href="/contact" aria-label="Contact"><i className="fa-solid fa-envelope"></i></Link>
+                    <Link href="/booking" aria-label="Book"><i className="fa-regular fa-calendar-check"></i></Link>
+                </div>
+            </div>
+        </div>
+        
+        <Script src="/js/plugins.js" strategy="beforeInteractive" />
+        <Script src="/js/on3step.js" strategy="lazyOnload" />
+        <Script src="/js/swiper.js" strategy="lazyOnload" />
+        <Script src="/js/custom-marquee.js" strategy="lazyOnload" />
+      </body>
+    </html>
+  );
+}

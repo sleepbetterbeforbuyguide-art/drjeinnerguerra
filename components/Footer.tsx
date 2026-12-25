@@ -1,0 +1,94 @@
+import Link from 'next/link';
+import BrandLogo from './BrandLogo';
+import { siteConfig } from '@/lib/siteConfig';
+
+export default function Footer() {
+  return (
+    <footer className="section-dark">
+      <div className="container">
+        <div className="row gx-5">
+          <div className="col-lg-4 col-sm-6">
+            <div className="logo-footer">
+              <BrandLogo variant="white" />
+            </div>
+            <div className="spacer-20"></div>
+            <p>
+              Dr. Jeinner Guerra ({siteConfig.instagramHandle}) specializes in minimally invasive porcelain veneers (lentes cerámicos), Digital Smile Design, and comprehensive oral rehabilitation—delivering natural, confident smiles in English and Español.
+            </p>
+
+            <div className="social-icons mb-sm-30">
+              <a href={siteConfig.instagramUrl} target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i className="fa-brands fa-instagram"></i></a>
+              <a href={siteConfig.whatsappUrl} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i className="fa-brands fa-whatsapp"></i></a>
+              <Link href="/contact" aria-label="Email"><i className="fa-solid fa-envelope"></i></Link>
+              <Link href="/booking" aria-label="Book Appointment"><i className="fa-regular fa-calendar-check"></i></Link>
+            </div>
+          </div>
+          <div className="col-lg-4 col-sm-12 order-lg-1 order-sm-2">
+            <div className="row">
+              <div className="col-lg-6 col-sm-6">
+                <div className="widget">
+                  <h5>Practice</h5>
+                  <ul>
+                    <li><Link href="/">Home</Link></li>
+                    <li><Link href="/dentists">Dr. Guerra &amp; Team</Link></li>
+                    <li><Link href="/gallery">Smile Gallery</Link></li>
+                    <li><Link href="/about">About Us</Link></li>
+                    <li><Link href="/testimonials">Testimonials</Link></li>
+                    <li><Link href="/contact">Contact</Link></li>
+                  </ul>
+                </div>
+              </div>
+              <div className="col-lg-6 col-sm-6">
+                <div className="widget">
+                  <h5>Treatments</h5>
+                  <ul>
+                    <li><Link href="/services/cosmetic-dentistry">Porcelain Veneers</Link></li>
+                    <li><Link href="/services/restorative-dentistry">Oral Rehabilitation</Link></li>
+                    <li><Link href="/services/general-dentistry">General Dentistry</Link></li>
+                    <li><Link href="/services/orthodontics">Orthodontics</Link></li>
+                    <li><Link href="/services/preventive-dentistry">Preventive Care</Link></li>
+                    <li><Link href="/services/pediatric-dentistry">Pediatric Dentistry</Link></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="col-lg-4 col-sm-6 order-lg-2 order-sm-1">
+            <div className="widget">
+              <h5>Contact &amp; Concierge</h5>
+              <div className="fw-bold text-white"><i className="icofont-location-pin me-2 id-color"></i>Clinic &amp; International Care</div>
+              {siteConfig.address}
+
+              <div className="spacer-20"></div>
+
+              <div className="fw-bold text-white"><i className="icofont-phone me-2 id-color"></i>Phone &amp; WhatsApp</div>
+              <a href={siteConfig.phoneHref} className="text-light">{siteConfig.phone}</a>
+
+              <div className="spacer-20"></div>
+
+              <div className="fw-bold text-white"><i className="icofont-envelope me-2 id-color"></i>Email</div>
+              <a href={`mailto:${siteConfig.email}`} className="text-light">{siteConfig.email}</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="subfooter">
+        <div className="container">
+          <div className="row">
+            <div className="col-md-12">
+              <div className="de-flex">
+                <div className="de-flex-col">
+                  Copyright {new Date().getFullYear()} - {siteConfig.brandName} ({siteConfig.domainLabel})
+                </div>
+                <ul className="menu-simple">
+                  <li><Link href="/faq">Patient FAQ</Link></li>
+                  <li><Link href="/booking">Book Consultation</Link></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}
