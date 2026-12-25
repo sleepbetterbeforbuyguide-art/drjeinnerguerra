@@ -58,6 +58,25 @@ export interface ReviewSourceLink {
   url: string;
 }
 
+export interface ReviewStrainVisual {
+  name: string;
+  image: string;
+  imageAlt: string;
+  highlights: string[];
+  clinicalNote: string;
+}
+
+export interface ReviewBonusItem {
+  badge: string;
+  title: string;
+  retailValue: string;
+  includedWith: string;
+  image: string;
+  imageAlt: string;
+  description: string;
+  dentistTip: string;
+}
+
 export interface DentalReview {
   slug: string;
   productName: string;
@@ -84,6 +103,7 @@ export interface DentalReview {
   quickOverview: ReviewOverviewRow[];
   triageItems: ReviewTriageItem[];
   editorialIntroSections: ReviewLongSection[];
+  strainVisuals?: ReviewStrainVisual[];
   ingredients: ReviewIngredient[];
   labelNotes: string[];
   veneerAndEnamelSafety: {
@@ -91,6 +111,7 @@ export interface DentalReview {
     points: string[];
   };
   pricingTiers: ReviewPricingTier[];
+  bonuses?: ReviewBonusItem[];
   guaranteeDetails: string;
   valueAnalysisParagraphs: string[];
   preBuyChecklist: string[];
@@ -249,6 +270,42 @@ export const dentalReviews: DentalReview[] = [
         ],
       },
     ],
+    strainVisuals: [
+      {
+        name: 'Lactobacillus Paracasei',
+        image: '/images/reviews/prodentim/strain-paracasei.png',
+        imageAlt: 'Lactobacillus paracasei oral probiotic bacteria supporting gum health and open sinus passages in ProDentim',
+        highlights: [
+          'Supports the health of your gums',
+          'Helps your sinuses stay free and open',
+        ],
+        clinicalNote:
+          'Found naturally in fermented dairy and healthy human mucosa, Lactobacillus paracasei helps crowd out opportunistic biofilm bacteria around the gumline while supporting upper-airway comfort connected to morning breath.',
+      },
+      {
+        name: 'B.lactis BL-04®',
+        image: '/images/reviews/prodentim/strain-bl04.png',
+        imageAlt: 'Bifidobacterium lactis BL-04 oral probiotic strain supporting mouth microbiome balance and immune health in ProDentim',
+        highlights: [
+          'Supports the balance of mouth bacteria',
+          'Supports respiratory tract comfort',
+          'Maintains a healthy immune system',
+        ],
+        clinicalNote:
+          'B.lactis BL-04® is the strain-coded probiotic inside ProDentim, backed by human probiotic literature for reinforcing balanced mucosal immunity across both the upper respiratory tract and the mouth.',
+      },
+      {
+        name: 'Lactobacillus Reuteri',
+        image: '/images/reviews/prodentim/strain-reuteri.png',
+        imageAlt: 'Lactobacillus reuteri oral probiotic bacteria helping calm gingival inflammation in ProDentim',
+        highlights: [
+          'Helps manage everyday gingival inflammation',
+          'Supports a healthy mouth environment',
+        ],
+        clinicalNote:
+          'Lactobacillus reuteri is the probiotic species dental clinicians watch most closely because of its role in calming reactive gum tissue and nurturing a balanced oral microbiome alongside daily flossing.',
+      },
+    ],
     ingredients: [
       {
         name: 'Inulin (Chicory Root)',
@@ -345,6 +402,44 @@ export const dentalReviews: DentalReview[] = [
         shipping: 'Free US shipping + 3 bonus guides',
         image: '/images/reviews/prodentim/prodentim-6-bottles.png',
         imageAlt: 'ProDentim 6-bottle 180-day supply Best Value bundle with 3 bonus e-books at $49 per bottle',
+      },
+    ],
+    bonuses: [
+      {
+        badge: 'Bonus #1',
+        title: 'Bad Breath Gone. One Day Detox',
+        retailValue: 'RRP: $55 · Today: FREE',
+        includedWith: 'Included FREE with 3-Bottle & 6-Bottle ProDentim bundles',
+        image: '/images/reviews/prodentim/prodentim-bonus-1.png',
+        imageAlt: 'Bad Breath Gone One Day Detox free digital bonus guide included with ProDentim multi-bottle orders',
+        description:
+          'Designed to kickstart your ProDentim routine right away, this digital e-book walks through 7 everyday kitchen herb and spice blends aimed at neutralizing odor-producing compounds naturally.',
+        dentistTip:
+          'If you try dark herbs or spices like turmeric or clove in a home rinse around porcelain veneers or bonded teeth, swish lightly with plain water afterward so surface pigments never settle along resin margins.',
+      },
+      {
+        badge: 'Bonus #2',
+        title: 'Hollywood White Teeth at Home',
+        retailValue: 'RRP: $54 · Today: FREE',
+        includedWith: 'Included FREE with 3-Bottle & 6-Bottle ProDentim bundles',
+        image: '/images/reviews/prodentim/prodentim-bonus-2.png',
+        imageAlt: 'Hollywood White Teeth at Home free digital bonus guide for gentle everyday enamel brightness',
+        description:
+          'Covers a quick 10-second daily surface-brightening habit alongside gentle, technique-focused brushing tips intended to help natural enamel reflect cleaner light without harsh bleaching trays.',
+        dentistTip:
+          'Skip coarse baking soda or abrasive DIY scrubs if you wear porcelain veneers—low-abrasion fluoride toothpaste keeps ceramic glaze smooth while this bonus focuses on gentle brushing technique.',
+      },
+      {
+        badge: 'Bonus #3',
+        title: 'At-Home Oral Reset',
+        retailValue: 'RRP: $54 · Today: FREE',
+        includedWith: 'Included FREE with the 6-Bottle Best Value ProDentim bundle',
+        image: '/images/reviews/prodentim/prodentim-bonus-3.png',
+        imageAlt: 'At-Home Oral Reset free digital guide for tongue hygiene and 3-ingredient oral rinses',
+        description:
+          'Walks through a fast 10-second mouth swish routine, gentle fruit-peel surface habits, a 3-ingredient home rinse, and a targeted tongue exercise that pairs naturally with daily brushing and ProDentim.',
+        dentistTip:
+          'Gentle tongue hygiene is one of the highest-return habits for fresh morning breath. If using fruit peels or acidic ingredients at home, wait 20–30 minutes before brushing so enamel stays strong.',
       },
     ],
     guaranteeDetails:

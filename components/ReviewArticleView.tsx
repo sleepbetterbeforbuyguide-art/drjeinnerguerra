@@ -15,6 +15,7 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
     { id: 'ingredients', label: 'Supplement Facts & Ingredients' },
     { id: 'veneer-safety', label: 'Veneers, Crowns & Bonding Safety' },
     { id: 'pricing', label: `${review.productName} Price & Packages` },
+    { id: 'bonuses', label: '3 Free Digital Bonuses' },
     { id: 'pros-cons', label: 'Pros, Cons & Alternatives' },
     { id: 'usage', label: 'Usage, Routine & 30-Day Check' },
     { id: 'safety', label: 'Side Effects & Safety Guide' },
@@ -248,6 +249,37 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
               {/* Ingredients & Supplement Facts */}
               <div id="ingredients" className="mb-5">
                 <h2 className="mb-3">{review.productName} Ingredients, Supplement Facts, and Oral Science</h2>
+                {review.strainVisuals && review.strainVisuals.length > 0 && (
+                  <div className="row g-4 mb-4">
+                    {review.strainVisuals.map((strain) => (
+                      <div key={strain.name} className="col-md-4">
+                        <div className="bg-light p-4 rounded-1 h-100 d-flex flex-column border text-center">
+                          <div className="mx-auto mb-3" style={{ maxWidth: '150px' }}>
+                            <img
+                              src={strain.image}
+                              loading="lazy"
+                              decoding="async"
+                              className="w-100 rounded-circle"
+                              style={{ aspectRatio: '1 / 1', objectFit: 'contain' }}
+                              alt={strain.imageAlt}
+                            />
+                          </div>
+                          <div className="bg-color text-white fw-bold px-3 py-2 rounded-1 mb-3 fs-16">
+                            {strain.name}
+                          </div>
+                          <ul className="ul-check text-start fs-14 mb-3">
+                            {strain.highlights.map((hl) => (
+                              <li key={hl} className="mb-1 fw-600">{hl}</li>
+                            ))}
+                          </ul>
+                          <p className="fs-13 text-muted text-start mb-0 mt-auto">
+                            {strain.clinicalNote}
+                          </p>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                )}
                 <div className="table-responsive mb-4">
                   <table className="table table-bordered bg-white mb-0">
                     <thead className="bg-light">
@@ -371,6 +403,46 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                     </div>
                   </div>
                 </div>
+
+                {review.bonuses && review.bonuses.length > 0 && (
+                  <div id="bonuses" className="mb-4">
+                    <div className="subtitle id-color mb-1">Included With Multi-Bottle Bundles</div>
+                    <h3 className="fs-24 mb-3">3 Free {review.productName} Digital Bonus Guides ($163 Combined Value)</h3>
+                    <p className="mb-3">
+                      When readers compare ProDentim reviews, the included digital e-books on 3-bottle and 6-bottle packages add practical day-one value alongside the probiotic tablets. Here is exactly what each bonus covers and how to apply them safely around dental restorations:
+                    </p>
+                    <div className="row g-4">
+                      {review.bonuses.map((bonus) => (
+                        <div key={bonus.badge} className="col-md-4">
+                          <div className="bg-light rounded-1 overflow-hidden h-100 d-flex flex-column border">
+                            <div className="bg-white p-2 border-bottom">
+                              <img
+                                src={bonus.image}
+                                loading="lazy"
+                                decoding="async"
+                                className="w-100 rounded-1"
+                                style={{ height: '185px', objectFit: 'cover' }}
+                                alt={bonus.imageAlt}
+                              />
+                            </div>
+                            <div className="p-4 d-flex flex-column flex-grow-1">
+                              <div className="d-flex justify-content-between align-items-center gap-2 mb-2 flex-wrap">
+                                <span className="badge bg-color text-white px-2 py-1">{bonus.badge}</span>
+                                <span className="fs-13 fw-bold id-color">{bonus.retailValue}</span>
+                              </div>
+                              <h4 className="fs-18 mb-2">{bonus.title}</h4>
+                              <div className="fs-12 fw-600 text-muted mb-2">{bonus.includedWith}</div>
+                              <p className="fs-14 mb-3 flex-grow-1">{bonus.description}</p>
+                              <div className="bg-color-op-1 p-3 rounded-1 fs-13 mt-auto">
+                                <strong>Dentist Tip:</strong> {bonus.dentistTip}
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
 
                 <h3 className="fs-22 mb-2">Is {review.productName} Worth the Money? Daily Cost Breakdown</h3>
                 {review.valueAnalysisParagraphs.map((p, idx) => (
