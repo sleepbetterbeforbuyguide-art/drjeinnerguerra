@@ -70,7 +70,7 @@ export default function ReviewsHubClient({ reviews }: { reviews: DentalReview[] 
                     </span>
                   </div>
                   <Link href={`/reviews/${review.slug}`}>
-                    <h3 className="fs-22 mb-2">{review.productName} Review (2027)</h3>
+                    <h3 className="fs-22 mb-2">{review.productName} Dentist Review</h3>
                   </Link>
                   <div className="fs-13 text-muted mb-2">
                     Reviewed by Dr. Jeinner Guerra · {review.updatedDate}

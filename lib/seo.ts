@@ -3,6 +3,7 @@ import { siteConfig } from '@/lib/siteConfig';
 
 export interface PageSeoInput {
   title: string;
+  absoluteTitle?: boolean;
   description: string;
   path: string;
   keywords?: string[];
@@ -22,6 +23,7 @@ export function normalizeCanonicalUrl(path: string): string {
 
 export function buildPageMetadata({
   title,
+  absoluteTitle = false,
   description,
   path,
   keywords,
@@ -30,7 +32,7 @@ export function buildPageMetadata({
   const canonicalUrl = normalizeCanonicalUrl(path);
 
   return {
-    title,
+    title: absoluteTitle ? { absolute: title } : title,
     description,
     keywords,
     alternates: {
