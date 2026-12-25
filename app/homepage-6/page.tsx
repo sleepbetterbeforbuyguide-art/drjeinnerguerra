@@ -166,7 +166,7 @@ export default function Homepage6() {
             <div className="col-lg-3">
               <div className="relative rounded-1 overflow-hidden">
                 <div className="rounded-1 overflow-hidden wow fadeIn zoomIn">
-                  <img src="/images/team/1.webp" className="w-100 wow scaleIn" alt="" />
+                  <img src="/images/doctor/dr-jeinner-guerra.jpg" className="w-100 wow scaleIn" alt="" />
                 </div>
 
                 <div className="abs w-100 start-0 bottom-0 z-3">

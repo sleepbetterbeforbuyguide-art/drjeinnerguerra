@@ -25,7 +25,7 @@ export default function CosmeticDentistry() {
             <div className="col-lg-7">
               <div className="relative">
                 <div className="w-100 pe-5 pb-5 wow scaleIn">
-                  <img src="/images/misc/l2.webp" className="w-100 rounded-1" alt="" />
+                  <img src="/images/doctor/veneer-3.jpg" className="w-100 rounded-1" alt="Porcelain Veneers by Dr. Jeinner Guerra" />
                 </div>
                 <div className="bg-color rounded-1 text-light w-50 p-4 abs end-0 bottom-0 z-2 soft-shadow wow scaleIn" data-wow-delay=".2s">
                   <i className="fa fa-quote-left fs-32 abs"></i>

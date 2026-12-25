@@ -27,7 +27,7 @@ export default function About() {
                   <div className="row g-4">
                     <div className="col-lg-12">
                       <div className=" rounded-1 overflow-hidden wow zoomIn">
-                        <img src="/images/misc/p1.webp" className="w-100 wow scaleIn" alt="" />
+                        <img src="/images/doctor/dr-jeinner-guerra.jpg" className="w-100 wow scaleIn" alt="Dr. Jeinner Guerra" />
                       </div>
                     </div>
 
@@ -39,7 +39,7 @@ export default function About() {
 
                     <div className="col-lg-12">
                       <div className=" rounded-1 overflow-hidden wow zoomIn" data-wow-delay=".3s">
-                        <img src="/images/misc/p2.webp" className="w-100 wow scaleIn" alt="" data-wow-delay=".3s" />
+                        <img src="/images/doctor/veneer-3.jpg" className="w-100 wow scaleIn" alt="Porcelain Veneers by Dr. Jeinner Guerra" data-wow-delay=".3s" />
                       </div>
                     </div>
                   </div>
@@ -81,7 +81,7 @@ export default function About() {
             <div className="col-lg-3">
               <div className="relative rounded-1 overflow-hidden">
                 <div className="rounded-1 overflow-hidden wow fadeIn zoomIn">
-                  <img src="/images/team/1.webp" className="w-100 wow scaleIn" alt="Dr. Jeinner Guerra" />
+                  <img src="/images/doctor/dr-jeinner-guerra.jpg" className="w-100 wow scaleIn" alt="Dr. Jeinner Guerra" />
                 </div>
 
                 <div className="abs w-100 start-0 bottom-0 z-3">
@@ -195,16 +195,16 @@ export default function About() {
               <div className="row g-4 align-items-center">
                 <div className="col-6 text-end">
                   <div className="w-80 rounded-1 overflow-hidden mb-25 wow zoomIn d-inline-block">
-                    <img src="/images/misc/s2.webp" className="w-100 wow scaleIn" alt="" />
+                    <img src="/images/doctor/veneer-1.jpg" className="w-100 wow scaleIn" alt="Porcelain Veneers Smile Result" />
                   </div>
                   <div className="w-100 rounded-1 overflow-hidden mb-25 wow zoomIn d-inline-block">
-                    <img src="/images/misc/s3.webp" className="w-100 wow scaleIn" alt="" />
+                    <img src="/images/doctor/veneer-2.jpg" className="w-100 wow scaleIn" alt="Ceramic Veneers Profile" />
                   </div>
                 </div>
 
                 <div className="col-6">
                   <div className="w-100 rounded-1 overflow-hidden mb-25 wow zoomIn d-inline-block">
-                    <img src="/images/misc/p3.webp" className="w-100 wow scaleIn" alt="" />
+                    <img src="/images/doctor/veneer-6.jpg" className="w-100 wow scaleIn" alt="Natural Smile Design Result" />
                   </div>
                 </div>
               </div>

@@ -7,18 +7,18 @@ export default function Gallery() {
   const [filter, setFilter] = useState('*');
 
   const galleryItems = [
-    { id: 1, category: 'facilities', image: '/images/gallery/l1.webp' },
-    { id: 2, category: 'facilities', image: '/images/gallery/l2.webp' },
-    { id: 3, category: 'facilities', image: '/images/gallery/l3.webp' },
-    { id: 4, category: 'facilities', image: '/images/gallery/l4.webp' },
-    { id: 5, category: 'facilities', image: '/images/gallery/l5.webp' },
-    { id: 6, category: 'dentists', image: '/images/gallery/l6.webp' },
-    { id: 7, category: 'dentists', image: '/images/gallery/l7.webp' },
-    { id: 8, category: 'dentists', image: '/images/gallery/l8.webp' },
-    { id: 9, category: 'services', image: '/images/gallery/l9.webp' },
-    { id: 10, category: 'services', image: '/images/gallery/l10.webp' },
-    { id: 11, category: 'services', image: '/images/gallery/l11.webp' },
-    { id: 12, category: 'services', image: '/images/gallery/l12.webp' },
+    { id: 1, category: 'dentists', image: '/images/doctor/dr-jeinner-guerra.jpg' },
+    { id: 2, category: 'services', image: '/images/doctor/veneer-3.jpg' },
+    { id: 3, category: 'services', image: '/images/doctor/veneer-1.jpg' },
+    { id: 4, category: 'services', image: '/images/doctor/veneer-2.jpg' },
+    { id: 5, category: 'services', image: '/images/doctor/veneer-4.jpg' },
+    { id: 6, category: 'services', image: '/images/doctor/veneer-5.jpg' },
+    { id: 7, category: 'services', image: '/images/doctor/veneer-6.jpg' },
+    { id: 8, category: 'facilities', image: '/images/gallery/l1.webp' },
+    { id: 9, category: 'facilities', image: '/images/gallery/l2.webp' },
+    { id: 10, category: 'facilities', image: '/images/gallery/l3.webp' },
+    { id: 11, category: 'facilities', image: '/images/gallery/l4.webp' },
+    { id: 12, category: 'facilities', image: '/images/gallery/l5.webp' },
   ];
 
   const filteredItems = filter === '*' 
