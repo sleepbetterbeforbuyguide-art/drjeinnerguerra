@@ -395,8 +395,11 @@ export default function ScriptHandler() {
       initialized = owlReady || !!(window as any).Swiper;
     };
 
-    const timerA = setTimeout(initScripts, 100);
-    const timerB = setTimeout(initScripts, 1000);
+    const timerA = setTimeout(initScripts, 50);
+    const timerB = setTimeout(initScripts, 250);
+    const timerD = setTimeout(initScripts, 700);
+    const timerE = setTimeout(initScripts, 1500);
+    const timerF = setTimeout(initScripts, 2600);
     const timerC = setTimeout(resetMobileHeaderState, 250);
 
     resetMobileHeaderState();
@@ -419,6 +422,9 @@ export default function ScriptHandler() {
       clearTimeout(timerA);
       clearTimeout(timerB);
       clearTimeout(timerC);
+      clearTimeout(timerD);
+      clearTimeout(timerE);
+      clearTimeout(timerF);
       window.removeEventListener('resize', resetMobileHeaderState);
       if (btnExtra) btnExtra.removeEventListener('click', handleMenuClick);
       if (btnClose) btnClose.removeEventListener('click', handleCloseClick);

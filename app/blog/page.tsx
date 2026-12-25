@@ -55,6 +55,8 @@ export default function Blog() {
                     <Link href={`/blog/${post.slug}`}>
                       <img
                         src={post.image}
+                        loading="lazy"
+                        decoding="async"
                         className="rounded-1 w-100"
                         style={{ height: '240px', objectFit: 'cover' }}
                         alt={post.title}
@@ -70,6 +72,8 @@ export default function Blog() {
                     <div className="mt-auto">
                       <img
                         src="/images/doctor/dr-jeinner-guerra.jpg"
+                        loading="lazy"
+                        decoding="async"
                         className="w-20px me-2 circle"
                         alt="Dr. Jeinner Guerra"
                       />

@@ -54,10 +54,10 @@ export default function GeneralDentistry() {
           <div className="row g-4 align-items-center">
             <div className="col-lg-6">
               <div className="relative">
-                <div className="w-100 pe-5 pb-5 wow scaleIn">
-                  <img src="/images/misc/l1.webp" className="w-100 rounded-1" alt="" />
+                <div className="w-100 pe-5 pb-5 wow scaleIn service-hero-media">
+                  <img src="/images/misc/l1.webp" decoding="async" className="w-100 rounded-1" alt="General Dentistry Diagnostics" />
                 </div>
-                <img src="/images/misc/s1.webp" className="w-40 rounded-1 abs end-0 bottom-0 z-2 soft-shadow wow scaleIn" data-wow-delay=".2s" alt="" />
+                <img src="/images/misc/s1.webp" loading="lazy" decoding="async" className="w-40 rounded-1 abs end-0 bottom-0 z-2 soft-shadow wow scaleIn service-float-thumb" data-wow-delay=".2s" alt="Clinical Dental Care" />
               </div>
             </div>
             <div className="col-lg-6">

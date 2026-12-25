@@ -1,7 +1,26 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
+import { Inter, Urbanist } from "next/font/google";
 import Script from "next/script";
 import Link from "next/link";
 import "./globals.css";
+
+const inter = Inter({
+  subsets: ["latin"],
+  variable: "--font-inter",
+  display: "swap",
+});
+
+const urbanist = Urbanist({
+  subsets: ["latin"],
+  variable: "--font-urbanist",
+  display: "swap",
+});
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#10244b",
+};
 import HeaderWrapper from "@/components/HeaderWrapper";
 import Preloader from "@/components/Preloader";
 import Footer from "@/components/Footer";
@@ -133,7 +152,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${inter.variable} ${urbanist.variable}`}>
       <head>
         <meta name="google-site-verification" content="9EFcB0dtXdA8TNnLRBYviT7gwfQQjOF30Z6B0jyf41s" />
         <meta name="msvalidate.01" content="DE99200810174477BF8CEFB4BAE4C3E5" />
@@ -154,6 +173,7 @@ export default function RootLayout({
         <link href="/css/swiper.css" rel="stylesheet" type="text/css" />
         <link href="/css/style.css" rel="stylesheet" type="text/css" />
         <link id="colors" href="/css/colors/scheme-01.css" rel="stylesheet" type="text/css" />
+        <link href="/css/responsive-fixes.css" rel="stylesheet" type="text/css" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(clinicJsonLd) }}
@@ -224,7 +244,7 @@ export default function RootLayout({
             </div>
         </div>
         
-        <Script src="/js/plugins.js" strategy="beforeInteractive" />
+        <Script src="/js/plugins.js" strategy="afterInteractive" />
         <Script src="/js/on3step.js" strategy="lazyOnload" />
         <Script src="/js/swiper.js" strategy="lazyOnload" />
         <Script src="/js/custom-marquee.js" strategy="lazyOnload" />

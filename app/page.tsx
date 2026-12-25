@@ -75,7 +75,14 @@ export default function Home() {
             <div className="swiper wow scaleIn">
               <div className="swiper-wrapper">
                 <div className="swiper-slide">
-                  <div className="swiper-inner" style={{ backgroundImage: 'url(/images/slider/1.jpg)', backgroundPosition: 'center', backgroundSize: 'cover', backgroundRepeat: 'no-repeat' }}>
+                  <div className="swiper-inner relative overflow-hidden">
+                    <img
+                      src="/images/slider/1.jpg"
+                      alt="Dr. Jeinner Guerra — Porcelain Veneers and Digital Smile Design"
+                      fetchPriority="high"
+                      decoding="sync"
+                      className="hero-slide-img"
+                    />
                     <div className="sw-overlay op-5"></div>
                     <div className="gradient-edge-left z-2"></div>
                   </div>
@@ -96,7 +103,7 @@ export default function Home() {
         <div className="container relative">
           <div className="row g-4 grid-divider">
             <div className="col-lg-4 col-md-6 mb-sm-30">
-              <div className="d-flex justify-content-center">
+              <div className="d-flex justify-content-start justify-content-md-center">
                 <i className="fs-60 id-color icon_phone"></i>
                 <div className="ms-3">
                   <h4 className="mb-0">Patient Concierge &amp; WhatsApp</h4>
@@ -106,7 +113,7 @@ export default function Home() {
             </div>
 
             <div className="col-lg-4 col-md-6 mb-sm-30">
-              <div className="d-flex justify-content-center">
+              <div className="d-flex justify-content-start justify-content-md-center">
                 <i className="fs-60 id-color icon_clock"></i>
                 <div className="ms-3">
                   <h4 className="mb-0">Consultation Hours</h4>
@@ -116,7 +123,7 @@ export default function Home() {
             </div>
 
             <div className="col-lg-4 col-md-6 mb-sm-30">
-              <div className="d-flex justify-content-center">
+              <div className="d-flex justify-content-start justify-content-md-center">
                 <i className="fs-60 id-color icon_mail"></i>
                 <div className="ms-3">
                   <h4 className="mb-0">Email Us</h4>
@@ -137,7 +144,7 @@ export default function Home() {
                   <div className="row g-4">
                     <div className="col-lg-12">
                       <div className=" rounded-1 overflow-hidden wow zoomIn">
-                        <img src="/images/misc/p1.webp" className="w-100 wow scaleIn" alt="Dental Consultation at Dr. Jeinner Guerra Studio" />
+                        <img src="/images/misc/p1.webp" loading="lazy" decoding="async" className="w-100 wow scaleIn" alt="Dental Consultation at Dr. Jeinner Guerra Studio" />
                       </div>
                     </div>
                   </div>
@@ -147,7 +154,7 @@ export default function Home() {
                     <div className="spacer-single sm-hide"></div>
                     <div className="col-lg-12">
                       <div className=" rounded-1 overflow-hidden wow zoomIn" data-wow-delay=".3s">
-                        <img src="/images/misc/p2.webp" className="w-100 wow scaleIn" alt="Comfortable Patient Care" data-wow-delay=".3s" />
+                        <img src="/images/misc/p2.webp" loading="lazy" decoding="async" className="w-100 wow scaleIn" alt="Comfortable Patient Care" data-wow-delay=".3s" />
                       </div>
                     </div>
                   </div>
@@ -311,16 +318,16 @@ export default function Home() {
               <div className="row g-4 align-items-center">
                 <div className="col-6 text-end">
                   <div className="w-80 rounded-1 overflow-hidden mb-25 wow zoomIn d-inline-block">
-                    <img src="/images/editorial/veneers-craft.jpg" className="w-100 wow scaleIn" style={{ aspectRatio: '4 / 3', objectFit: 'cover' }} alt="Porcelain Veneers and Shade Guide" />
+                    <img src="/images/editorial/veneers-craft.jpg" loading="lazy" decoding="async" className="w-100 wow scaleIn" style={{ aspectRatio: '4 / 3', objectFit: 'cover' }} alt="Porcelain Veneers and Shade Guide" />
                   </div>
                   <div className="w-100 rounded-1 overflow-hidden mb-25 wow zoomIn d-inline-block">
-                    <img src="/images/editorial/digital-smile-3d.jpg" className="w-100 wow scaleIn" style={{ aspectRatio: '4 / 3', objectFit: 'cover' }} alt="3D Digital Smile Design Studio" />
+                    <img src="/images/editorial/digital-smile-3d.jpg" loading="lazy" decoding="async" className="w-100 wow scaleIn" style={{ aspectRatio: '4 / 3', objectFit: 'cover' }} alt="3D Digital Smile Design Studio" />
                   </div>
                 </div>
 
                 <div className="col-6">
                   <div className="w-100 rounded-1 overflow-hidden mb-25 wow zoomIn d-inline-block">
-                    <img src="/images/editorial/smile-lifestyle.jpg" className="w-100 wow scaleIn" style={{ aspectRatio: '4 / 5', objectFit: 'cover', objectPosition: 'center top' }} alt="Natural Confident Smile Design Result" />
+                    <img src="/images/editorial/smile-lifestyle.jpg" loading="lazy" decoding="async" className="w-100 wow scaleIn" style={{ aspectRatio: '4 / 5', objectFit: 'cover', objectPosition: 'center top' }} alt="Natural Confident Smile Design Result" />
                   </div>
                 </div>
               </div>
@@ -397,7 +404,7 @@ export default function Home() {
             <div className="col-lg-8 text-center">
               <div className="subtitle id-color wow fadeInUp mb-3">Patient Education</div>
               <h2 className="wow fadeInUp" data-wow-delay=".2s">Veneer &amp; Smile Design Guides</h2>
-              <p className="col-lg-9 offset-lg-2 mb-0 wow fadeInUp">Honest, research-backed guides written to help USA and international patients compare treatments, plan timelines, and care for porcelain veneers.</p>
+              <p className="col-lg-10 mx-auto mb-0 wow fadeInUp">Honest, research-backed guides written to help USA and international patients compare treatments, plan timelines, and care for porcelain veneers.</p>
               <div className="spacer-single"></div>
             </div>
           </div>
@@ -408,6 +415,8 @@ export default function Home() {
                   <Link href={`/blog/${post.slug}`}>
                     <img
                       src={post.image}
+                      loading="lazy"
+                      decoding="async"
                       className="w-100"
                       style={{ height: '210px', objectFit: 'cover' }}
                       alt={post.title}
@@ -439,8 +448,8 @@ export default function Home() {
             <div className="col-md-8">
               <h3 className="mb-0 fs-32">Ready to plan your porcelain veneers or smile consultation?</h3>
             </div>
-            <div className="col-md-4 text-md-end">
-              <Link className="btn-main btn-line fx-slide me-2" href="/blog"><span>Read Guides</span></Link>
+            <div className="col-md-4 d-flex flex-wrap gap-2 justify-content-md-end">
+              <Link className="btn-main btn-line fx-slide" href="/blog"><span>Read Guides</span></Link>
               <Link className="btn-main btn-line fx-slide" href="/booking"><span>Book Consultation</span></Link>
             </div>
           </div>

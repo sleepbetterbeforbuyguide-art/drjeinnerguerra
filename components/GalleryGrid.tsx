@@ -91,7 +91,14 @@ export default function GalleryGrid() {
                   View
                 </div>
                 <div className="absolute start-0 w-100 h-100 overlay-black-5 hover-op-1 z-2"></div>
-                <img src={item.image} className="w-100 hover-scale-1-2" alt={item.label} />
+                <img
+                  src={item.image}
+                  loading="lazy"
+                  decoding="async"
+                  className="w-100 hover-scale-1-2"
+                  style={{ aspectRatio: '4 / 3', objectFit: 'cover' }}
+                  alt={item.label}
+                />
               </div>
             </a>
           </div>

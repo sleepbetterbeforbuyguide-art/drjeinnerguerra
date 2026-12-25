@@ -1,0 +1,191 @@
+/* ==========================================================================
+   Core Web Vitals & Full Mobile/Tablet/Desktop Responsive Overrides
+   Loaded after style.css & scheme-01.css
+   ========================================================================== */
+
+:root {
+  --body-font: var(--font-inter), "Inter", Helvetica, Arial, sans-serif;
+  --heading-font: var(--font-urbanist), "Urbanist", Helvetica, Arial, sans-serif;
+}
+
+/* Eliminate preloader LCP delay completely */
+#de-loader {
+  display: none !important;
+}
+
+/* Prevent horizontal overflow on all viewports while keeping sticky/position working */
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip !important;
+}
+
+body {
+  font-family: var(--body-font);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--heading-font);
+  overflow-wrap: break-word;
+}
+
+p, li, a, span, blockquote {
+  overflow-wrap: break-word;
+}
+
+img,
+svg,
+video {
+  max-width: 100%;
+}
+
+/* Hero LCP image rendering & aspect stability */
+.hero-slide-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: 0;
+}
+
+/* Service page floating quote card: absolute on >=576px, clean stacked block on mobile */
+@media (max-width: 575.98px) {
+  .service-hero-media {
+    padding-right: 0 !important;
+    padding-bottom: 0 !important;
+  }
+
+  .service-float-card {
+    position: relative !important;
+    width: 100% !important;
+    margin-top: 16px;
+    right: auto !important;
+    bottom: auto !important;
+  }
+
+  .service-float-thumb {
+    display: none !important;
+  }
+}
+
+/* Fluid responsive typography & spacing for tablet & mobile */
+@media (max-width: 1199.98px) {
+  :root {
+    --h1-font-size: clamp(2.1rem, 4.2vw, 3.25rem);
+    --h2-font-size: clamp(1.65rem, 3.2vw, 2.5rem);
+    --h3-font-size: clamp(1.3rem, 2.2vw, 1.625rem);
+  }
+}
+
+@media (max-width: 991.98px) {
+  .mh-800 {
+    min-height: 540px !important;
+  }
+
+  .mh-800 .abs-centered {
+    padding-top: 90px;
+    padding-bottom: 36px;
+  }
+
+  #subheader {
+    padding: 115px 0 48px 0 !important;
+  }
+
+  #subheader .crumb {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 10px;
+  }
+
+  /* Comfortable touch targets on mobile header */
+  header.header-mobile #menu-btn,
+  header.header-mobile #btn-extra {
+    min-width: 40px;
+    min-height: 40px;
+  }
+
+  .brand-logo-wrap img {
+    max-width: 175px;
+    height: auto !important;
+  }
+
+  .d-tab-nav {
+    justify-content: flex-start !important;
+    gap: 8px !important;
+  }
+
+  .d-tab-nav li {
+    font-size: 14px;
+    padding: 8px 14px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  section {
+    padding-top: 56px !important;
+    padding-bottom: 56px !important;
+  }
+
+  .mh-800 {
+    min-height: 500px !important;
+  }
+
+  .mh-800 h1 {
+    font-size: clamp(1.75rem, 7vw, 2.35rem) !important;
+    line-height: 1.18 !important;
+    margin-bottom: 16px !important;
+  }
+
+  .p-40 {
+    padding: 24px !important;
+  }
+
+  .cols-2 {
+    column-count: 1 !important;
+  }
+
+  /* Prevent mobile iOS zoom on form controls */
+  input.form-control,
+  select.form-control,
+  textarea.form-control {
+    font-size: 16px !important;
+  }
+
+  .subfooter .de-flex {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 12px;
+  }
+
+  .subfooter .menu-simple {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    padding-left: 0;
+  }
+
+  /* Blog & long headings wrapping */
+  .blog-read h1,
+  .blog-read h2,
+  .blog-read h3 {
+    line-height: 1.25;
+  }
+}
+
+@media (max-width: 479.98px) {
+  .brand-logo-wrap img {
+    max-width: 148px;
+  }
+
+  .menu_side_area .btn-main {
+    padding: 8px 12px !important;
+    font-size: 12px !important;
+  }
+
+  #btn-extra {
+    display: none !important;
+  }
+}

@@ -55,10 +55,10 @@ export default function CosmeticDentistry() {
           <div className="row g-4 align-items-center">
             <div className="col-lg-7">
               <div className="relative">
-                <div className="w-100 pe-5 pb-5 wow scaleIn">
-                  <img src="/images/editorial/veneers-craft.jpg" className="w-100 rounded-1" alt="Ultra-Thin Porcelain Veneers and Shade Guide" />
+                <div className="w-100 pe-5 pb-5 wow scaleIn service-hero-media">
+                  <img src="/images/editorial/veneers-craft.jpg" decoding="async" className="w-100 rounded-1" alt="Ultra-Thin Porcelain Veneers and Shade Guide" />
                 </div>
-                <div className="bg-color rounded-1 text-light w-50 p-4 abs end-0 bottom-0 z-2 soft-shadow wow scaleIn" data-wow-delay=".2s">
+                <div className="bg-color rounded-1 text-light w-50 p-4 abs end-0 bottom-0 z-2 soft-shadow wow scaleIn service-float-card" data-wow-delay=".2s">
                   <i className="fa fa-quote-left fs-32 abs"></i>
                   <h4 className="ps-50">Your natural beauty begins with a confident smile</h4>
                 </div>
