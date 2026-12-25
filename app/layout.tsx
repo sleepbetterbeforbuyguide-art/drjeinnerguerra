@@ -171,9 +171,9 @@ export default function RootLayout({
         <link href="/css/bootstrap.min.css" rel="stylesheet" type="text/css" id="bootstrap" />
         <link href="/css/plugins.css" rel="stylesheet" type="text/css" />
         <link href="/css/swiper.css" rel="stylesheet" type="text/css" />
-        <link href="/css/style.css" rel="stylesheet" type="text/css" />
+        <link href="/css/style.css?v=2027" rel="stylesheet" type="text/css" />
         <link id="colors" href="/css/colors/scheme-01.css" rel="stylesheet" type="text/css" />
-        <link href="/css/responsive-fixes.css" rel="stylesheet" type="text/css" />
+        <link href="/css/responsive-fixes.css?v=2027" rel="stylesheet" type="text/css" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(clinicJsonLd) }}
@@ -245,7 +245,7 @@ export default function RootLayout({
         </div>
         
         <Script src="/js/plugins.js" strategy="afterInteractive" />
-        <Script src="/js/on3step.js" strategy="lazyOnload" />
+        <Script src="/js/on3step.js?v=2027" strategy="lazyOnload" />
         <Script src="/js/swiper.js" strategy="lazyOnload" />
         <Script src="/js/custom-marquee.js" strategy="lazyOnload" />
       </body>
