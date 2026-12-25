@@ -110,69 +110,68 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
 
       <section>
         <div className="container">
-          <div className="row g-5">
+          <div className="row g-4 g-lg-5">
             <div className="col-lg-8">
-              {/* Author Bar */}
-              <div className="d-flex flex-wrap justify-content-between align-items-center gap-3 pb-3 mb-4 border-bottom">
-                <div className="d-flex align-items-center">
+              {/* Compact Author & Rating Bar */}
+              <div className="d-flex justify-content-between align-items-center gap-2 pb-3 mb-4 border-bottom">
+                <div className="d-flex align-items-center min-w-0">
                   <img
                     src="/images/doctor/dr-jeinner-guerra.jpg"
-                    className="w-50px circle me-3"
-                    alt="Dr. Jeinner Guerra cosmetic dentist"
+                    className="circle me-2 me-sm-3 flex-shrink-0"
+                    style={{ width: '44px', height: '44px', objectFit: 'cover' }}
+                    alt="Dr. Jeinner Guerra"
                   />
-                  <div>
-                    <div className="fw-bold text-dark">
-                      Written &amp; Clinically Reviewed by{' '}
+                  <div className="min-w-0">
+                    <div className="fw-bold text-dark fs-15 lh-sm">
+                      Reviewed by{' '}
                       <Link href="/about" className="id-color">Dr. Jeinner Guerra</Link>
                     </div>
-                    <div className="fs-14 text-muted">
-                      Updated {review.updatedDate} · Written for US &amp; International Readers ({siteConfig.languages})
+                    <div className="fs-13 text-muted mt-1">
+                      Updated {review.updatedDate}
                     </div>
                   </div>
                 </div>
-                <div className="bg-color text-white px-3 py-2 rounded-1 fw-bold">
-                  Dentist Score: {review.overallScore.toFixed(1)} / 5.0
+                <div className="bg-color text-white px-2 px-sm-3 py-2 rounded-1 fw-bold fs-14 flex-shrink-0 text-nowrap">
+                  ★ {review.overallScore.toFixed(1)} / 5.0
                 </div>
               </div>
 
               {/* Short Verdict & Product Hero */}
-              <div className="bg-color-op-1 rounded-1 p-4 mb-5">
-                <div className="row g-4 align-items-center">
+              <div className="bg-color-op-1 rounded-1 p-3 p-md-4 mb-4 mb-md-5">
+                <div className="row g-3 g-md-4 align-items-center">
                   <div className="col-md-5">
                     <div className="bg-white rounded-1 p-3 text-center">
                       <img
                         src={review.image}
                         decoding="async"
                         className="w-100"
-                        style={{ maxHeight: '280px', objectFit: 'contain' }}
+                        style={{ maxHeight: '240px', objectFit: 'contain' }}
                         alt={review.imageAlt}
                       />
                     </div>
                   </div>
                   <div className="col-md-7">
-                    <div className="subtitle id-color mb-1">{review.productName} Review: The Short Verdict</div>
-                    <h2 className="fs-24 mb-2">{review.verdictTitle}</h2>
+                    <div className="subtitle id-color mb-1">Short Verdict</div>
+                    <h2 className="fs-22 fs-md-24 mb-2">{review.verdictTitle}</h2>
                     <p className="mb-3">{review.summary}</p>
-                    <div className="d-flex flex-wrap gap-2">
-                      <a
-                        href={review.officialUrl}
-                        target="_blank"
-                        rel="nofollow noopener noreferrer"
-                        className="btn-main"
-                      >
-                        <span>Visit Official {review.productName} Site</span>
-                      </a>
-                    </div>
+                    <a
+                      href={review.officialUrl}
+                      target="_blank"
+                      rel="nofollow noopener noreferrer"
+                      className="btn-main w-100 w-sm-auto text-center"
+                    >
+                      <span>Visit Official {review.productName} Site</span>
+                    </a>
                   </div>
                 </div>
                 {review.certificationsImage && (
-                  <div className="bg-white rounded-1 p-3 mt-3 text-center">
+                  <div className="bg-white rounded-1 p-2 p-md-3 mt-3 text-center">
                     <img
                       src={review.certificationsImage}
                       loading="lazy"
                       decoding="async"
                       className="img-fluid"
-                      style={{ maxHeight: '72px', objectFit: 'contain' }}
+                      style={{ maxHeight: '60px', objectFit: 'contain' }}
                       alt={review.certificationsImageAlt || `${review.productName} manufacturing certifications`}
                     />
                   </div>

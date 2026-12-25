@@ -43,9 +43,7 @@ export default function BlogArticleView({ post }: { post: BlogPost }) {
         <div className="container relative z-2">
           <div className="row justify-content-center">
             <div className="col-lg-10">
-              <div className="subtitle mb-2">{post.category} · {post.readTime}</div>
               <h1 className="wow fadeInUp">{post.title}</h1>
-              <div className="border-bottom my-3"></div>
               <ul className="crumb wow fadeInDown">
                 <li><Link href="/">Home</Link></li>
                 <li><Link href="/blog">Dental Guides</Link></li>
@@ -58,14 +56,15 @@ export default function BlogArticleView({ post }: { post: BlogPost }) {
 
       <section>
         <div className="container">
-          <div className="row gx-5">
+          <div className="row g-4 g-lg-5">
             <div className="col-lg-8">
               <div className="blog-read">
                 <div className="post-text">
                   <div className="d-flex align-items-center mb-4">
                     <img
                       src="/images/doctor/dr-jeinner-guerra.jpg"
-                      className="w-50px circle me-3"
+                      className="circle me-3 flex-shrink-0"
+                      style={{ width: '44px', height: '44px', objectFit: 'cover' }}
                       alt="Dr. Jeinner Guerra"
                     />
                     <div>
