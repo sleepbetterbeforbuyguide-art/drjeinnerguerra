@@ -75,7 +75,7 @@ export default function GeneralDentistry() {
             <div className="col-lg-4 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Routine Exams & Cleanings</h4>
+                  <h3 className="h4">Routine Exams & Cleanings</h3>
                   <p className="mb-0">Keep your teeth and gums healthy with regular check-ups and cleanings.</p>
                 </div>
               </div>
@@ -84,7 +84,7 @@ export default function GeneralDentistry() {
             <div className="col-lg-4 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Digital X-rays & Diagnostics</h4>
+                  <h3 className="h4">Digital X-rays & Diagnostics</h3>
                   <p className="mb-0">Quick, safe imaging to detect hidden dental issues early.</p>
                 </div>
               </div>
@@ -93,7 +93,7 @@ export default function GeneralDentistry() {
             <div className="col-lg-4 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Tooth-Colored Fillings</h4>
+                  <h3 className="h4">Tooth-Colored Fillings</h3>
                   <p className="mb-0">Natural-looking solutions to treat cavities and restore strength to your teeth.</p>
                 </div>
               </div>
@@ -102,7 +102,7 @@ export default function GeneralDentistry() {
             <div className="col-lg-4 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Tooth Extractions</h4>
+                  <h3 className="h4">Tooth Extractions</h3>
                   <p className="mb-0">Comfortable, gentle removal of damaged or problematic teeth.</p>
                 </div>
               </div>
@@ -111,7 +111,7 @@ export default function GeneralDentistry() {
             <div className="col-lg-4 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Root Canal Therapy</h4>
+                  <h3 className="h4">Root Canal Therapy</h3>
                   <p className="mb-0">Save infected teeth with this pain-relieving, tooth-saving procedure.</p>
                 </div>
               </div>
@@ -120,7 +120,7 @@ export default function GeneralDentistry() {
             <div className="col-lg-4 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Gum Disease Treatment</h4>
+                  <h3 className="h4">Gum Disease Treatment</h3>
                   <p className="mb-0">Non-surgical and deep-cleaning options to treat gingivitis and periodontitis.</p>
                 </div>
               </div>

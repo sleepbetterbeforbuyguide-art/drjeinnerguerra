@@ -88,7 +88,7 @@ export default function Orthodontics() {
             <div className="col-lg-4 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Traditional Metal Braces</h4>
+                  <h3 className="h4">Traditional Metal Braces</h3>
                   <p className="mb-0">The most common and reliable method for straightening teeth and correcting bite issues for all ages.</p>
                 </div>
               </div>
@@ -97,7 +97,7 @@ export default function Orthodontics() {
             <div className="col-lg-4 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Ceramic Braces</h4>
+                  <h3 className="h4">Ceramic Braces</h3>
                   <p className="mb-0">A more discreet alternative to metal braces, using clear or tooth-colored materials that blend with your smile.</p>
                 </div>
               </div>
@@ -106,7 +106,7 @@ export default function Orthodontics() {
             <div className="col-lg-4 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Invisalign / Clear Aligners</h4>
+                  <h3 className="h4">Invisalign / Clear Aligners</h3>
                   <p className="mb-0">Virtually invisible aligners that offer a comfortable, removable, and discreet way to straighten teeth.</p>
                 </div>
               </div>
@@ -115,7 +115,7 @@ export default function Orthodontics() {
             <div className="col-lg-4 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Early Orthodontic Treatment</h4>
+                  <h3 className="h4">Early Orthodontic Treatment</h3>
                   <p className="mb-0">Interventions for children to guide proper jaw growth and prevent more serious issues later.</p>
                 </div>
               </div>
@@ -124,7 +124,7 @@ export default function Orthodontics() {
             <div className="col-lg-4 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Retainers</h4>
+                  <h3 className="h4">Retainers</h3>
                   <p className="mb-0">Essential appliances to maintain your new smile after braces or aligner treatment.</p>
                 </div>
               </div>
@@ -133,7 +133,7 @@ export default function Orthodontics() {
             <div className="col-lg-4 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Surgical Orthodontics</h4>
+                  <h3 className="h4">Surgical Orthodontics</h3>
                   <p className="mb-0">Orthodontic treatment combined with surgery to correct severe jaw misalignments and bite problems.</p>
                 </div>
               </div>
@@ -158,7 +158,7 @@ export default function Orthodontics() {
                       <img src="/images/ui/check-white.png" className="w-100" alt="" />
                     </span>
                     <div className="ps-90">
-                      <h5>Experienced Team</h5>
+                      <h3 className="h5">Experienced Team</h3>
                       <p className="mb-0">Our board-certified orthodontists have years of experience providing top-quality care with the latest techniques and technology in orthodontics.</p>
                     </div>
                   </div>
@@ -170,7 +170,7 @@ export default function Orthodontics() {
                       <img src="/images/ui/check-white.png" className="w-100" alt="" />
                     </span>
                     <div className="ps-90">
-                      <h5>Personalized Treatment Plans</h5>
+                      <h3 className="h5">Personalized Treatment Plans</h3>
                       <p className="mb-0">We take the time to understand your unique needs and create a treatment plan tailored specifically to you.</p>
                     </div>
                   </div>
@@ -182,7 +182,7 @@ export default function Orthodontics() {
                       <img src="/images/ui/check-white.png" className="w-100" alt="" />
                     </span>
                     <div className="ps-90">
-                      <h5>Comfortable Environment</h5>
+                      <h3 className="h5">Comfortable Environment</h3>
                       <p className="mb-0">We strive to create a welcoming, stress-free atmosphere for patients of all ages, making each visit enjoyable and relaxing.</p>
                     </div>
                   </div>
@@ -194,7 +194,7 @@ export default function Orthodontics() {
                       <img src="/images/ui/check-white.png" className="w-100" alt="" />
                     </span>
                     <div className="ps-90">
-                      <h5>Advanced Technology</h5>
+                      <h3 className="h5">Advanced Technology</h3>
                       <p className="mb-0">We use state-of-the-art tools, such as digital X-rays and 3D imaging, to ensure the most accurate diagnosis and treatment plan for you.</p>
                     </div>
                   </div>
@@ -206,7 +206,7 @@ export default function Orthodontics() {
                       <img src="/images/ui/check-white.png" className="w-100" alt="" />
                     </span>
                     <div className="ps-90">
-                      <h5>Flexible Payment Plans</h5>
+                      <h3 className="h5">Flexible Payment Plans</h3>
                       <p className="mb-0">We offer various payment options to make orthodontic care accessible to everyone, including financing and insurance assistance.</p>
                     </div>
                   </div>
@@ -218,7 +218,7 @@ export default function Orthodontics() {
                       <img src="/images/ui/check-white.png" className="w-100" alt="" />
                     </span>
                     <div className="ps-90">
-                      <h5>Proven Results</h5>
+                      <h3 className="h5">Proven Results</h3>
                       <p className="mb-0">We have helped thousands of patients achieve their dream smiles, delivering beautiful, long-lasting results that boost both oral health and confidence.</p>
                     </div>
                   </div>

@@ -52,28 +52,28 @@ export default function Dentists() {
                   </div>
                   <div className="col-md-8">
                     <div className="h-100 p-40">
-                      <h3 className="mb-0">Dr. Jeinner Guerra</h3>
+                      <h2 className="h3 mb-0">Dr. Jeinner Guerra</h2>
                       <p className="id-color">Founder · Cosmetic Dentistry, Veneers &amp; Oral Rehabilitation</p>
 
-                      <h4>Specialization</h4>
+                      <h3 className="h4">Specialization</h3>
                       <p>Cosmetic Dentistry, Ultra-Thin Porcelain Veneers (Lentes Cerámicos), Digital Smile Design &amp; Oral Rehabilitation</p>
 
-                      <h4>International Teaching &amp; Credentials</h4>
+                      <h3 className="h4">International Teaching &amp; Credentials</h3>
                       <ul className="ul-check">
                         <li>Expert Faculty &amp; Clinical Instructor — Biodentium Academy (International Veneer Courses)</li>
                         <li>Minimally Invasive Ceramic Veneers &amp; Full-Mouth Aesthetic Rehabilitation</li>
                       </ul>
 
-                      <h4>Focus</h4>
+                      <h3 className="h4">Focus</h3>
                       <ul className="ul-check">
                         <li>Bespoke Smile Makeovers for USA &amp; International Patients</li>
                         <li>Bilingual Clinical Care (English &amp; Español)</li>
                       </ul>
 
                       <div className="sc-icons mt-4">
-                        <a href={siteConfig.instagramUrl} target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i className="fa-brands fa-instagram"></i></a>
-                        <a href={siteConfig.whatsappUrl} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i className="fa-brands fa-whatsapp"></i></a>
-                        <Link href="/booking" aria-label="Book"><i className="fa-regular fa-calendar-check"></i></Link>
+                        <a href={siteConfig.instagramUrl} target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i className="fa-brands fa-instagram"></i><span className="visually-hidden">Instagram</span></a>
+                        <a href={siteConfig.whatsappUrl} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i className="fa-brands fa-whatsapp"></i><span className="visually-hidden">WhatsApp</span></a>
+                        <Link href="/booking" aria-label="Book Appointment"><i className="fa-regular fa-calendar-check"></i><span className="visually-hidden">Book Appointment</span></Link>
                       </div>
 
                     </div>
@@ -92,13 +92,13 @@ export default function Dentists() {
                   </div>
                   <div className="col-md-8">
                     <div className="h-100 p-40">
-                      <h3 className="mb-0">Oral Rehabilitation &amp; Periodontics Unit</h3>
+                      <h2 className="h3 mb-0">Oral Rehabilitation &amp; Periodontics Unit</h2>
                       <p className="id-color">Restorative &amp; Gum Aesthetics</p>
 
-                      <h4>Clinical Scope</h4>
+                      <h3 className="h4">Clinical Scope</h3>
                       <p>Comprehensive occlusal diagnostics, gum contouring, and periodontal preparation for long-lasting veneer and implant integration.</p>
 
-                      <h4>Capabilities</h4>
+                      <h3 className="h4">Capabilities</h3>
                       <ul className="ul-check">
                         <li>Laser Gum Contouring &amp; Soft-Tissue Harmony</li>
                         <li>Implant-Supported Prosthetics &amp; Crowns</li>
@@ -120,13 +120,13 @@ export default function Dentists() {
                   </div>
                   <div className="col-md-8">
                     <div className="h-100 p-40">
-                      <h3 className="mb-0">Digital Smile Design &amp; Ceramic Lab</h3>
+                      <h2 className="h3 mb-0">Digital Smile Design &amp; Ceramic Lab</h2>
                       <p className="id-color">3D Diagnostics &amp; Master Ceramists</p>
 
-                      <h4>Workflow</h4>
+                      <h3 className="h4">Workflow</h3>
                       <p>Intraoral 3D scanning, facial proportion mapping, and hand-layered ceramic craftsmanship for natural translucency.</p>
 
-                      <h4>Precision Standards</h4>
+                      <h3 className="h4">Precision Standards</h3>
                       <ul className="ul-check">
                         <li>Digital Mock-Up Trial Before Final Bonding</li>
                         <li>Custom Shade &amp; Texture Matching</li>
@@ -148,13 +148,13 @@ export default function Dentists() {
                   </div>
                   <div className="col-md-8">
                     <div className="h-100 p-40">
-                      <h3 className="mb-0">International Patient Concierge</h3>
+                      <h2 className="h3 mb-0">International Patient Concierge</h2>
                       <p className="id-color">USA &amp; Global Travel Coordination</p>
 
-                      <h4>Support</h4>
+                      <h3 className="h4">Support</h3>
                       <p>Dedicated bilingual coordinators guiding out-of-country patients from virtual pre-evaluation through post-treatment follow-up.</p>
 
-                      <h4>Services</h4>
+                      <h3 className="h4">Services</h3>
                       <ul className="ul-check">
                         <li>Virtual Photo &amp; Radiograph Pre-Screening</li>
                         <li>English &amp; Español Appointment Coordination</li>

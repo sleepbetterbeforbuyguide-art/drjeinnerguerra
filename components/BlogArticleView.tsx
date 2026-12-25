@@ -80,7 +80,7 @@ export default function BlogArticleView({ post }: { post: BlogPost }) {
 
                   {post.sections.map((section) => (
                     <div key={section.heading} className="mb-4">
-                      <h3>{section.heading}</h3>
+                      <h2 className="h3">{section.heading}</h2>
                       {section.paragraphs.map((para, idx) => (
                         <p key={idx}>{para}</p>
                       ))}
@@ -95,13 +95,13 @@ export default function BlogArticleView({ post }: { post: BlogPost }) {
                   ))}
 
                   <div className="p-4 bg-color-op-1 rounded-1 mt-4 mb-4">
-                    <h4 className="mb-2">Clinical Takeaway</h4>
+                    <h2 className="h4 mb-2">Clinical Takeaway</h2>
                     <p className="mb-0">{post.keyTakeaway}</p>
                   </div>
 
                   <div className="p-4 bg-dark text-light rounded-1 d-md-flex align-items-center justify-content-between">
                     <div className="mb-3 mb-md-0 me-md-3">
-                      <h4 className="mb-1 text-white">Ready for a Virtual Smile Assessment?</h4>
+                      <h2 className="h4 mb-1 text-white">Ready for a Virtual Smile Assessment?</h2>
                       <p className="mb-0 op-8">Send photos for a personalized porcelain veneer or Digital Smile Design review with Dr. Jeinner Guerra&apos;s bilingual team.</p>
                     </div>
                     <Link href="/booking" className="btn-main flex-shrink-0">
@@ -114,7 +114,7 @@ export default function BlogArticleView({ post }: { post: BlogPost }) {
 
             <div className="col-lg-4">
               <div className="widget widget-post">
-                <h4>More Patient Guides</h4>
+                <h2 className="h4">More Patient Guides</h2>
                 <ul className="de-bloglist-type-1">
                   {otherPosts.map((item) => (
                     <li key={item.slug}>
@@ -123,7 +123,7 @@ export default function BlogArticleView({ post }: { post: BlogPost }) {
                       </div>
                       <div className="d-content">
                         <Link href={`/blog/${item.slug}`}>
-                          <h4>{item.title}</h4>
+                          <h3 className="h5">{item.title}</h3>
                         </Link>
                         <div className="d-date">{item.dateFull}</div>
                       </div>
@@ -133,14 +133,14 @@ export default function BlogArticleView({ post }: { post: BlogPost }) {
               </div>
 
               <div className="widget widget-text">
-                <h4>About Dr. Jeinner Guerra</h4>
+                <h2 className="h4">About Dr. Jeinner Guerra</h2>
                 <p>
                   Dr. Jeinner Guerra ({siteConfig.instagramHandle}) specializes in ultra-thin porcelain veneers (lentes cerámicos), Digital Smile Design, and oral rehabilitation—supporting patients from the USA and worldwide in English and Español.
                 </p>
               </div>
 
               <div className="widget widget_tags">
-                <h4>Topics</h4>
+                <h2 className="h4">Topics</h2>
                 <ul>
                   <li><Link href="/services/cosmetic-dentistry">Porcelain Veneers</Link></li>
                   <li><Link href="/blog/what-are-lentes-ceramicos-ultra-thin-veneers-guide">Lentes Cerámicos</Link></li>

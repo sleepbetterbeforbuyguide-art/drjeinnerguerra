@@ -21,6 +21,7 @@ export default function Header({
                 {/* logo begin */}
                 <div id="logo">
                   <Link href="/" aria-label="Dr. Jeinner Guerra Home">
+                    <span className="visually-hidden">Dr. Jeinner Guerra Home</span>
                     <span className="logo-main logo">
                       <BrandLogo variant={isLightHeader ? 'dark' : 'white'} />
                     </span>

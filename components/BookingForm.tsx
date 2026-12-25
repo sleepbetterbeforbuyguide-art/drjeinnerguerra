@@ -52,7 +52,7 @@ export default function BookingForm() {
     <div className="relative">
       {status === 'success' ? (
         <div id="success_message_col" className="success p-40 h-100" style={{ display: 'block' }}>
-          <h3>Consultation Request Received</h3>
+          <h2 className="h3">Consultation Request Received</h2>
           <p>Thank you for reaching out to Dr. Jeinner Guerra&apos;s dental concierge team. We will confirm your appointment shortly.</p>
           <button
             type="button"
@@ -66,7 +66,7 @@ export default function BookingForm() {
         <form ref={formRef} name="bookingForm" id="booking_form" onSubmit={handleSubmit}>
           <div className="row g-4">
             <div className="col-lg-12">
-              <h3 className="mb-3"><i className="fa fa-envelope-o id-color me-2"></i> Book Your Smile Consultation</h3>
+              <h2 className="h3 mb-3"><i className="fa fa-envelope-o id-color me-2"></i> Book Your Smile Consultation</h2>
               <p>Schedule your in-person or international virtual consultation with Dr. Jeinner Guerra&apos;s team (English &amp; Español).</p>
               <div className="relative">
                 <select name="service" id="service" className="form-control" defaultValue="" required>

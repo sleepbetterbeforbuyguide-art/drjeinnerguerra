@@ -32,7 +32,7 @@ export default function GalleryGrid() {
           <ul id="filters" className="wow fadeInUp" data-wow-delay="0s">
             <li>
               <a
-                href="#"
+                href="#gallery"
                 onClick={(e) => {
                   e.preventDefault();
                   setFilter('*');
@@ -44,7 +44,7 @@ export default function GalleryGrid() {
             </li>
             <li>
               <a
-                href="#"
+                href="#gallery"
                 onClick={(e) => {
                   e.preventDefault();
                   setFilter('dentists');
@@ -56,7 +56,7 @@ export default function GalleryGrid() {
             </li>
             <li>
               <a
-                href="#"
+                href="#gallery"
                 onClick={(e) => {
                   e.preventDefault();
                   setFilter('services');
@@ -68,7 +68,7 @@ export default function GalleryGrid() {
             </li>
             <li>
               <a
-                href="#"
+                href="#gallery"
                 onClick={(e) => {
                   e.preventDefault();
                   setFilter('facilities');

@@ -8,6 +8,7 @@ export interface PageSeoInput {
   path: string;
   keywords?: string[];
   type?: 'website' | 'article';
+  image?: string;
 }
 
 export function normalizeCanonicalUrl(path: string): string {
@@ -28,8 +29,13 @@ export function buildPageMetadata({
   path,
   keywords,
   type = 'website',
+  image,
 }: PageSeoInput): Metadata {
   const canonicalUrl = normalizeCanonicalUrl(path);
+  const rawImage = image || '/images/og-clinic.jpg';
+  const socialImageUrl = rawImage.startsWith('http')
+    ? rawImage
+    : `${siteConfig.domain}${rawImage.startsWith('/') ? rawImage : `/${rawImage}`}`;
 
   return {
     title: absoluteTitle ? { absolute: title } : title,
@@ -56,11 +62,20 @@ export function buildPageMetadata({
       siteName: siteConfig.brandName,
       type,
       locale: 'en_US',
+      images: [
+        {
+          url: socialImageUrl,
+          width: 1200,
+          height: 630,
+          alt: title,
+        },
+      ],
     },
     twitter: {
       card: 'summary_large_image',
       title,
       description,
+      images: [socialImageUrl],
     },
   };
 }

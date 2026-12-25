@@ -374,3 +374,20 @@ video {
     display: none !important;
   }
 }
+
+footer .footer-heading,
+footer .widget .footer-heading {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 700;
+  text-transform: none;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+#extra-content .drawer-heading {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}

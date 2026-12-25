@@ -49,10 +49,11 @@ export default function Blog() {
                 <div className="overflow-hidden h-100 d-flex flex-column">
                   <div className="relative">
                     <div className="abs z-2 bg-color rounded-2 text-white p-3 pb-2 m-4 text-center fw-600">
-                      <h4 className="fs-36 mb-0 lh-1">{post.dateDay}</h4>
+                      <div className="fs-36 mb-0 lh-1 fw-bold">{post.dateDay}</div>
                       <span>{post.dateMonth}</span>
                     </div>
                     <Link href={`/blog/${post.slug}`}>
+                      <span className="visually-hidden">{post.title}</span>
                       <img
                         src={post.image}
                         loading="lazy"
@@ -66,7 +67,7 @@ export default function Blog() {
 
                   <div className="pt-4 d-flex flex-column flex-grow-1">
                     <Link href={`/blog/${post.slug}`}>
-                      <h4 className="mb-2">{post.title}</h4>
+                      <h2 className="h4 mb-2">{post.title}</h2>
                     </Link>
                     <p className="mb-3 op-8">{post.excerpt}</p>
                     <div className="mt-auto">

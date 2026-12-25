@@ -53,6 +53,7 @@ export default function ReviewsHubClient({ reviews }: { reviews: DentalReview[] 
             <div key={review.slug} className="col-lg-4 col-md-6">
               <div className="bg-light rounded-1 overflow-hidden h-100 d-flex flex-column border">
                 <Link href={`/reviews/${review.slug}`} className="bg-white p-3 d-block border-bottom">
+                  <span className="visually-hidden">{review.productName} Dentist Review</span>
                   <img
                     src={review.image}
                     loading="lazy"

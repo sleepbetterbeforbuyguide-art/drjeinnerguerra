@@ -95,7 +95,7 @@ export default function NotFound() {
             <div className="col-lg-3 col-md-6">
               <div className="border p-4 rounded-1 h-100 d-flex flex-column bg-white">
                 <img src="/images/icons/tooth-2.png" className="w-50px mb-3" alt="" />
-                <h4 className="mb-2">Porcelain Veneers</h4>
+                <h3 className="h4 mb-2">Porcelain Veneers</h3>
                 <p className="mb-3 op-8 flex-grow-1">
                   Ultra-thin lentes cerámicos &amp; Digital Smile Design crafted for natural aesthetics.
                 </p>
@@ -109,7 +109,7 @@ export default function NotFound() {
             <div className="col-lg-3 col-md-6">
               <div className="border p-4 rounded-1 h-100 d-flex flex-column bg-white">
                 <img src="/images/icons/tooth-4.png" className="w-50px mb-3" alt="" />
-                <h4 className="mb-2">E.max &amp; Zirconia Lab</h4>
+                <h3 className="h4 mb-2">E.max &amp; Zirconia Lab</h3>
                 <p className="mb-3 op-8 flex-grow-1">
                   Learn about our ceramic materials and in-house Porcelainveneers LAB S.A.S.
                 </p>
@@ -123,7 +123,7 @@ export default function NotFound() {
             <div className="col-lg-3 col-md-6">
               <div className="border p-4 rounded-1 h-100 d-flex flex-column bg-white">
                 <img src="/images/icons/tooth-1.png" className="w-50px mb-3" alt="" />
-                <h4 className="mb-2">Patient Guides</h4>
+                <h3 className="h4 mb-2">Patient Guides</h3>
                 <p className="mb-3 op-8 flex-grow-1">
                   In-depth 2027 dental guides on timelines, materials, and veneer aftercare.
                 </p>
@@ -137,7 +137,7 @@ export default function NotFound() {
             <div className="col-lg-3 col-md-6">
               <div className="border p-4 rounded-1 h-100 d-flex flex-column bg-white">
                 <img src="/images/icons/tooth-3.png" className="w-50px mb-3" alt="" />
-                <h4 className="mb-2">Contact Concierge</h4>
+                <h3 className="h4 mb-2">Contact Concierge</h3>
                 <p className="mb-3 op-8 flex-grow-1">
                   Speak with our English &amp; Español team in Barranquilla or via WhatsApp.
                 </p>

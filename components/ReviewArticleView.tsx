@@ -135,7 +135,9 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
               <div className="d-flex justify-content-between align-items-center gap-2 pb-3 mb-4 border-bottom">
                 <div className="d-flex align-items-center min-w-0">
                   <img
-                    src="/images/doctor/dr-jeinner-guerra.jpg"
+                    src="/images/doctor/dr-jeinner-guerra-thumb.webp"
+                    width={44}
+                    height={44}
                     className="circle me-2 me-sm-3 flex-shrink-0"
                     style={{ width: '44px', height: '44px', objectFit: 'cover' }}
                     alt="Dr. Jeinner Guerra"
@@ -162,9 +164,11 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                     <div className="bg-white rounded-1 p-3 text-center">
                       <img
                         src={review.image}
+                        width={560}
+                        height={478}
                         decoding="async"
                         className="w-100"
-                        style={{ maxHeight: '240px', objectFit: 'contain' }}
+                        style={{ maxHeight: '240px', height: 'auto', objectFit: 'contain' }}
                         alt={review.imageAlt}
                       />
                     </div>
@@ -187,10 +191,11 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                   <div className="bg-white rounded-1 p-2 p-md-3 mt-3 text-center">
                     <img
                       src={review.certificationsImage}
-                      loading="lazy"
+                      width={760}
+                      height={128}
                       decoding="async"
                       className="img-fluid"
-                      style={{ maxHeight: '60px', objectFit: 'contain' }}
+                      style={{ maxHeight: '60px', width: 'auto', objectFit: 'contain' }}
                       alt={review.certificationsImageAlt || `${review.productName} manufacturing certifications`}
                     />
                   </div>
@@ -234,7 +239,7 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                         <div key={card.title} className={sec.cards && sec.cards.length % 3 === 0 ? 'col-md-4' : 'col-md-6'}>
                           <div className="bg-light p-3 p-md-4 rounded-1 h-100 border">
                             {card.tag && <div className="fs-12 fw-bold id-color mb-1">{card.tag}</div>}
-                            <h4 className="fs-17 mb-2">{card.title}</h4>
+                            <h3 className="fs-17 mb-2">{card.title}</h3>
                             <p className="fs-14 mb-0">{card.detail}</p>
                           </div>
                         </div>
@@ -264,7 +269,7 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                   {review.triageItems.map((item) => (
                     <div key={item.scenario} className="col-md-4">
                       <div className="bg-light p-4 rounded-1 h-100 d-flex flex-column border">
-                        <h4 className="fs-18 mb-2">{item.scenario}</h4>
+                        <h3 className="fs-18 mb-2">{item.scenario}</h3>
                         <p className="fs-14 mb-3 flex-grow-1">{item.guidance}</p>
                         <Link href={item.actionHref} className="btn-plus mt-auto">
                           <i className="fa fa-plus"></i>
@@ -289,7 +294,7 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                         <div key={card.title} className="col-md-4">
                           <div className="bg-light p-3 p-md-4 rounded-1 h-100 border">
                             {card.tag && <div className="fs-12 fw-bold id-color mb-1">{card.tag}</div>}
-                            <h4 className="fs-17 mb-2">{card.title}</h4>
+                            <h3 className="fs-17 mb-2">{card.title}</h3>
                             <p className="fs-14 mb-0">{card.detail}</p>
                           </div>
                         </div>
@@ -316,10 +321,11 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                           <div className="mx-auto mb-3" style={{ maxWidth: '150px' }}>
                             <img
                               src={strain.image}
-                              loading="lazy"
+                              width={300}
+                              height={300}
                               decoding="async"
                               className="w-100 rounded-circle"
-                              style={{ aspectRatio: '1 / 1', objectFit: 'contain' }}
+                              style={{ height: 'auto', aspectRatio: '1 / 1', objectFit: 'contain' }}
                               alt={strain.imageAlt}
                             />
                           </div>
@@ -371,16 +377,17 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                       <div className="col-md-4">
                         <img
                           src={review.blendImage}
-                          loading="lazy"
+                          width={460}
+                          height={358}
                           decoding="async"
                           className="w-100 rounded-1 bg-white p-2"
-                          style={{ maxHeight: '190px', objectFit: 'contain' }}
+                          style={{ maxHeight: '190px', height: 'auto', objectFit: 'contain' }}
                           alt={review.blendImageAlt || `${review.productName} botanical and mineral blend`}
                         />
                       </div>
                     )}
                     <div className={review.blendImage ? 'col-md-8' : 'col-12'}>
-                      <h4 className="fs-18 mb-2">What the {review.productName} Label &amp; Dental Studies Show</h4>
+                      <h3 className="fs-18 mb-2">What the {review.productName} Label &amp; Dental Studies Show</h3>
                       <ul className="mb-0 ps-3">
                         {review.labelNotes.map((note) => (
                           <li key={note} className="mb-2">{note}</li>
@@ -415,14 +422,15 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                         }`}
                       >
                         <div className="subtitle id-color mb-1">{tier.tier}</div>
-                        <h4 className="fs-18 mb-2">{tier.supply}</h4>
+                        <h3 className="fs-18 mb-2">{tier.supply}</h3>
                         <div className="bg-white rounded-1 p-2 mb-3">
                           <img
                             src={tier.image}
-                            loading="lazy"
+                            width={380}
+                            height={328}
                             decoding="async"
                             className="w-100"
-                            style={{ height: '165px', objectFit: 'contain' }}
+                            style={{ height: '165px', width: '100%', objectFit: 'contain' }}
                             alt={tier.imageAlt}
                           />
                         </div>
@@ -448,16 +456,17 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                       <div className="col-md-4 text-center">
                         <img
                           src={review.guaranteeImage}
-                          loading="lazy"
+                          width={480}
+                          height={65}
                           decoding="async"
                           className="img-fluid"
-                          style={{ maxHeight: '70px', objectFit: 'contain' }}
+                          style={{ maxHeight: '70px', width: 'auto', objectFit: 'contain' }}
                           alt={review.guaranteeImageAlt || `${review.productName} 60-day money-back guarantee`}
                         />
                       </div>
                     )}
                     <div className={review.guaranteeImage ? 'col-md-8' : 'col-12'}>
-                      <h4 className="fs-18 mb-2">60-Day Money-Back Guarantee &amp; Official Buying Tips</h4>
+                      <h3 className="fs-18 mb-2">60-Day Money-Back Guarantee &amp; Official Buying Tips</h3>
                       <p className="mb-0">{review.guaranteeDetails}</p>
                     </div>
                   </div>
@@ -477,7 +486,8 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                             <div className="bg-white p-2 border-bottom">
                               <img
                                 src={bonus.image}
-                                loading="lazy"
+                                width={460}
+                                height={333}
                                 decoding="async"
                                 className="w-100 rounded-1"
                                 style={{ height: '185px', objectFit: 'cover' }}
@@ -597,7 +607,7 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                     <div key={st.step} className="col-md-4">
                       <div className="bg-light p-4 rounded-1 h-100 border">
                         <div className="fs-28 fw-bold id-color mb-2">{st.step}</div>
-                        <h4 className="fs-18 mb-2">{st.title}</h4>
+                        <h3 className="fs-18 mb-2">{st.title}</h3>
                         <p className="fs-14 mb-0">{st.detail}</p>
                       </div>
                     </div>
@@ -648,7 +658,7 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                 <h2 className="mb-3">{review.productName} Side Effects and Safety Guidance</h2>
                 <p className="mb-3">{review.safetyConsiderations.summary}</p>
                 <div className="bg-color-op-1 p-4 rounded-1 mb-3">
-                  <h4 className="fs-18 mb-2">Check With Your Physician or Dentist Before Starting If You:</h4>
+                  <h3 className="fs-18 mb-2">Check With Your Physician or Dentist Before Starting If You:</h3>
                   <ul className="mb-0 ps-3">
                     {review.safetyConsiderations.consultGroups.map((grp) => (
                       <li key={grp} className="mb-2">{grp}</li>
@@ -730,7 +740,7 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
 
               {/* Sources & General Dental Education Note */}
               <div className="bg-light p-4 rounded-1 border">
-                <h4 className="fs-18 mb-2">Clinical Sources &amp; Medical References</h4>
+                <h3 className="fs-18 mb-2">Clinical Sources &amp; Medical References</h3>
                 <ul className="fs-14 mb-0 ps-3">
                   {review.clinicalSources.map((src) => (
                     <li key={src.url} className="mb-1">
@@ -752,7 +762,7 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
             <div className="col-lg-4">
               <div style={{ position: 'sticky', top: '110px' }}>
                 <div className="p-4 bg-light rounded-1 mb-4 border">
-                  <h4 className="mb-3">In This {review.productName} Review</h4>
+                  <h2 className="fs-20 mb-3">In This {review.productName} Review</h2>
                   <ul className="list-unstyled mb-0 d-flex flex-column gap-2">
                     {tocItems.map((item) => (
                       <li key={item.id}>
@@ -766,7 +776,7 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                 </div>
 
                 <div className="p-4 bg-light rounded-1 border">
-                  <h4 className="mb-3">Related Dental Guides</h4>
+                  <h2 className="fs-20 mb-3">Related Dental Guides</h2>
                   <ul className="list-unstyled mb-0 d-flex flex-column gap-3">
                     {blogPosts.slice(0, 3).map((post) => (
                       <li key={post.slug}>

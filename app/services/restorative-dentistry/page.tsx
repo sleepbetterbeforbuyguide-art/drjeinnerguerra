@@ -79,7 +79,7 @@ export default function RestorativeDentistry() {
             <div className="col-lg-4 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Fillings</h4>
+                  <h3 className="h4">Fillings</h3>
                   <p className="mb-0">Restore cavities with durable, tooth-colored fillings that blend seamlessly with your natural smile.</p>
                 </div>
               </div>
@@ -87,7 +87,7 @@ export default function RestorativeDentistry() {
             <div className="col-lg-4 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Crowns</h4>
+                  <h3 className="h4">Crowns</h3>
                   <p className="mb-0">Cap a damaged or decayed tooth with a custom-made crown for strength and aesthetic appeal.</p>
                 </div>
               </div>
@@ -95,7 +95,7 @@ export default function RestorativeDentistry() {
             <div className="col-lg-4 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Bridges</h4>
+                  <h3 className="h4">Bridges</h3>
                   <p className="mb-0">Replace missing teeth by securing a prosthetic tooth between two healthy teeth with a dental bridge.</p>
                 </div>
               </div>
@@ -103,7 +103,7 @@ export default function RestorativeDentistry() {
             <div className="col-lg-4 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Dental Implants</h4>
+                  <h3 className="h4">Dental Implants</h3>
                   <p className="mb-0">A permanent solution for missing teeth, providing a stable foundation for crowns, bridges, or dentures.</p>
                 </div>
               </div>
@@ -111,7 +111,7 @@ export default function RestorativeDentistry() {
             <div className="col-lg-4 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Dentures</h4>
+                  <h3 className="h4">Dentures</h3>
                   <p className="mb-0">Restore missing teeth with custom-made dentures that help you chew, speak, and smile with confidence.</p>
                 </div>
               </div>
@@ -119,7 +119,7 @@ export default function RestorativeDentistry() {
             <div className="col-lg-4 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Inlays &amp; Onlays</h4>
+                  <h3 className="h4">Inlays &amp; Onlays</h3>
                   <p className="mb-0">Custom restorations that fit inside or on top of a damaged tooth for a more conservative solution than crowns.</p>
                 </div>
               </div>
@@ -127,7 +127,7 @@ export default function RestorativeDentistry() {
             <div className="col-lg-4 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Root Canals</h4>
+                  <h3 className="h4">Root Canals</h3>
                   <p className="mb-0">Save a damaged or infected tooth by removing the affected tissue and restoring the tooth to full function.</p>
                 </div>
               </div>
@@ -135,7 +135,7 @@ export default function RestorativeDentistry() {
             <div className="col-lg-4 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Tooth Extractions</h4>
+                  <h3 className="h4">Tooth Extractions</h3>
                   <p className="mb-0">When a tooth is beyond repair, we offer gentle extractions and follow-up options like implants or bridges.</p>
                 </div>
               </div>
@@ -143,7 +143,7 @@ export default function RestorativeDentistry() {
             <div className="col-lg-4 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Veneers</h4>
+                  <h3 className="h4">Veneers</h3>
                   <p className="mb-0">Enhance the appearance of your smile with custom-made porcelain veneers that cover imperfections and create a flawless smile.</p>
                 </div>
               </div>
@@ -165,7 +165,7 @@ export default function RestorativeDentistry() {
               <div className="relative">
                 <i className="abs fs-40 p-4 bg-color text-light icon_check rounded-1"></i>
                 <div className="ps-100 ms-4">
-                  <h4>Patient-Centered Care</h4>
+                  <h3 className="h4">Patient-Centered Care</h3>
                   <p>We prioritize your comfort and goals, ensuring every treatment plan is tailored specifically to your needs.</p>
                 </div>
               </div>
@@ -175,7 +175,7 @@ export default function RestorativeDentistry() {
               <div className="relative">
                 <i className="abs fs-40 p-4 bg-color text-light icon_check rounded-1"></i>
                 <div className="ps-100 ms-4">
-                  <h4>Experienced Specialists</h4>
+                  <h3 className="h4">Experienced Specialists</h3>
                   <p>Our team includes highly skilled restorative dentists dedicated to delivering long-lasting, natural-looking results.</p>
                 </div>
               </div>
@@ -185,7 +185,7 @@ export default function RestorativeDentistry() {
               <div className="relative">
                 <i className="abs fs-40 p-4 bg-color text-light icon_check rounded-1"></i>
                 <div className="ps-100 ms-4">
-                  <h4>Comprehensive Services</h4>
+                  <h3 className="h4">Comprehensive Services</h3>
                   <p>We offer a full range of restorative treatments, from simple fillings to complex full-mouth reconstructions.</p>
                 </div>
               </div>
@@ -195,7 +195,7 @@ export default function RestorativeDentistry() {
               <div className="relative">
                 <i className="abs fs-40 p-4 bg-color text-light icon_check rounded-1"></i>
                 <div className="ps-100 ms-4">
-                  <h4>Modern Technology</h4>
+                  <h3 className="h4">Modern Technology</h3>
                   <p>We utilize the latest dental technology, ensuring accurate diagnoses, efficient treatments, and optimal outcomes.</p>
                 </div>
               </div>
@@ -205,7 +205,7 @@ export default function RestorativeDentistry() {
               <div className="relative">
                 <i className="abs fs-40 p-4 bg-color text-light icon_check rounded-1"></i>
                 <div className="ps-100 ms-4">
-                  <h4>Emergency Care</h4>
+                  <h3 className="h4">Emergency Care</h3>
                   <p>We provide emergency dental care for unexpected issues, ensuring you receive prompt treatment when needed most.</p>
                 </div>
               </div>
@@ -215,7 +215,7 @@ export default function RestorativeDentistry() {
               <div className="relative">
                 <i className="abs fs-40 p-4 bg-color text-light icon_check rounded-1"></i>
                 <div className="ps-100 ms-4">
-                  <h4>Convenient Scheduling</h4>
+                  <h3 className="h4">Convenient Scheduling</h3>
                   <p>We offer flexible hours to fit your busy schedule, including early morning and evening appointments.</p>
                 </div>
               </div>

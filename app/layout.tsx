@@ -144,11 +144,20 @@ export const metadata: Metadata = {
     siteName: siteConfig.brandName,
     type: "website",
     locale: "en_US",
+    images: [
+      {
+        url: `${siteConfig.domain}/images/og-clinic.jpg`,
+        width: 1200,
+        height: 630,
+        alt: "Dr. Jeinner Guerra — Cosmetic Dentistry & Smile Design",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Dr. Jeinner Guerra — Cosmetic Dentistry & Smile Design",
     description: siteConfig.description,
+    images: [`${siteConfig.domain}/images/og-clinic.jpg`],
   },
 };
 
@@ -190,7 +199,7 @@ export default function RootLayout({
         <ImageProtection />
         <ScriptHandler />
         <div id="wrapper">
-          <a href="#" id="back-to-top"></a>
+          <a href="#top" id="back-to-top" aria-label="Back to top"><span className="visually-hidden">Back to top</span></a>
 
           {/* preloader begin */}
           <Preloader />
@@ -220,7 +229,7 @@ export default function RootLayout({
 
                 <div className="spacer-30-line"></div>
 
-                <h5>Signature Treatments</h5>
+                <div className="drawer-heading">Signature Treatments</div>
                 <ul className="ul-check">
                     <li><Link href="/services/cosmetic-dentistry">Porcelain Veneers (Lentes Cerámicos)</Link></li>
                     <li><Link href="/services/cosmetic-dentistry">Digital Smile Design</Link></li>
@@ -232,21 +241,21 @@ export default function RootLayout({
 
                 <div className="spacer-30-line"></div>
 
-                <h5>Contact &amp; Concierge</h5>
+                <div className="drawer-heading">Contact &amp; Concierge</div>
                 <div><i className="icofont-clock-time me-2 op-5"></i>{siteConfig.hours} ({siteConfig.languages})</div>
                 <div><i className="icofont-location-pin me-2 op-5"></i>{siteConfig.address}</div>
                 <div><i className="icofont-envelope me-2 op-5"></i>{siteConfig.email}</div>
 
                 <div className="spacer-30-line"></div>
 
-                <h5>About Dr. Jeinner Guerra</h5>
+                <div className="drawer-heading">About Dr. Jeinner Guerra</div>
                 <p>Led by Dr. Jeinner Guerra ({siteConfig.instagramHandle}), our practice is renowned for minimally invasive porcelain veneers, Digital Smile Design, and aesthetic oral rehabilitation—welcoming patients from the USA and worldwide.</p>
 
                 <div className="social-icons">
-                    <a href={siteConfig.instagramUrl} target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i className="fa-brands fa-instagram"></i></a>
-                    <a href={siteConfig.whatsappUrl} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i className="fa-brands fa-whatsapp"></i></a>
-                    <Link href="/contact" aria-label="Contact"><i className="fa-solid fa-envelope"></i></Link>
-                    <Link href="/booking" aria-label="Book"><i className="fa-regular fa-calendar-check"></i></Link>
+                    <a href={siteConfig.instagramUrl} target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i className="fa-brands fa-instagram"></i><span className="visually-hidden">Instagram</span></a>
+                    <a href={siteConfig.whatsappUrl} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i className="fa-brands fa-whatsapp"></i><span className="visually-hidden">WhatsApp</span></a>
+                    <Link href="/contact" aria-label="Contact Dr. Jeinner Guerra"><i className="fa-solid fa-envelope"></i><span className="visually-hidden">Contact</span></Link>
+                    <Link href="/booking" aria-label="Book Appointment"><i className="fa-regular fa-calendar-check"></i><span className="visually-hidden">Book Appointment</span></Link>
                 </div>
             </div>
         </div>

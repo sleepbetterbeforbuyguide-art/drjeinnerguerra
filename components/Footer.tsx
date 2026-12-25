@@ -17,17 +17,17 @@ export default function Footer() {
             </p>
 
             <div className="social-icons mb-sm-30">
-              <a href={siteConfig.instagramUrl} target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i className="fa-brands fa-instagram"></i></a>
-              <a href={siteConfig.whatsappUrl} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i className="fa-brands fa-whatsapp"></i></a>
-              <Link href="/contact" aria-label="Email"><i className="fa-solid fa-envelope"></i></Link>
-              <Link href="/booking" aria-label="Book Appointment"><i className="fa-regular fa-calendar-check"></i></Link>
+              <a href={siteConfig.instagramUrl} target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i className="fa-brands fa-instagram"></i><span className="visually-hidden">Instagram</span></a>
+              <a href={siteConfig.whatsappUrl} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i className="fa-brands fa-whatsapp"></i><span className="visually-hidden">WhatsApp</span></a>
+              <Link href="/contact" aria-label="Contact by Email"><i className="fa-solid fa-envelope"></i><span className="visually-hidden">Contact by Email</span></Link>
+              <Link href="/booking" aria-label="Book Appointment"><i className="fa-regular fa-calendar-check"></i><span className="visually-hidden">Book Appointment</span></Link>
             </div>
           </div>
           <div className="col-lg-4 col-sm-12 order-lg-1 order-sm-2">
             <div className="row">
               <div className="col-lg-6 col-sm-6">
                 <div className="widget">
-                  <h5>Practice</h5>
+                  <h2 className="footer-heading">Practice</h2>
                   <ul>
                     <li><Link href="/">Home</Link></li>
                     <li><Link href="/about">About Us</Link></li>
@@ -42,7 +42,7 @@ export default function Footer() {
               </div>
               <div className="col-lg-6 col-sm-6">
                 <div className="widget">
-                  <h5>Treatments</h5>
+                  <h2 className="footer-heading">Treatments</h2>
                   <ul>
                     <li><Link href="/services/cosmetic-dentistry">Porcelain Veneers</Link></li>
                     <li><Link href="/services/restorative-dentistry">Oral Rehabilitation</Link></li>
@@ -57,7 +57,7 @@ export default function Footer() {
           </div>
           <div className="col-lg-4 col-sm-6 order-lg-2 order-sm-1">
             <div className="widget">
-              <h5>Contact &amp; Concierge</h5>
+              <h2 className="footer-heading">Contact &amp; Concierge</h2>
               <div className="fw-bold text-white"><i className="icofont-location-pin me-2 id-color"></i>Clinic &amp; International Care</div>
               {siteConfig.address}
 

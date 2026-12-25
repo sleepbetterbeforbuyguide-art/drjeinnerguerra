@@ -95,7 +95,7 @@ export default function PreventiveDentistry() {
                       <img src="/images/ui/check-white.png" className="w-100" alt="" />
                     </span>
                     <div className="ps-90">
-                      <h5>Veneer-Safe Hygiene</h5>
+                      <h3 className="h5">Veneer-Safe Hygiene</h3>
                       <p className="mb-0">Non-abrasive polishing pastes and ceramic-safe instruments protect porcelain gloss and margins.</p>
                     </div>
                   </div>
@@ -107,7 +107,7 @@ export default function PreventiveDentistry() {
                       <img src="/images/ui/check-white.png" className="w-100" alt="" />
                     </span>
                     <div className="ps-90">
-                      <h5>Periodontal Precision</h5>
+                      <h3 className="h5">Periodontal Precision</h3>
                       <p className="mb-0">Early gum inflammation screening preserves pink, symmetrical gingival contours.</p>
                     </div>
                   </div>
@@ -119,7 +119,7 @@ export default function PreventiveDentistry() {
                       <img src="/images/ui/check-white.png" className="w-100" alt="" />
                     </span>
                     <div className="ps-90">
-                      <h5>Enamel Conservation</h5>
+                      <h3 className="h5">Enamel Conservation</h3>
                       <p className="mb-0">Targeted remineralization and early decay detection prevent invasive restorations.</p>
                     </div>
                   </div>
@@ -131,7 +131,7 @@ export default function PreventiveDentistry() {
                       <img src="/images/ui/check-white.png" className="w-100" alt="" />
                     </span>
                     <div className="ps-90">
-                      <h5>Digital Diagnostics</h5>
+                      <h3 className="h5">Digital Diagnostics</h3>
                       <p className="mb-0">Low-dose digital X-rays and 3D scans track root health, bone support, and bite wear.</p>
                     </div>
                   </div>
@@ -143,7 +143,7 @@ export default function PreventiveDentistry() {
                       <img src="/images/ui/check-white.png" className="w-100" alt="" />
                     </span>
                     <div className="ps-90">
-                      <h5>Bruxism Nightguards</h5>
+                      <h3 className="h5">Bruxism Nightguards</h3>
                       <p className="mb-0">Custom hard-acrylic occlusal guards shield natural teeth and ceramics from nighttime grinding.</p>
                     </div>
                   </div>
@@ -155,7 +155,7 @@ export default function PreventiveDentistry() {
                       <img src="/images/ui/check-white.png" className="w-100" alt="" />
                     </span>
                     <div className="ps-90">
-                      <h5>Bilingual Records</h5>
+                      <h3 className="h5">Bilingual Records</h3>
                       <p className="mb-0">Clear English and Spanish home-care instructions coordinated for traveling US patients.</p>
                     </div>
                   </div>
@@ -179,7 +179,7 @@ export default function PreventiveDentistry() {
             <div className="col-lg-4 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Ultrasonic Cleanings &amp; Exams</h4>
+                  <h3 className="h4">Ultrasonic Cleanings &amp; Exams</h3>
                   <p className="mb-0">Thorough plaque and calculus removal paired with comprehensive periodontal and restorative checkups.</p>
                 </div>
               </div>
@@ -188,7 +188,7 @@ export default function PreventiveDentistry() {
             <div className="col-lg-4 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Veneer Margin Polishing</h4>
+                  <h3 className="h4">Veneer Margin Polishing</h3>
                   <p className="mb-0">Gentle non-abrasive finishing around ceramic margins to keep porcelain smooth and stain-free.</p>
                 </div>
               </div>
@@ -197,7 +197,7 @@ export default function PreventiveDentistry() {
             <div className="col-lg-4 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Occlusal Nightguards</h4>
+                  <h3 className="h4">Occlusal Nightguards</h3>
                   <p className="mb-0">Custom-fitted protective splints designed to prevent chipping from clenching or sleep bruxism.</p>
                 </div>
               </div>
@@ -206,7 +206,7 @@ export default function PreventiveDentistry() {
             <div className="col-lg-4 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Digital X-Rays &amp; 3D Scans</h4>
+                  <h3 className="h4">Digital X-Rays &amp; 3D Scans</h3>
                   <p className="mb-0">High-resolution imaging to verify root health, bone levels, and subtle bite changes early.</p>
                 </div>
               </div>
@@ -215,7 +215,7 @@ export default function PreventiveDentistry() {
             <div className="col-lg-4 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Desensitizing &amp; Fluoride Care</h4>
+                  <h3 className="h4">Desensitizing &amp; Fluoride Care</h3>
                   <p className="mb-0">Clinician-grade mineral support to strengthen exposed enamel and ease cold sensitivity.</p>
                 </div>
               </div>
@@ -224,7 +224,7 @@ export default function PreventiveDentistry() {
             <div className="col-lg-4 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Bite &amp; Wear Monitoring</h4>
+                  <h3 className="h4">Bite &amp; Wear Monitoring</h3>
                   <p className="mb-0">Regular occlusal equilibration checks to keep chewing forces balanced across natural and restored teeth.</p>
                 </div>
               </div>

@@ -18,6 +18,8 @@ export default function BrandLogo({
     <img
       src={src}
       alt="Dr. Jeinner Guerra — Smile Design & Veneers"
+      width={width}
+      height={Math.round(width * (92 / 410))}
       className={className}
       style={{
         width: `min(${width}px, 48vw)`,

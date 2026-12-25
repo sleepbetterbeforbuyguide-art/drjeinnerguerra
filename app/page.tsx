@@ -106,7 +106,7 @@ export default function Home() {
               <div className="d-flex align-items-start justify-content-start justify-content-md-center">
                 <i className="fs-60 id-color icon_phone flex-shrink-0"></i>
                 <div className="ms-3 min-w-0">
-                  <h4 className="mb-0">Patient Concierge &amp; WhatsApp</h4>
+                  <h2 className="fs-18 mb-0">Patient Concierge &amp; WhatsApp</h2>
                   <p className="mb-0">Call: {siteConfig.phone}</p>
                 </div>
               </div>
@@ -116,7 +116,7 @@ export default function Home() {
               <div className="d-flex align-items-start justify-content-start justify-content-md-center">
                 <i className="fs-60 id-color icon_clock flex-shrink-0"></i>
                 <div className="ms-3 min-w-0">
-                  <h4 className="mb-0">Consultation Hours</h4>
+                  <h2 className="fs-18 mb-0">Consultation Hours</h2>
                   <p className="mb-0">{siteConfig.hours}</p>
                 </div>
               </div>
@@ -126,7 +126,7 @@ export default function Home() {
               <div className="d-flex align-items-start justify-content-start justify-content-md-center">
                 <i className="fs-60 id-color icon_mail flex-shrink-0"></i>
                 <div className="ms-3 min-w-0">
-                  <h4 className="mb-0">Email Us</h4>
+                  <h2 className="fs-18 mb-0">Email Us</h2>
                   <p className="mb-0">{siteConfig.email}</p>
                 </div>
               </div>
@@ -199,7 +199,7 @@ export default function Home() {
                 <div className="bg-white h-100 p-40 rounded-1">
                   <img src="/images/icons/tooth-2.png" className="w-70px mb-3 wow scaleIn" alt="" />
                   <div className="relative mt-4 wow fadeInUp">
-                    <h4>Porcelain Veneers</h4>
+                    <h3 className="h4">Porcelain Veneers</h3>
                     <p>Ultra-thin lentes cerámicos crafted for natural translucency and harmony.</p>
                     <Link className="btn-plus" href="/services/cosmetic-dentistry">
                       <i className="fa fa-plus"></i>
@@ -215,7 +215,7 @@ export default function Home() {
                 <div className="bg-white h-100 p-40 rounded-1">
                   <img src="/images/icons/tooth-4.png" className="w-70px mb-3 wow scaleIn" alt="" />
                   <div className="relative mt-4 wow fadeInUp">
-                    <h4>Oral Rehabilitation</h4>
+                    <h3 className="h4">Oral Rehabilitation</h3>
                     <p>Comprehensive functional and aesthetic restoration for lasting comfort.</p>
                     <Link className="btn-plus" href="/services/restorative-dentistry">
                       <i className="fa fa-plus"></i>
@@ -231,7 +231,7 @@ export default function Home() {
                 <div className="bg-white h-100 p-40 rounded-1">
                   <img src="/images/icons/tooth-1.png" className="w-70px mb-3 wow scaleIn" alt="" />
                   <div className="relative mt-4 wow fadeInUp">
-                    <h4>E.max &amp; Zirconia Lab</h4>
+                    <h3 className="h4">E.max &amp; Zirconia Lab</h3>
                     <p>Custom translucent ceramics crafted in-house by Porcelainveneers LAB S.A.S.</p>
                     <Link className="btn-plus" href="/materials">
                       <i className="fa fa-plus"></i>
@@ -247,7 +247,7 @@ export default function Home() {
                 <div className="bg-white h-100 p-40 rounded-1">
                   <img src="/images/icons/tooth-3.png" className="w-70px mb-3 wow scaleIn" alt="" />
                   <div className="relative mt-4 wow fadeInUp">
-                    <h4>Orthodontics &amp; Alignment</h4>
+                    <h3 className="h4">Orthodontics &amp; Alignment</h3>
                     <p>Discreet alignment solutions designed to prepare balanced smile foundations.</p>
                     <Link className="btn-plus" href="/services/orthodontics">
                       <i className="fa fa-plus"></i>
@@ -279,7 +279,7 @@ export default function Home() {
                 <div className="col-sm-6">
                   <div className="h-100">
                     <div className="relative wow fadeInUp">
-                      <h5>Academy Educator</h5>
+                      <h3 className="h5">Academy Educator</h3>
                       <p className="mb-0">International veneer instructor training cosmetic dentists worldwide.</p>
                     </div>
                   </div>
@@ -288,7 +288,7 @@ export default function Home() {
                 <div className="col-sm-6">
                   <div className="h-100">
                     <div className="relative wow fadeInUp">
-                      <h5>Digital Smile Design</h5>
+                      <h3 className="h5">Digital Smile Design</h3>
                       <p className="mb-0">3D scanning and mock-up previews so you see your new smile first.</p>
                     </div>
                   </div>
@@ -297,7 +297,7 @@ export default function Home() {
                 <div className="col-sm-6">
                   <div className="h-100">
                     <div className="relative wow fadeInUp">
-                      <h5>Minimal-Prep Philosophy</h5>
+                      <h3 className="h5">Minimal-Prep Philosophy</h3>
                       <p className="mb-0">Preserving healthy natural tooth structure with ultra-thin ceramics.</p>
                     </div>
                   </div>
@@ -306,7 +306,7 @@ export default function Home() {
                 <div className="col-sm-6">
                   <div className="h-100">
                     <div className="relative wow fadeInUp">
-                      <h5>USA &amp; Global Concierge</h5>
+                      <h3 className="h5">USA &amp; Global Concierge</h3>
                       <p className="mb-0">Seamless bilingual scheduling in English and Español for traveling patients.</p>
                     </div>
                   </div>
@@ -350,7 +350,7 @@ export default function Home() {
             <div className="col-lg-3 col-md-6">
               <div className="bg-white h-100 p-4 rounded-1">
                 <div className="fs-32 fw-bold id-color mb-2">01</div>
-                <h4>Virtual Review &amp; 3D Scan</h4>
+                <h3 className="h4">Virtual Review &amp; 3D Scan</h3>
                 <p className="mb-3">Start from the USA or locally with smile photo screening, diagnostic X-rays, and micron-accurate 3D intraoral scanning.</p>
                 <Link className="btn-plus" href="/blog/flying-from-usa-for-porcelain-veneers-5-to-7-day-timeline">
                   <i className="fa fa-plus"></i>
@@ -362,7 +362,7 @@ export default function Home() {
             <div className="col-lg-3 col-md-6">
               <div className="bg-white h-100 p-4 rounded-1">
                 <div className="fs-32 fw-bold id-color mb-2">02</div>
-                <h4>Digital Smile Mock-Up</h4>
+                <h3 className="h4">Digital Smile Mock-Up</h3>
                 <p className="mb-3">Preview your custom tooth proportions and shade in-mouth before final ceramic work begins—requesting any adjustments upfront.</p>
                 <Link className="btn-plus" href="/blog/digital-smile-design-3d-mockup-preview-before-veneers">
                   <i className="fa fa-plus"></i>
@@ -374,7 +374,7 @@ export default function Home() {
             <div className="col-lg-3 col-md-6">
               <div className="bg-white h-100 p-4 rounded-1">
                 <div className="fs-32 fw-bold id-color mb-2">03</div>
-                <h4>Ceramic Veneer Artistry</h4>
+                <h3 className="h4">Ceramic Veneer Artistry</h3>
                 <p className="mb-3">Ultra-thin porcelain lentes cerámicos (0.2–0.5 mm) are hand-layered for natural incisal translucency and stain resistance.</p>
                 <Link className="btn-plus" href="/services/cosmetic-dentistry">
                   <i className="fa fa-plus"></i>
@@ -386,7 +386,7 @@ export default function Home() {
             <div className="col-lg-3 col-md-6">
               <div className="bg-white h-100 p-4 rounded-1">
                 <div className="fs-32 fw-bold id-color mb-2">04</div>
-                <h4>Bite Balance &amp; Aftercare</h4>
+                <h3 className="h4">Bite Balance &amp; Aftercare</h3>
                 <p className="mb-3">Precision occlusal equilibration, custom protective nightguards, and complete records for routine care back home.</p>
                 <Link className="btn-plus" href="/blog/porcelain-veneers-aftercare-sensitivity-coffee-nightguard">
                   <i className="fa fa-plus"></i>
@@ -413,6 +413,7 @@ export default function Home() {
               <div key={post.slug} className="col-lg-4 col-md-6">
                 <div className="bg-light rounded-1 overflow-hidden h-100 d-flex flex-column">
                   <Link href={`/blog/${post.slug}`}>
+                    <span className="visually-hidden">{post.title}</span>
                     <img
                       src={post.image}
                       loading="lazy"
@@ -425,7 +426,7 @@ export default function Home() {
                   <div className="p-4 d-flex flex-column flex-grow-1">
                     <div className="fs-14 id-color mb-2">{post.category} · {post.readTime}</div>
                     <Link href={`/blog/${post.slug}`}>
-                      <h4 className="mb-2">{post.title}</h4>
+                      <h3 className="h4 mb-2">{post.title}</h3>
                     </Link>
                     <p className="mb-3 op-8">{post.excerpt}</p>
                     <div className="mt-auto">
@@ -446,7 +447,7 @@ export default function Home() {
         <div className="container">
           <div className="row g-4 align-items-center">
             <div className="col-md-8">
-              <h3 className="mb-0 fs-32">Ready to plan your porcelain veneers or smile consultation?</h3>
+              <h2 className="mb-0 fs-32">Ready to plan your porcelain veneers or smile consultation?</h2>
             </div>
             <div className="col-md-4 d-flex flex-wrap gap-2 justify-content-md-end">
               <Link className="btn-main btn-line fx-slide" href="/blog"><span>Read Guides</span></Link>

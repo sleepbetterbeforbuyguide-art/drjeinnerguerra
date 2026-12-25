@@ -31,6 +31,7 @@ export async function generateMetadata({
     path: `/reviews/${review.slug}`,
     keywords: review.keywords,
     type: 'article',
+    image: review.ogImage || review.image,
   });
 }
 

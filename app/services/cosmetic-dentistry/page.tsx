@@ -60,7 +60,7 @@ export default function CosmeticDentistry() {
                 </div>
                 <div className="bg-color rounded-1 text-light w-50 p-4 abs end-0 bottom-0 z-2 soft-shadow wow scaleIn service-float-card" data-wow-delay=".2s">
                   <i className="fa fa-quote-left fs-32 abs"></i>
-                  <h4 className="ps-50">Your natural beauty begins with a confident smile</h4>
+                  <h2 className="h4 ps-50">Your natural beauty begins with a confident smile</h2>
                 </div>
               </div>
             </div>
@@ -111,7 +111,7 @@ export default function CosmeticDentistry() {
             <div className="col-lg-3 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Teeth Whitening</h4>
+                  <h3 className="h4">Teeth Whitening</h3>
                   <p className="mb-0">Brighten your smile safely with professional whitening that works in just one visit.</p>
                 </div>
               </div>
@@ -120,7 +120,7 @@ export default function CosmeticDentistry() {
             <div className="col-lg-3 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Dental Veneers</h4>
+                  <h3 className="h4">Dental Veneers</h3>
                   <p className="mb-0">Ultra-thin porcelain shells that cover imperfections and create a flawless smile.</p>
                 </div>
               </div>
@@ -129,7 +129,7 @@ export default function CosmeticDentistry() {
             <div className="col-lg-3 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Cosmetic Bonding</h4>
+                  <h3 className="h4">Cosmetic Bonding</h3>
                   <p className="mb-0">An affordable way to repair chips, cracks, and small gaps using tooth-colored resin.</p>
                 </div>
               </div>
@@ -138,7 +138,7 @@ export default function CosmeticDentistry() {
             <div className="col-lg-3 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Smile Makeovers</h4>
+                  <h3 className="h4">Smile Makeovers</h3>
                   <p className="mb-0">A customized combination of treatments to fully transform and enhance your smile.</p>
                 </div>
               </div>
@@ -147,7 +147,7 @@ export default function CosmeticDentistry() {
             <div className="col-lg-3 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Tooth Contouring</h4>
+                  <h3 className="h4">Tooth Contouring</h3>
                   <p className="mb-0">Refine tooth shape and smooth rough edges for a more symmetrical, balanced smile.</p>
                 </div>
               </div>
@@ -156,7 +156,7 @@ export default function CosmeticDentistry() {
             <div className="col-lg-3 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Gum Contouring</h4>
+                  <h3 className="h4">Gum Contouring</h3>
                   <p className="mb-0">Reshape your gum line to correct a gummy smile and improve symmetry.</p>
                 </div>
               </div>
@@ -165,7 +165,7 @@ export default function CosmeticDentistry() {
             <div className="col-lg-3 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Invisalign &amp; Clear Aligners</h4>
+                  <h3 className="h4">Invisalign &amp; Clear Aligners</h3>
                   <p className="mb-0">Straighten teeth discreetly with clear aligners—no brackets or wires needed.</p>
                 </div>
               </div>
@@ -174,7 +174,7 @@ export default function CosmeticDentistry() {
             <div className="col-lg-3 col-md-6">
               <div className="border-gray p-40 h-100 rounded-1">
                 <div className="relative wow fadeInUp">
-                  <h4>Metal-Free Crowns</h4>
+                  <h3 className="h4">Metal-Free Crowns</h3>
                   <p className="mb-0">Restore damaged teeth with all-ceramic crowns that blend seamlessly with your smile.</p>
                 </div>
               </div>

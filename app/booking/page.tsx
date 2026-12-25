@@ -54,7 +54,7 @@ export default function Booking() {
                   <div className="d-flex justify-content-center">
                     <i className="fs-60 text-white icon_clock"></i>
                     <div className="ms-3">
-                      <h4 className="mb-0">Consultation Hours</h4>
+                      <h2 className="h4 mb-0">Consultation Hours</h2>
                       {siteConfig.hours} · {siteConfig.languages}
                     </div>
                   </div>

@@ -133,7 +133,7 @@ export default function About() {
                 <div className="col-lg-6">
                   <div className="h-100">
                     <div className="relative wow fadeInUp">
-                      <h5>Academy Educator</h5>
+                      <h3 className="h5">Academy Educator</h3>
                       <p className="mb-0">International veneer instructor training cosmetic dentists worldwide.</p>
                     </div>
                   </div>
@@ -142,7 +142,7 @@ export default function About() {
                 <div className="col-lg-6">
                   <div className="h-100">
                     <div className="relative wow fadeInUp">
-                      <h5>Digital Smile Design</h5>
+                      <h3 className="h5">Digital Smile Design</h3>
                       <p className="mb-0">3D scanning and mock-up previews so you see your new smile first.</p>
                     </div>
                   </div>
@@ -151,7 +151,7 @@ export default function About() {
                 <div className="col-lg-6">
                   <div className="h-100">
                     <div className="relative wow fadeInUp">
-                      <h5>Minimal-Prep Philosophy</h5>
+                      <h3 className="h5">Minimal-Prep Philosophy</h3>
                       <p className="mb-0">Preserving healthy natural tooth structure with ultra-thin ceramics.</p>
                     </div>
                   </div>
@@ -160,7 +160,7 @@ export default function About() {
                 <div className="col-lg-6">
                   <div className="h-100">
                     <div className="relative wow fadeInUp">
-                      <h5>USA &amp; Global Concierge</h5>
+                      <h3 className="h5">USA &amp; Global Concierge</h3>
                       <p className="mb-0">Seamless bilingual scheduling in English and Español for traveling patients.</p>
                     </div>
                   </div>

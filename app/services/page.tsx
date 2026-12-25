@@ -47,7 +47,7 @@ export default function Services() {
                 <div className="bg-color-op-1 h-100 p-40 rounded-1">
                   <img src="/images/icons/tooth-1.png" className="w-70px mb-3 wow scaleIn" alt="" />
                   <div className="relative mt-4 wow fadeInUp">
-                    <h4>General Dentistry</h4>
+                    <h2 className="h4">General Dentistry</h2>
                     <p>Complete oral care for every smile with cleanings, exams, and more.</p>
                     <Link className="btn-plus" href="/services/general-dentistry">
                       <i className="fa fa-plus"></i>
@@ -63,7 +63,7 @@ export default function Services() {
                 <div className="bg-color-op-1 h-100 p-40 rounded-1">
                   <img src="/images/icons/tooth-2.png" className="w-70px mb-3 wow scaleIn" alt="" />
                   <div className="relative mt-4 wow fadeInUp">
-                    <h4>Cosmetic Dentistry</h4>
+                    <h2 className="h4">Cosmetic Dentistry</h2>
                     <p>Enhance your smile’s beauty with whitening, veneers, and more.</p>
                     <Link className="btn-plus" href="/services/cosmetic-dentistry">
                       <i className="fa fa-plus"></i>
@@ -84,7 +84,7 @@ export default function Services() {
                 <div className="bg-color-op-1 h-100 p-40 rounded-1">
                   <img src="/images/icons/tooth-3.png" className="w-70px mb-3 wow scaleIn" alt="" />
                   <div className="relative mt-4 wow fadeInUp">
-                    <h4>E.max &amp; Zirconia Lab</h4>
+                    <h2 className="h4">E.max &amp; Zirconia Lab</h2>
                     <p>Custom translucent ceramics crafted in-house by Porcelainveneers LAB S.A.S.</p>
                     <Link className="btn-plus" href="/materials">
                       <i className="fa fa-plus"></i>
@@ -100,7 +100,7 @@ export default function Services() {
                 <div className="bg-color-op-1 h-100 p-40 rounded-1">
                   <img src="/images/icons/tooth-4.png" className="w-70px mb-3 wow scaleIn" alt="" />
                   <div className="relative mt-4 wow fadeInUp">
-                    <h4>Restorative Dentistry</h4>
+                    <h2 className="h4">Restorative Dentistry</h2>
                     <p>Repair and restore your teeth for lasting comfort and function.</p>
                     <Link className="btn-plus" href="/services/restorative-dentistry">
                       <i className="fa fa-plus"></i>
@@ -122,7 +122,7 @@ export default function Services() {
                     <div className="bg-color-op-1 h-100 p-40 rounded-1">
                         <img src="/images/icons/tooth-1.png" className="w-70px mb-3 wow scaleIn" alt="" />
                         <div className="relative mt-4 wow fadeInUp">
-                            <h4>Preventive Dentistry</h4>
+                            <h2 className="h4">Preventive Dentistry</h2>
                             <p>Prevent problems before they start with our comprehensive care.</p>
                             <Link className="btn-plus" href="/services/preventive-dentistry">
                                 <i className="fa fa-plus"></i>
@@ -138,7 +138,7 @@ export default function Services() {
                     <div className="bg-color-op-1 h-100 p-40 rounded-1">
                         <img src="/images/icons/tooth-2.png" className="w-70px mb-3 wow scaleIn" alt="" />
                         <div className="relative mt-4 wow fadeInUp">
-                            <h4>Orthodontics</h4>
+                            <h2 className="h4">Orthodontics</h2>
                             <p>Straighten your teeth and correct your bite with modern solutions.</p>
                             <Link className="btn-plus" href="/services/orthodontics">
                                 <i className="fa fa-plus"></i>
