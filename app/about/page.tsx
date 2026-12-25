@@ -69,70 +69,27 @@ export default function About() {
 
       <section className="bg-color-op-1">
         <div className="container">
-          <div className="row">
-            <div className="col-lg-6 offset-lg-3 text-center">
-              <div className="subtitle wow fadeInUp mb-3">Meet Our Dental Team</div>
-              <h2 className="wow fadeInUp" data-wow-delay=".2s">Committed to Your Smile</h2>
-              <p className="wow fadeInUp">Our experienced dental team is here to make every visit positive and personalized. With gentle hands and caring hearts.</p>
-              <div className="spacer-single"></div>
-            </div>
-          </div>
-          <div className="row g-4">
-            <div className="col-lg-3">
-              <div className="relative rounded-1 overflow-hidden">
-                <div className="rounded-1 overflow-hidden wow fadeIn zoomIn">
-                  <img src="/images/doctor/dr-jeinner-guerra.jpg" className="w-100 wow scaleIn" alt="Dr. Jeinner Guerra" />
-                </div>
-
-                <div className="abs w-100 start-0 bottom-0 z-3">
-                  <div className="p-2 rounded-10 m-3 text-center bg-white wow fadeInDown">
-                    <h4 className="mb-0">Dr. Jeinner Guerra</h4>
-                    <p className="mb-2">Founder · Veneers &amp; Smile Design</p>
+          <div className="row justify-content-center">
+            <div className="col-lg-10">
+              <div className="bg-white rounded-1 p-4 p-md-5">
+                <div className="row g-4 align-items-center">
+                  <div className="col-md-3 text-center">
+                    <img
+                      src="/images/doctor/dr-jeinner-guerra.jpg"
+                      className="rounded-1 w-100"
+                      style={{ maxWidth: '210px', aspectRatio: '1 / 1', objectFit: 'cover' }}
+                      alt="Dr. Jeinner Guerra"
+                    />
                   </div>
-                </div>
-              </div>
-            </div>
-
-            <div className="col-lg-3">
-              <div className="relative rounded-1 overflow-hidden">
-                <div className="rounded-1 overflow-hidden wow fadeIn zoomIn">
-                  <img src="/images/team/2.webp" className="w-100 wow scaleIn" alt="Oral Rehabilitation Unit" />
-                </div>
-
-                <div className="abs w-100 start-0 bottom-0 z-3">
-                  <div className="p-2 rounded-10 m-3 text-center bg-white wow fadeInDown">
-                    <h4 className="mb-0">Rehabilitation Unit</h4>
-                    <p className="mb-2">Prosthodontics &amp; Implants</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div className="col-lg-3">
-              <div className="relative rounded-1 overflow-hidden">
-                <div className="rounded-1 overflow-hidden wow fadeIn zoomIn">
-                  <img src="/images/team/3.webp" className="w-100 wow scaleIn" alt="Digital Smile Lab" />
-                </div>
-
-                <div className="abs w-100 start-0 bottom-0 z-3">
-                  <div className="p-2 rounded-10 m-3 text-center bg-white wow fadeInDown">
-                    <h4 className="mb-0">Digital Smile Lab</h4>
-                    <p className="mb-2">Master Ceramists &amp; 3D CAD</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div className="col-lg-3">
-              <div className="relative rounded-1 overflow-hidden">
-                <div className="rounded-1 overflow-hidden wow fadeIn zoomIn">
-                  <img src="/images/team/4.webp" className="w-100 wow scaleIn" alt="Patient Concierge" />
-                </div>
-
-                <div className="abs w-100 start-0 bottom-0 z-3">
-                  <div className="p-2 rounded-10 m-3 text-center bg-white wow fadeInDown">
-                    <h4 className="mb-0">Patient Concierge</h4>
-                    <p className="mb-2">Bilingual Care (EN / ES)</p>
+                  <div className="col-md-9">
+                    <div className="subtitle id-color mb-2">Founder &amp; Lead Specialist</div>
+                    <h3 className="mb-1">Dr. Jeinner Guerra</h3>
+                    <p className="fw-600 mb-3">Cosmetic Dentistry, Porcelain Veneers (Lentes Cerámicos) &amp; Oral Rehabilitation</p>
+                    <p className="mb-3">
+                      Practicing at Centro Empresarial Las Américas III in Barranquilla, Colombia and serving as an international veneer faculty instructor at Biodentium Academy, Dr. Jeinner Guerra leads a bilingual team welcoming patients from across the USA and worldwide.
+                    </p>
+                    <Link href="/dentists" className="btn-main me-2"><span>Full Profile</span></Link>
+                    <Link href="/booking" className="btn-main btn-line"><span>Book Consultation</span></Link>
                   </div>
                 </div>
               </div>
@@ -145,9 +102,9 @@ export default function About() {
         <div className="container">
           <div className="row gy-4 gx-5 align-items-center">
             <div className="col-lg-6">
-              <div className="subtitle id-color wow fadeInUp" data-wow-delay=".0s">Why Choose Our Dental Care</div>
-              <h2 className="wow fadeInUp" data-wow-delay=".2s">Exceptional Service With a Personal Touch</h2>
-              <p className="wow fadeInUp" data-wow-delay=".4s">Choosing the right dental provider matters. We combine expert care, advanced technology, and a warm atmosphere to ensure every visit is comfortable, efficient, and tailored to your unique needs.</p>
+              <div className="subtitle id-color wow fadeInUp" data-wow-delay=".0s">Why Choose Our Practice</div>
+              <h2 className="wow fadeInUp" data-wow-delay=".2s">Artistry, Technology &amp; Bilingual Patient Care</h2>
+              <p className="wow fadeInUp" data-wow-delay=".4s">From virtual smile previews before your flight to master ceramist craftsmanship in our studio, every detail is engineered for natural aesthetics and predictable comfort.</p>
 
               <div className="border-bottom mb-4"></div>
 
@@ -155,8 +112,8 @@ export default function About() {
                 <div className="col-lg-6">
                   <div className="h-100">
                     <div className="relative wow fadeInUp">
-                      <h5>Experienced Dental</h5>
-                      <p className="mb-0">Skilled care backed by years of trusted dental experience.</p>
+                      <h5>Academy Educator</h5>
+                      <p className="mb-0">International veneer instructor training cosmetic dentists worldwide.</p>
                     </div>
                   </div>
                 </div>
@@ -164,8 +121,8 @@ export default function About() {
                 <div className="col-lg-6">
                   <div className="h-100">
                     <div className="relative wow fadeInUp">
-                      <h5>Advanced Technology</h5>
-                      <p className="mb-0">Modern tools ensure accurate and efficient treatments.</p>
+                      <h5>Digital Smile Design</h5>
+                      <p className="mb-0">3D scanning and mock-up previews so you see your new smile first.</p>
                     </div>
                   </div>
                 </div>
@@ -173,8 +130,8 @@ export default function About() {
                 <div className="col-lg-6">
                   <div className="h-100">
                     <div className="relative wow fadeInUp">
-                      <h5>Personalized Treatment</h5>
-                      <p className="mb-0">Custom care plans made to fit your smile and lifestyle.</p>
+                      <h5>Minimal-Prep Philosophy</h5>
+                      <p className="mb-0">Preserving healthy natural tooth structure with ultra-thin ceramics.</p>
                     </div>
                   </div>
                 </div>
@@ -182,8 +139,8 @@ export default function About() {
                 <div className="col-lg-6">
                   <div className="h-100">
                     <div className="relative wow fadeInUp">
-                      <h5>Family-Friendly</h5>
-                      <p className="mb-0">Welcoming space for kids, teens, adults, and seniors.</p>
+                      <h5>USA &amp; Global Concierge</h5>
+                      <p className="mb-0">Seamless bilingual scheduling in English and Español for traveling patients.</p>
                     </div>
                   </div>
                 </div>

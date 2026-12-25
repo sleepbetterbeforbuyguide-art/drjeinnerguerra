@@ -327,67 +327,59 @@ export default function Home() {
       <section className="bg-color-op-1">
         <div className="container">
           <div className="row">
-            <div className="col-lg-6 offset-lg-3 text-center">
-              <div className="subtitle wow fadeInUp mb-3">Specialist Leadership</div>
-              <h2 className="wow fadeInUp" data-wow-delay=".2s">Dr. Jeinner Guerra &amp; Clinical Team</h2>
-              <p className="wow fadeInUp">A multidisciplinary aesthetic dentistry team dedicated to precision, comfort, and bespoke smile transformations.</p>
+            <div className="col-lg-8 offset-lg-2 text-center">
+              <div className="subtitle wow fadeInUp mb-3">Step-by-Step Clinical Process</div>
+              <h2 className="wow fadeInUp" data-wow-delay=".2s">How Your Smile Transformation Works</h2>
+              <p className="wow fadeInUp">Every porcelain veneer, Digital Smile Design, and oral rehabilitation plan follows a structured, conservative protocol designed for predictable aesthetics and long-term enamel health.</p>
               <div className="spacer-single"></div>
             </div>
           </div>
           <div className="row g-4">
             <div className="col-lg-3 col-md-6">
-              <div className="relative rounded-1 overflow-hidden">
-                <div className="rounded-1 overflow-hidden wow fadeIn zoomIn">
-                  <img src="/images/doctor/dr-jeinner-guerra.jpg" className="w-100 wow scaleIn" alt="Dr. Jeinner Guerra" />
-                </div>
-                <div className="abs w-100 start-0 bottom-0 z-3">
-                  <div className="p-2 rounded-10 m-3 text-center bg-white wow fadeInDown">
-                    <h4 className="mb-0">Dr. Jeinner Guerra</h4>
-                    <p className="mb-2">Founder · Veneers &amp; Smile Design</p>
-                  </div>
-                </div>
+              <div className="bg-white h-100 p-4 rounded-1">
+                <div className="fs-32 fw-bold id-color mb-2">01</div>
+                <h4>Virtual Review &amp; 3D Scan</h4>
+                <p className="mb-3">Start from the USA or locally with smile photo screening, diagnostic X-rays, and micron-accurate 3D intraoral scanning.</p>
+                <Link className="btn-plus" href="/blog/flying-from-usa-for-porcelain-veneers-5-to-7-day-timeline">
+                  <i className="fa fa-plus"></i>
+                  <span>View timeline</span>
+                </Link>
               </div>
             </div>
 
             <div className="col-lg-3 col-md-6">
-              <div className="relative rounded-1 overflow-hidden">
-                <div className="rounded-1 overflow-hidden wow fadeIn zoomIn">
-                  <img src="/images/team/2.webp" className="w-100 wow scaleIn" alt="Oral Rehabilitation Team" />
-                </div>
-                <div className="abs w-100 start-0 bottom-0 z-3">
-                  <div className="p-2 rounded-10 m-3 text-center bg-white wow fadeInDown">
-                    <h4 className="mb-0">Rehabilitation Unit</h4>
-                    <p className="mb-2">Prosthodontics &amp; Implants</p>
-                  </div>
-                </div>
+              <div className="bg-white h-100 p-4 rounded-1">
+                <div className="fs-32 fw-bold id-color mb-2">02</div>
+                <h4>Digital Smile Mock-Up</h4>
+                <p className="mb-3">Preview your custom tooth proportions and shade in-mouth before final ceramic work begins—requesting any adjustments upfront.</p>
+                <Link className="btn-plus" href="/blog/digital-smile-design-3d-mockup-preview-before-veneers">
+                  <i className="fa fa-plus"></i>
+                  <span>How DSD works</span>
+                </Link>
               </div>
             </div>
 
             <div className="col-lg-3 col-md-6">
-              <div className="relative rounded-1 overflow-hidden">
-                <div className="rounded-1 overflow-hidden wow fadeIn zoomIn">
-                  <img src="/images/team/3.webp" className="w-100 wow scaleIn" alt="Digital Smile Design Studio" />
-                </div>
-                <div className="abs w-100 start-0 bottom-0 z-3">
-                  <div className="p-2 rounded-10 m-3 text-center bg-white wow fadeInDown">
-                    <h4 className="mb-0">Digital Smile Lab</h4>
-                    <p className="mb-2">Master Ceramists &amp; 3D CAD</p>
-                  </div>
-                </div>
+              <div className="bg-white h-100 p-4 rounded-1">
+                <div className="fs-32 fw-bold id-color mb-2">03</div>
+                <h4>Ceramic Veneer Artistry</h4>
+                <p className="mb-3">Ultra-thin porcelain lentes cerámicos (0.2–0.5 mm) are hand-layered for natural incisal translucency and stain resistance.</p>
+                <Link className="btn-plus" href="/services/cosmetic-dentistry">
+                  <i className="fa fa-plus"></i>
+                  <span>Explore veneers</span>
+                </Link>
               </div>
             </div>
 
             <div className="col-lg-3 col-md-6">
-              <div className="relative rounded-1 overflow-hidden">
-                <div className="rounded-1 overflow-hidden wow fadeIn zoomIn">
-                  <img src="/images/team/4.webp" className="w-100 wow scaleIn" alt="International Patient Concierge" />
-                </div>
-                <div className="abs w-100 start-0 bottom-0 z-3">
-                  <div className="p-2 rounded-10 m-3 text-center bg-white wow fadeInDown">
-                    <h4 className="mb-0">Patient Concierge</h4>
-                    <p className="mb-2">Bilingual Care (EN / ES)</p>
-                  </div>
-                </div>
+              <div className="bg-white h-100 p-4 rounded-1">
+                <div className="fs-32 fw-bold id-color mb-2">04</div>
+                <h4>Bite Balance &amp; Aftercare</h4>
+                <p className="mb-3">Precision occlusal equilibration, custom protective nightguards, and complete records for routine care back home.</p>
+                <Link className="btn-plus" href="/blog/porcelain-veneers-aftercare-sensitivity-coffee-nightguard">
+                  <i className="fa fa-plus"></i>
+                  <span>Care guide</span>
+                </Link>
               </div>
             </div>
           </div>
