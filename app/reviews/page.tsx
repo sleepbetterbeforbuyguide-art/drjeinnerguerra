@@ -59,11 +59,8 @@ export default function ReviewsPage() {
               <div className="col-md-10">
                 <div className="subtitle id-color mb-1">Cosmetic &amp; Restorative Perspective</div>
                 <h2 className="fs-24 mb-2">How Dr. Jeinner Guerra Evaluates Oral Supplements</h2>
-                <p className="mb-2">
-                  Every supplement review on this site is filtered through clinical dentistry—comparing ingredient-level PubMed evidence against finished-product gaps, and testing compatibility with <strong>porcelain veneers, composite bonding, and natural tooth enamel</strong>.
-                </p>
-                <p className="fs-13 text-muted mb-0">
-                  <strong>Editorial &amp; Affiliate Disclosure:</strong> Educational evaluations do not replace in-person dental exams or X-rays. If you purchase through an official product link on our review pages, our practice may earn a small referral commission at no extra cost to you.
+                <p className="mb-0">
+                  Every supplement review on this site is evaluated through clinical dentistry—comparing ingredient-level PubMed and NIH literature, daily oral hygiene fit, and compatibility with <strong>porcelain veneers, composite bonding, and natural tooth enamel</strong>.
                 </p>
               </div>
             </div>

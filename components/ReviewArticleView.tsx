@@ -8,16 +8,18 @@ import { siteConfig } from '@/lib/siteConfig';
 
 export default function ReviewArticleView({ review }: { review: DentalReview }) {
   const tocItems = [
-    { id: 'overview', label: 'Quick Overview' },
-    { id: 'triage', label: 'When It Helps vs. Dentist Visit' },
-    { id: 'ingredients', label: 'Ingredients & Clinical Evidence' },
-    { id: 'veneer-safety', label: 'Porcelain Veneer & Enamel Safety' },
-    { id: 'pricing', label: 'Pricing & 60-Day Guarantee' },
-    { id: 'pros-cons', label: 'Pros & Cons' },
-    { id: 'usage', label: 'How to Use & Timeline' },
-    { id: 'comparison', label: `${review.productName} vs. Alternatives` },
-    { id: 'verdict', label: 'Clinician Rubric & Verdict' },
-    { id: 'faq', label: 'Frequently Asked Questions' },
+    { id: 'overview', label: 'Quick Verdict & Overview' },
+    { id: 'why-readers-search', label: `Why Read ${review.productName} Reviews` },
+    { id: 'triage', label: 'When It Helps vs. Dental Exam' },
+    { id: 'how-it-works', label: `How ${review.productName} Works` },
+    { id: 'ingredients', label: 'Supplement Facts & Ingredients' },
+    { id: 'veneer-safety', label: 'Veneers, Crowns & Bonding Safety' },
+    { id: 'pricing', label: `${review.productName} Price & Packages` },
+    { id: 'pros-cons', label: 'Pros, Cons & Alternatives' },
+    { id: 'usage', label: 'Usage, Routine & 30-Day Check' },
+    { id: 'safety', label: 'Side Effects & Safety Guide' },
+    { id: 'verdict', label: 'Dentist Score & Final Verdict' },
+    { id: 'faq', label: `${review.productName} FAQ` },
   ];
 
   const reviewJsonLd = {
@@ -95,7 +97,7 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
           <div className="row justify-content-center">
             <div className="col-lg-10">
               <div className="subtitle mb-2">
-                {review.category} · Dentist Evaluation · {review.readTime}
+                {review.category} · US Clinical Guide · {review.readTime}
               </div>
               <h1 className="wow fadeInUp">{review.headline}</h1>
               <div className="border-bottom my-3"></div>
@@ -113,20 +115,21 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
         <div className="container">
           <div className="row g-5">
             <div className="col-lg-8">
-              {/* Author & Upfront Transparency Bar */}
+              {/* Author Bar */}
               <div className="d-flex flex-wrap justify-content-between align-items-center gap-3 pb-3 mb-4 border-bottom">
                 <div className="d-flex align-items-center">
                   <img
                     src="/images/doctor/dr-jeinner-guerra.jpg"
                     className="w-50px circle me-3"
-                    alt="Dr. Jeinner Guerra"
+                    alt="Dr. Jeinner Guerra cosmetic dentist"
                   />
                   <div>
                     <div className="fw-bold text-dark">
-                      Clinically Reviewed by <Link href="/about" className="id-color">Dr. Jeinner Guerra</Link>
+                      Written &amp; Clinically Reviewed by{' '}
+                      <Link href="/about" className="id-color">Dr. Jeinner Guerra</Link>
                     </div>
                     <div className="fs-14 text-muted">
-                      Updated {review.updatedDate} · Bilingual Practice ({siteConfig.languages})
+                      Updated {review.updatedDate} · Written for US &amp; International Readers ({siteConfig.languages})
                     </div>
                   </div>
                 </div>
@@ -135,8 +138,8 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                 </div>
               </div>
 
-              {/* Hero Product Card + Upfront Disclosure */}
-              <div className="bg-color-op-1 rounded-1 p-4 mb-4">
+              {/* Short Verdict & Product Hero */}
+              <div className="bg-color-op-1 rounded-1 p-4 mb-5">
                 <div className="row g-4 align-items-center">
                   <div className="col-md-5">
                     <div className="bg-white rounded-1 p-3 text-center">
@@ -150,14 +153,14 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                     </div>
                   </div>
                   <div className="col-md-7">
-                    <div className="subtitle id-color mb-1">Clinical Verdict Summary</div>
+                    <div className="subtitle id-color mb-1">{review.productName} Review: The Short Verdict</div>
                     <h2 className="fs-24 mb-2">{review.verdictTitle}</h2>
                     <p className="mb-3">{review.summary}</p>
                     <div className="d-flex flex-wrap gap-2">
                       <a
                         href={review.officialUrl}
                         target="_blank"
-                        rel="nofollow sponsored noopener noreferrer"
+                        rel="nofollow noopener noreferrer"
                         className="btn-main"
                       >
                         <span>Visit Official {review.productName} Site</span>
@@ -180,9 +183,6 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                     />
                   </div>
                 )}
-                <div className="mt-3 pt-3 border-top fs-13 text-muted">
-                  <strong>Disclosure &amp; Medical Note:</strong> Our clinic may earn a referral commission at no extra cost to you if you purchase via official links on this page. Supplements do not diagnose, treat, cure, or replace professional dental care.
-                </div>
               </div>
 
               {/* Quick Overview */}
@@ -202,12 +202,26 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                 </div>
               </div>
 
-              {/* Triage Section */}
+              {/* Editorial Deep Dive Part 1 (Why People Read ProDentim Reviews) */}
+              {review.editorialIntroSections.slice(0, 2).map((sec) => (
+                <div key={sec.id} id={sec.id} className="mb-5">
+                  <h2 className="mb-3">{sec.heading}</h2>
+                  {sec.paragraphs.map((p, idx) => (
+                    <p key={idx} className="mb-3">{p}</p>
+                  ))}
+                  {sec.bullets && (
+                    <ul className="ul-check mb-0">
+                      {sec.bullets.map((b) => (
+                        <li key={b} className="mb-2">{b}</li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
+              ))}
+
+              {/* Clinical Triage */}
               <div id="triage" className="mb-5">
-                <h2 className="mb-3">2. Should You Try an Oral Probiotic or See a Dentist?</h2>
-                <p className="mb-3">
-                  Before spending money on any oral supplement, match your situation against clinical red flags. Probiotics only support healthy flora—they never fix cavities, tartar, or gum pockets.
-                </p>
+                <h2 className="mb-3">When {review.productName} Fits vs. When to Book a Dental Exam</h2>
                 <div className="row g-3">
                   {review.triageItems.map((item) => (
                     <div key={item.scenario} className="col-md-4">
@@ -224,17 +238,27 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                 </div>
               </div>
 
-              {/* Ingredients & Clinical Evidence */}
+              {/* Editorial Deep Dive Part 2 (What Is ProDentim & How It Works) */}
+              {review.editorialIntroSections.slice(2).map((sec) => (
+                <div key={sec.id} id={sec.id} className="mb-5">
+                  <h2 className="mb-3">{sec.heading}</h2>
+                  {sec.paragraphs.map((p, idx) => (
+                    <p key={idx} className="mb-3">{p}</p>
+                  ))}
+                </div>
+              ))}
+
+              {/* Ingredients & Supplement Facts */}
               <div id="ingredients" className="mb-5">
-                <h2 className="mb-3">3. Ingredient Breakdown &amp; Clinical Evidence</h2>
-                <div className="table-responsive mb-3">
+                <h2 className="mb-3">{review.productName} Ingredients, Supplement Facts, and Oral Science</h2>
+                <div className="table-responsive mb-4">
                   <table className="table table-bordered bg-white mb-0">
                     <thead className="bg-light">
                       <tr>
                         <th>Ingredient</th>
-                        <th>Role / Blend Share</th>
-                        <th>How It Supports Oral Care</th>
-                        <th>Dentist Watchout</th>
+                        <th>Per 1 Soft Tablet</th>
+                        <th>Oral Microbiology Role</th>
+                        <th>Dentist Note</th>
                       </tr>
                     </thead>
                     <tbody>
@@ -252,6 +276,7 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                     </tbody>
                   </table>
                 </div>
+
                 <div className="bg-color-op-1 p-4 rounded-1">
                   <div className="row g-4 align-items-center">
                     {review.blendImage && (
@@ -262,33 +287,37 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                           decoding="async"
                           className="w-100 rounded-1 bg-white p-2"
                           style={{ maxHeight: '190px', objectFit: 'contain' }}
-                          alt={review.blendImageAlt || `${review.productName} proprietary ingredient blend`}
+                          alt={review.blendImageAlt || `${review.productName} botanical and mineral blend`}
                         />
                       </div>
                     )}
                     <div className={review.blendImage ? 'col-md-8' : 'col-12'}>
-                      <h4 className="fs-18 mb-2">Proprietary Blend &amp; Label Transparency Note</h4>
-                      <p className="mb-0">{review.proprietaryBlendNote}</p>
+                      <h4 className="fs-18 mb-2">What the {review.productName} Label &amp; Dental Studies Show</h4>
+                      <ul className="mb-0 ps-3">
+                        {review.labelNotes.map((note) => (
+                          <li key={note} className="mb-2">{note}</li>
+                        ))}
+                      </ul>
                     </div>
                   </div>
                 </div>
               </div>
 
-              {/* Unique Cosmetic Dentist Veneer & Enamel Safety */}
+              {/* Cosmetic Dentist Veneer & Bonding Section */}
               <div id="veneer-safety" className="mb-5 bg-light p-40 rounded-1 border">
-                <div className="subtitle id-color mb-2">Cosmetic Dentistry Perspective</div>
-                <h2 className="mb-3">4. Is {review.productName} Safe for Porcelain Veneers &amp; Enamel?</h2>
+                <div className="subtitle id-color mb-2">Cosmetic Dentistry Guidance</div>
+                <h2 className="mb-3">Can You Use {review.productName} With Porcelain Veneers, Crowns, or Bonding?</h2>
                 <p className="mb-3">{review.veneerAndEnamelSafety.summary}</p>
                 <ul className="ul-check mb-0">
                   {review.veneerAndEnamelSafety.points.map((pt) => (
-                    <li key={pt}>{pt}</li>
+                    <li key={pt} className="mb-2">{pt}</li>
                   ))}
                 </ul>
               </div>
 
-              {/* Pricing & Guarantee */}
+              {/* Pricing, Packages & Value */}
               <div id="pricing" className="mb-5">
-                <h2 className="mb-3">5. Pricing Packages &amp; 60-Day Refund Policy</h2>
+                <h2 className="mb-3">{review.productName} Price, Packages, and 60-Day Money-Back Guarantee</h2>
                 <div className="row g-3 mb-4">
                   {review.pricingTiers.map((tier) => (
                     <div key={tier.tier} className="col-md-4">
@@ -315,16 +344,17 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                         <a
                           href={review.officialUrl}
                           target="_blank"
-                          rel="nofollow sponsored noopener noreferrer"
+                          rel="nofollow noopener noreferrer"
                           className={tier.recommended ? 'btn-main w-100' : 'btn-main btn-line w-100'}
                         >
-                          <span>Check Availability</span>
+                          <span>Order {review.productName}</span>
                         </a>
                       </div>
                     </div>
                   ))}
                 </div>
-                <div className="bg-light p-4 rounded-1 border">
+
+                <div className="bg-light p-4 rounded-1 border mb-4">
                   <div className="row g-3 align-items-center">
                     {review.guaranteeImage && (
                       <div className="col-md-4 text-center">
@@ -339,30 +369,44 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                       </div>
                     )}
                     <div className={review.guaranteeImage ? 'col-md-8' : 'col-12'}>
-                      <h4 className="fs-18 mb-2">60-Day Money-Back Guarantee Fine Print</h4>
+                      <h4 className="fs-18 mb-2">60-Day Money-Back Guarantee &amp; Official Buying Tips</h4>
                       <p className="mb-0">{review.guaranteeDetails}</p>
                     </div>
                   </div>
                 </div>
+
+                <h3 className="fs-22 mb-2">Is {review.productName} Worth the Money? Daily Cost Breakdown</h3>
+                {review.valueAnalysisParagraphs.map((p, idx) => (
+                  <p key={idx} className="mb-3">{p}</p>
+                ))}
+
+                <div className="bg-color-op-1 p-4 rounded-1">
+                  <h4 className="fs-18 mb-2">Before You Buy {review.productName}: Quick 6-Point Checklist</h4>
+                  <ul className="ul-check mb-0">
+                    {review.preBuyChecklist.map((chk) => (
+                      <li key={chk} className="mb-1">{chk}</li>
+                    ))}
+                  </ul>
+                </div>
               </div>
 
-              {/* Pros & Cons */}
+              {/* Pros, Cons & Comparison */}
               <div id="pros-cons" className="mb-5">
-                <h2 className="mb-3">6. {review.productName} Pros &amp; Cons</h2>
-                <div className="row g-4">
+                <h2 className="mb-3">{review.productName} Pros, Cons, and Comparison With Daily Alternatives</h2>
+                <div className="row g-4 mb-4">
                   <div className="col-md-6">
                     <div className="bg-color-op-1 p-4 rounded-1 h-100">
-                      <h3 className="fs-20 mb-3">What We Like</h3>
+                      <h3 className="fs-20 mb-3">Strengths Observed</h3>
                       <ul className="ul-check mb-0">
                         {review.pros.map((pro) => (
-                          <li key={pro}>{pro}</li>
+                          <li key={pro} className="mb-2">{pro}</li>
                         ))}
                       </ul>
                     </div>
                   </div>
                   <div className="col-md-6">
                     <div className="bg-light p-4 rounded-1 h-100 border">
-                      <h3 className="fs-20 mb-3">Limitations to Know</h3>
+                      <h3 className="fs-20 mb-3">Key Considerations</h3>
                       <ul className="mb-0 ps-3">
                         {review.cons.map((con) => (
                           <li key={con} className="mb-2">{con}</li>
@@ -371,44 +415,14 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                     </div>
                   </div>
                 </div>
-              </div>
 
-              {/* Usage & Expected Timeline */}
-              <div id="usage" className="mb-5">
-                <h2 className="mb-3">7. How to Take {review.productName} (3 Steps) &amp; Timeline</h2>
-                <div className="row g-3 mb-4">
-                  {review.usageSteps.map((st) => (
-                    <div key={st.step} className="col-md-4">
-                      <div className="bg-light p-4 rounded-1 h-100 border">
-                        <div className="fs-28 fw-bold id-color mb-2">{st.step}</div>
-                        <h4 className="fs-18 mb-2">{st.title}</h4>
-                        <p className="fs-14 mb-0">{st.detail}</p>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-                <div className="row g-3">
-                  {review.expectedTimeline.map((item) => (
-                    <div key={item.window} className="col-md-4">
-                      <div className="bg-color-op-1 p-4 rounded-1 h-100">
-                        <div className="fw-bold id-color mb-1">{item.window}</div>
-                        <p className="fs-14 mb-0">{item.expectation}</p>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              {/* Comparison */}
-              <div id="comparison" className="mb-5">
-                <h2 className="mb-3">8. {review.productName} vs. Ordinary Oral Care</h2>
                 <div className="table-responsive">
                   <table className="table table-bordered bg-white mb-0">
                     <thead className="bg-light">
                       <tr>
-                        <th>Criteria</th>
-                        <th>{review.productName} Chewable</th>
-                        <th>Gut Capsules / Antiseptic Mouthwash</th>
+                        <th>Oral Care Option</th>
+                        <th>Main Role</th>
+                        <th>Important Context</th>
                       </tr>
                     </thead>
                     <tbody>
@@ -424,10 +438,66 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                 </div>
               </div>
 
-              {/* Final Clinician Evaluation Rubric */}
+              {/* Usage, Daily Routine & 30-Day Check */}
+              <div id="usage" className="mb-5">
+                <h2 className="mb-3">How to Take {review.productName} &amp; Build a Supportive Routine</h2>
+                <div className="row g-3 mb-4">
+                  {review.usageSteps.map((st) => (
+                    <div key={st.step} className="col-md-4">
+                      <div className="bg-light p-4 rounded-1 h-100 border">
+                        <div className="fs-28 fw-bold id-color mb-2">{st.step}</div>
+                        <h4 className="fs-18 mb-2">{st.title}</h4>
+                        <p className="fs-14 mb-0">{st.detail}</p>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+
+                {review.dailyRoutineSections.map((sec) => (
+                  <div key={sec.id} className="mb-4">
+                    <h3 className="fs-22 mb-2">{sec.heading}</h3>
+                    {sec.paragraphs.map((p, idx) => (
+                      <p key={idx} className="mb-3">{p}</p>
+                    ))}
+                    {sec.bullets && (
+                      <ul className="ul-check mb-0">
+                        {sec.bullets.map((b) => (
+                          <li key={b} className="mb-2">{b}</li>
+                        ))}
+                      </ul>
+                    )}
+                  </div>
+                ))}
+
+                <div className="bg-light p-4 rounded-1 border">
+                  <h4 className="fs-18 mb-2">A Practical 30-Day {review.productName} Self-Check</h4>
+                  <ol className="mb-0 ps-3">
+                    {review.thirtyDayTracker.map((step) => (
+                      <li key={step} className="mb-2">{step}</li>
+                    ))}
+                  </ol>
+                </div>
+              </div>
+
+              {/* Side Effects & Safety */}
+              <div id="safety" className="mb-5">
+                <h2 className="mb-3">{review.productName} Side Effects and Safety Guidance</h2>
+                <p className="mb-3">{review.safetyConsiderations.summary}</p>
+                <div className="bg-color-op-1 p-4 rounded-1 mb-3">
+                  <h4 className="fs-18 mb-2">Check With Your Physician or Dentist Before Starting If You:</h4>
+                  <ul className="mb-0 ps-3">
+                    {review.safetyConsiderations.consultGroups.map((grp) => (
+                      <li key={grp} className="mb-2">{grp}</li>
+                    ))}
+                  </ul>
+                </div>
+                <p className="fs-14 text-muted mb-0">{review.safetyConsiderations.extraNote}</p>
+              </div>
+
+              {/* Final Dentist Score & Verdict */}
               <div id="verdict" className="mb-5 bg-color-op-1 p-40 rounded-1">
                 <div className="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
-                  <h2 className="mb-0">9. Clinician Evaluation Rubric</h2>
+                  <h2 className="mb-0">Final {review.productName} Review Verdict &amp; Clinician Rubric</h2>
                   <span className="bg-color text-white px-3 py-2 rounded-1 fw-bold">
                     Overall: {review.overallScore.toFixed(1)} / 5.0
                   </span>
@@ -445,36 +515,50 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                     </div>
                   ))}
                 </div>
-                <p className="mb-3">{review.summary}</p>
+                {review.finalVerdictParagraphs.map((p, idx) => (
+                  <p key={idx} className="mb-3">{p}</p>
+                ))}
                 <div className="d-flex flex-wrap gap-2">
                   <a
                     href={review.officialUrl}
                     target="_blank"
-                    rel="nofollow sponsored noopener noreferrer"
+                    rel="nofollow noopener noreferrer"
                     className="btn-main"
                   >
-                    <span>Official {review.productName} Website</span>
+                    <span>Get {review.productName} From Official Website</span>
                   </a>
                   <Link href="/booking" className="btn-main btn-line">
-                    <span>Schedule Smile Evaluation</span>
+                    <span>Book Dental Consultation</span>
                   </Link>
                 </div>
               </div>
 
               {/* FAQ */}
               <div id="faq" className="mb-5">
-                <h2 className="mb-3">10. Frequently Asked Questions</h2>
+                <h2 className="mb-3">{review.productName} FAQ</h2>
                 <ReviewFaqAccordion faqs={review.faqs} />
               </div>
 
-              {/* Sources */}
+              {/* Sources & General Dental Education Note */}
               <div className="bg-light p-4 rounded-1 border">
-                <h4 className="fs-18 mb-2">Clinical References &amp; Methodology</h4>
-                <ul className="fs-14 mb-0 ps-3">
+                <h4 className="fs-18 mb-2">Clinical Sources &amp; Medical References</h4>
+                <ul className="fs-14 mb-3 ps-3">
                   {review.clinicalSources.map((src) => (
-                    <li key={src} className="mb-1">{src}</li>
+                    <li key={src.url} className="mb-1">
+                      <a
+                        href={src.url}
+                        target="_blank"
+                        rel="nofollow noopener noreferrer"
+                        className="id-color"
+                      >
+                        {src.label}
+                      </a>
+                    </li>
                   ))}
                 </ul>
+                <p className="fs-13 text-muted mb-0">
+                  Educational Information: This guide shares general clinical dental information for educational purposes and does not replace an individualized diagnosis or in-person dental examination.
+                </p>
               </div>
             </div>
 
@@ -482,7 +566,7 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
             <div className="col-lg-4">
               <div style={{ position: 'sticky', top: '110px' }}>
                 <div className="p-4 bg-light rounded-1 mb-4 border">
-                  <h4 className="mb-3">In This Review</h4>
+                  <h4 className="mb-3">In This {review.productName} Review</h4>
                   <ul className="list-unstyled mb-0 d-flex flex-column gap-2">
                     {tocItems.map((item) => (
                       <li key={item.id}>
@@ -496,9 +580,9 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                 </div>
 
                 <div className="p-4 bg-color-op-1 rounded-1 mb-4">
-                  <h4 className="mb-2">Considering Smile Design or Veneers?</h4>
+                  <h4 className="mb-2">Planning Smile Design or Veneers?</h4>
                   <p className="fs-14 mb-3">
-                    Supplements support daily freshness, while ultra-thin porcelain veneers and clinical cleanings transform smile aesthetics and structural health.
+                    Oral probiotics help keep your microbiome balanced, while ultra-thin porcelain veneers and clinical cleanings transform smile aesthetics and structural strength.
                   </p>
                   <Link href="/booking" className="btn-main w-100 text-center">
                     <span>Book Consultation</span>

@@ -25,7 +25,7 @@ export async function generateMetadata({
   }
 
   return buildPageMetadata({
-    title: review.headline,
+    title: review.metaTitle,
     description: review.metaDescription,
     path: `/reviews/${review.slug}`,
     keywords: review.keywords,
