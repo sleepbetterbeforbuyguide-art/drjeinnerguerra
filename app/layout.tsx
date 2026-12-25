@@ -16,13 +16,6 @@ export const metadata: Metadata = {
     template: "%s | Dr. Jeinner Guerra",
   },
   description: siteConfig.description,
-  icons: {
-    icon: [
-      { url: "/favicon.ico", sizes: "any" },
-      { url: "/icon.png", type: "image/png", sizes: "256x256" },
-    ],
-    apple: [{ url: "/apple-icon.png", type: "image/png", sizes: "180x180" }],
-  },
   openGraph: {
     title: "Dr. Jeinner Guerra — Cosmetic Dentistry & Smile Design",
     description: siteConfig.description,
@@ -41,6 +34,12 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        <link rel="shortcut icon" href="/favicon.ico" />
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+        <meta name="apple-mobile-web-app-title" content="Dr. Jeinner Guerra" />
+        <link rel="manifest" href="/site.webmanifest" />
         <link href="/css/bootstrap.min.css" rel="stylesheet" type="text/css" id="bootstrap" />
         <link href="/css/plugins.css" rel="stylesheet" type="text/css" />
         <link href="/css/swiper.css" rel="stylesheet" type="text/css" />
