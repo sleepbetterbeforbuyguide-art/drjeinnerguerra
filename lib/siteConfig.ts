@@ -5,12 +5,13 @@ export const siteConfig = {
   domain: 'https://drjeinnerguerra.com',
   domainLabel: 'drjeinnerguerra.com',
   email: 'contact@drjeinnerguerra.com',
-  phone: '+57 (304) 593-6563',
+  phone: '+57 304 5936563',
   phoneHref: 'tel:+573045936563',
   whatsappUrl: 'https://wa.me/573045936563',
   instagramUrl: 'https://www.instagram.com/odjeinnerguerra/',
   instagramHandle: '@odjeinnerguerra',
-  address: 'Centro Empresarial Las Américas III, Cl. 77 #59-35 · US & International Concierge',
+  address:
+    'Centro empresarial Las Americas III, Cl. 77 #59-35, Nte. Centro Historico, Barranquilla, Atlántico, Colombia',
   hours: 'Mon - Sat 08:00 - 19:00',
   languages: 'English & Español',
   description:

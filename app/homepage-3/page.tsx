@@ -53,7 +53,7 @@ export default function Homepage3() {
                 <i className="fs-60 id-color icon_phone"></i>
                 <div className="ms-3">
                   <h4 className="mb-0">Need Dental Services?</h4>
-                  <p>Call: +57 (304) 593-6563</p>
+                  <p>Call: +57 304 5936563</p>
                 </div>
               </div>
             </div>

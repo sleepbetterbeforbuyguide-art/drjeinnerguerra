@@ -48,7 +48,7 @@ export default function Homepage2() {
                     <i className="fs-60 id-color icon_phone"></i>
                     <div className="ms-3">
                       <h4 className="mb-0">Need Dental Services?</h4>
-                      Call: +57 (304) 593-6563
+                      Call: +57 304 5936563
                     </div>
                   </div>
                 </div>
