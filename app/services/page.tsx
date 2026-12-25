@@ -1,8 +1,29 @@
 import Link from 'next/link';
+import JsonLd from '@/components/JsonLd';
+import { buildBreadcrumbSchema, buildPageMetadata } from '@/lib/seo';
+
+export const metadata = buildPageMetadata({
+  title: 'Cosmetic, Restorative & Smile Design Dental Services',
+  description:
+    'Explore ultra-thin porcelain veneers (lentes cerámicos), Digital Smile Design, E.max & Zirconia ceramic lab restorations, oral rehabilitation, and orthodontics.',
+  path: '/services',
+  keywords: [
+    'cosmetic dentistry services',
+    'porcelain veneers and oral rehabilitation',
+    'Digital Smile Design Barranquilla',
+    'E.max and zirconia ceramic lab',
+  ],
+});
 
 export default function Services() {
   return (
     <>
+      <JsonLd
+        data={buildBreadcrumbSchema([
+          { name: 'Home', path: '/' },
+          { name: 'Services', path: '/services' },
+        ])}
+      />
       <section id="subheader" className="bg-color-op-1 text-center">
         <div className="container relative z-2">
           <div className="row align-items-center">

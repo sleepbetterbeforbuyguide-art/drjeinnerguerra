@@ -1,8 +1,38 @@
 import Link from 'next/link';
+import JsonLd from '@/components/JsonLd';
+import { buildBreadcrumbSchema, buildPageMetadata, buildServiceSchema } from '@/lib/seo';
+
+export const metadata = buildPageMetadata({
+  title: 'Orthodontics & Pre-Veneer Smile Alignment',
+  description:
+    'Clear aligners and orthodontic tooth leveling designed to preserve natural tooth enamel prior to minimal-prep porcelain veneers.',
+  path: '/services/orthodontics',
+  keywords: [
+    'pre-veneer orthodontics alignment',
+    'clear aligners smile design',
+    'conservative enamel alignment',
+  ],
+});
 
 export default function Orthodontics() {
   return (
     <>
+      <JsonLd
+        data={buildServiceSchema({
+          name: 'Orthodontics & Smile Alignment',
+          description:
+            'Clear aligners and bite leveling to optimize tooth alignment before conservative ceramic veneer placement.',
+          path: '/services/orthodontics',
+          serviceType: 'Orthodontic Care',
+        })}
+      />
+      <JsonLd
+        data={buildBreadcrumbSchema([
+          { name: 'Home', path: '/' },
+          { name: 'Services', path: '/services' },
+          { name: 'Orthodontics', path: '/services/orthodontics' },
+        ])}
+      />
       <section id="subheader" className="bg-color-op-1 text-center">
         <div className="container relative z-2">
           <div className="row align-items-center">

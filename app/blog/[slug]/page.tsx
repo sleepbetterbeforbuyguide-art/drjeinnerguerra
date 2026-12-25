@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import BlogArticleView from '@/components/BlogArticleView';
 import { blogPosts, getBlogPostBySlug } from '@/lib/blogPosts';
+import { buildPageMetadata } from '@/lib/seo';
 
 export function generateStaticParams() {
   return blogPosts.map((post) => ({
@@ -23,17 +24,13 @@ export async function generateMetadata({
     };
   }
 
-  return {
+  return buildPageMetadata({
     title: post.title,
     description: post.metaDescription,
+    path: `/blog/${post.slug}`,
     keywords: post.keywords,
-    openGraph: {
-      title: post.title,
-      description: post.metaDescription,
-      type: 'article',
-      images: [post.image],
-    },
-  };
+    type: 'article',
+  });
 }
 
 export default async function BlogPostPage({

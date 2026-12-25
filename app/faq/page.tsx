@@ -1,15 +1,133 @@
-import type { Metadata } from 'next';
 import Link from 'next/link';
+import JsonLd from '@/components/JsonLd';
+import { buildBreadcrumbSchema, buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
+export const metadata = buildPageMetadata({
   title: 'Patient FAQ — Porcelain Veneers, Smile Design & USA Travel',
   description:
     'Answers from Dr. Jeinner Guerra’s team on porcelain veneers (lentes cerámicos), Digital Smile Design, 5–7 day USA patient timelines, enamel care, and nightguards.',
+  path: '/faq',
+  keywords: [
+    'lentes ceramicos FAQ',
+    'porcelain veneers travel timeline Colombia',
+    'minimal prep veneers questions',
+    'E.max veneers nightguard aftercare',
+  ],
+});
+
+const faqJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'What are lentes cerámicos (ultra-thin porcelain veneers)?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Lentes cerámicos are custom ultra-thin porcelain shells (typically 0.2–0.5 mm) bonded to the front surface of teeth to refine shade, symmetry, spacing, and proportion while preserving healthy enamel.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Do porcelain veneers require aggressive tooth shaving?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'No. Dr. Jeinner Guerra follows a minimal-prep philosophy whenever tooth position allows—only smoothing sharp angles or creating minimal clearance where needed so natural enamel remains strong.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'How can I preview my smile before permanent veneers are made?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Using Digital Smile Design (DSD) and 3D intraoral scanning, we transfer a temporary in-mouth mock-up over your teeth so you can see shape, length, and facial harmony before final ceramic fabrication.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'What is the difference between porcelain veneers and composite resin?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Glazed porcelain resists coffee, wine, and tea stains for 10–15+ years and reflects light like natural enamel, while composite resin is more porous and generally requires polishing or resurfacing every few years.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'How do you avoid an artificial blocky white look?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Master ceramists at Porcelainveneers LAB S.A.S. hand-layer subtle surface micro-texture, natural mamelon translucency, and balanced incisal edges tailored to your lip dynamics and facial proportions.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Can I start my consultation from the USA before booking flights?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Yes. You can submit clear smile photos and recent dental X-rays online so Dr. Jeinner Guerra’s team can provide a preliminary assessment, estimated timeline, and preparation checklist before you travel.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'How many days should I stay for a porcelain veneer smile makeover?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Most porcelain veneer and Digital Smile Design cases take 5 to 7 business days from initial diagnostics and mock-up approval through final ceramic bonding and bite verification.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Do Dr. Jeinner Guerra and the team speak English?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Yes—our clinical and patient concierge team provides full bilingual care in both English and Español from your first message through post-treatment follow-up.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'When is oral rehabilitation needed instead of cosmetic veneers alone?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'If teeth are heavily worn, cracked, missing, or suffering from bite collapse, restoring posterior support and vertical bite balance through oral rehabilitation ensures cosmetic work lasts safely.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Can I get porcelain veneers if I grind my teeth at night (bruxism)?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Yes, provided bite forces are balanced during treatment planning and you wear a custom protective occlusal nightguard every night during sleep.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Can I drink coffee, tea, or red wine with porcelain veneers?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Yes. Glazed dental ceramic is stain-resistant. Simply rinse with water afterward and maintain daily flossing and 6-month professional cleanings.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'What toothpaste should I use on ceramic veneers?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Choose a non-abrasive fluoride gel or standard gentle toothpaste—avoid charcoal powders, coarse baking soda, or harsh whitening pastes.',
+      },
+    },
+  ],
 };
 
 export default function FAQ() {
   return (
     <>
+      <JsonLd data={faqJsonLd} />
+      <JsonLd
+        data={buildBreadcrumbSchema([
+          { name: 'Home', path: '/' },
+          { name: 'FAQ', path: '/faq' },
+        ])}
+      />
       <section id="subheader" className="bg-color-op-1 text-center">
         <div className="container relative z-2">
           <div className="row align-items-center">

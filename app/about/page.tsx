@@ -1,8 +1,29 @@
 import Link from 'next/link';
+import JsonLd from '@/components/JsonLd';
+import { buildBreadcrumbSchema, buildPageMetadata } from '@/lib/seo';
+
+export const metadata = buildPageMetadata({
+  title: 'About Dr. Jeinner Guerra — Cosmetic Dentistry & Ceramic Studio',
+  description:
+    'Learn about Dr. Jeinner Guerra (@odjeinnerguerra), international porcelain veneer instructor, Digital Smile Design specialist, and founder of Porcelainveneers LAB S.A.S.',
+  path: '/about',
+  keywords: [
+    'About Dr. Jeinner Guerra',
+    'odjeinnerguerra cosmetic dentist',
+    'Porcelainveneers LAB S.A.S.',
+    'Barranquilla smile design dentist',
+  ],
+});
 
 export default function About() {
   return (
     <>
+      <JsonLd
+        data={buildBreadcrumbSchema([
+          { name: 'Home', path: '/' },
+          { name: 'About Us', path: '/about' },
+        ])}
+      />
       <section id="subheader" className="bg-color-op-1 text-center">
         <div className="container relative z-2">
           <div className="row align-items-center">

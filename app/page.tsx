@@ -1,10 +1,61 @@
 import Link from 'next/link';
+import JsonLd from '@/components/JsonLd';
 import { siteConfig } from '@/lib/siteConfig';
 import { blogPosts } from '@/lib/blogPosts';
+import { buildPageMetadata } from '@/lib/seo';
+
+export const metadata = buildPageMetadata({
+  title: 'Dr. Jeinner Guerra — Cosmetic Dentistry, Porcelain Veneers & Smile Design',
+  description: siteConfig.description,
+  path: '/',
+  keywords: [
+    'porcelain veneers Barranquilla',
+    'lentes cerámicos Dr. Jeinner Guerra',
+    'Digital Smile Design 3D mockup',
+    'porcelain veneers for US patients',
+    'E.max veneers and oral rehabilitation',
+  ],
+});
+
+const homeHowToSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'HowTo',
+  name: 'How to Get Custom Porcelain Veneers with Digital Smile Design',
+  description:
+    'Step-by-step clinical protocol followed by Dr. Jeinner Guerra for minimal-prep porcelain veneers and international patient care.',
+  totalTime: 'P7D',
+  step: [
+    {
+      '@type': 'HowToStep',
+      position: 1,
+      name: 'Virtual Review & 3D Scan',
+      text: 'Start from the USA or locally with smile photo screening, diagnostic X-rays, and micron-accurate 3D intraoral scanning.',
+    },
+    {
+      '@type': 'HowToStep',
+      position: 2,
+      name: 'Digital Smile Mock-Up',
+      text: 'Preview custom tooth proportions and shade in-mouth with a temporary prototype before final ceramic work begins.',
+    },
+    {
+      '@type': 'HowToStep',
+      position: 3,
+      name: 'Ceramic Veneer Artistry',
+      text: 'Ultra-thin porcelain lentes cerámicos (0.2–0.5 mm) are hand-layered in Porcelainveneers LAB S.A.S. for natural translucency.',
+    },
+    {
+      '@type': 'HowToStep',
+      position: 4,
+      name: 'Bite Balance & Aftercare',
+      text: 'Precision occlusal equilibration, custom protective nightguards, and complete clinical records for ongoing care.',
+    },
+  ],
+};
 
 export default function Home() {
   return (
     <>
+      <JsonLd data={homeHowToSchema} />
       <section id="section-intro" className="text-light no-top no-bottom relative overflow-hidden">
         <div className="relative">
           <div className="abs abs-centered w-100 z-2">

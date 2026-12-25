@@ -1,8 +1,39 @@
 import Link from 'next/link';
+import JsonLd from '@/components/JsonLd';
+import { buildBreadcrumbSchema, buildPageMetadata, buildServiceSchema } from '@/lib/seo';
+
+export const metadata = buildPageMetadata({
+  title: 'Cosmetic Dentistry — Ultra-Thin Porcelain Veneers & Digital Smile Design',
+  description:
+    'Minimally invasive E.max porcelain veneers (lentes cerámicos), 3D Digital Smile Design mock-up previews, and enamel-safe whitening by Dr. Jeinner Guerra.',
+  path: '/services/cosmetic-dentistry',
+  keywords: [
+    'porcelain veneers lentes cerámicos',
+    'Digital Smile Design mock-up',
+    'cosmetic dentistry Dr. Jeinner Guerra',
+    'minimal-prep ceramic veneers',
+  ],
+});
 
 export default function CosmeticDentistry() {
   return (
     <>
+      <JsonLd
+        data={buildServiceSchema({
+          name: 'Cosmetic Dentistry & Ultra-Thin Porcelain Veneers (Lentes Cerámicos)',
+          description:
+            'Minimal-prep E.max porcelain veneers, Digital Smile Design 3D previews, and aesthetic tooth whitening for natural smile harmony.',
+          path: '/services/cosmetic-dentistry',
+          serviceType: 'Cosmetic Dental Procedure',
+        })}
+      />
+      <JsonLd
+        data={buildBreadcrumbSchema([
+          { name: 'Home', path: '/' },
+          { name: 'Services', path: '/services' },
+          { name: 'Cosmetic Dentistry', path: '/services/cosmetic-dentistry' },
+        ])}
+      />
       <section id="subheader" className="bg-color-op-1 text-center">
         <div className="container relative z-2">
           <div className="row align-items-center">

@@ -1,15 +1,38 @@
-import type { Metadata } from 'next';
 import Link from 'next/link';
+import JsonLd from '@/components/JsonLd';
+import { buildBreadcrumbSchema, buildPageMetadata, buildServiceSchema } from '@/lib/seo';
 
-export const metadata: Metadata = {
+export const metadata = buildPageMetadata({
   title: 'Preventive Dentistry & Enamel Protection',
   description:
     'Preventive dental care, periodontal hygiene, digital X-ray diagnostics, and non-abrasive porcelain veneer maintenance with Dr. Jeinner Guerra.',
-};
+  path: '/services/preventive-dentistry',
+  keywords: [
+    'porcelain veneers maintenance hygiene',
+    'preventive dentistry nightguards',
+    'enamel protection dental care',
+  ],
+});
 
 export default function PreventiveDentistry() {
   return (
     <>
+      <JsonLd
+        data={buildServiceSchema({
+          name: 'Preventive Dentistry & Ceramic Maintenance',
+          description:
+            'Periodontal hygiene, non-abrasive porcelain polishing, digital screenings, and custom protective occlusal nightguards.',
+          path: '/services/preventive-dentistry',
+          serviceType: 'Preventive Dental Care',
+        })}
+      />
+      <JsonLd
+        data={buildBreadcrumbSchema([
+          { name: 'Home', path: '/' },
+          { name: 'Services', path: '/services' },
+          { name: 'Preventive Dentistry', path: '/services/preventive-dentistry' },
+        ])}
+      />
       <section id="subheader" className="bg-color-op-1 text-center">
         <div className="container relative z-2">
           <div className="row align-items-center">

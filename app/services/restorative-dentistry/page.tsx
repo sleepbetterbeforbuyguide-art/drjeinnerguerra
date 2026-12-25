@@ -1,8 +1,38 @@
 import Link from 'next/link';
+import JsonLd from '@/components/JsonLd';
+import { buildBreadcrumbSchema, buildPageMetadata, buildServiceSchema } from '@/lib/seo';
+
+export const metadata = buildPageMetadata({
+  title: 'Restorative Dentistry & Full-Mouth Oral Rehabilitation',
+  description:
+    'Comprehensive oral rehabilitation, zirconia crowns, implant-supported prosthetics, and bite stabilization before cosmetic veneers by Dr. Jeinner Guerra.',
+  path: '/services/restorative-dentistry',
+  keywords: [
+    'oral rehabilitation worn teeth',
+    'zirconia crowns and implant restorations',
+    'bite stabilization restorative dentistry',
+  ],
+});
 
 export default function RestorativeDentistry() {
   return (
     <>
+      <JsonLd
+        data={buildServiceSchema({
+          name: 'Restorative Dentistry & Oral Rehabilitation',
+          description:
+            'Full-mouth bite equilibration, zirconia crowns, ceramic onlays, and implant-supported prosthetics.',
+          path: '/services/restorative-dentistry',
+          serviceType: 'Restorative Dental Procedure',
+        })}
+      />
+      <JsonLd
+        data={buildBreadcrumbSchema([
+          { name: 'Home', path: '/' },
+          { name: 'Services', path: '/services' },
+          { name: 'Restorative Dentistry', path: '/services/restorative-dentistry' },
+        ])}
+      />
       <section id="subheader" className="bg-color-op-1 text-center">
         <div className="container relative z-2">
           <div className="row align-items-center">

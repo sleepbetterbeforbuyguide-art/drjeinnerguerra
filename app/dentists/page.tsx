@@ -1,9 +1,29 @@
 import Link from 'next/link';
+import JsonLd from '@/components/JsonLd';
 import { siteConfig } from '@/lib/siteConfig';
+import { buildBreadcrumbSchema, buildPageMetadata } from '@/lib/seo';
+
+export const metadata = buildPageMetadata({
+  title: 'Dr. Jeinner Guerra & Clinical Team — Cosmetic & Restorative Specialists',
+  description:
+    'Meet Dr. Jeinner Guerra and our bilingual clinical units covering ultra-thin porcelain veneers, Digital Smile Design, oral rehabilitation, and Porcelainveneers LAB S.A.S.',
+  path: '/dentists',
+  keywords: [
+    'Dr. Jeinner Guerra team',
+    'Biodentium Academy veneers instructor',
+    'bilingual dentist Barranquilla',
+  ],
+});
 
 export default function Dentists() {
   return (
     <>
+      <JsonLd
+        data={buildBreadcrumbSchema([
+          { name: 'Home', path: '/' },
+          { name: 'Dr. Guerra & Team', path: '/dentists' },
+        ])}
+      />
       <section id="subheader" className="bg-color-op-1 text-center">
         <div className="container relative z-2">
           <div className="row align-items-center">

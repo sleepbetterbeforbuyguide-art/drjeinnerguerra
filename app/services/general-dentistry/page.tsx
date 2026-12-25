@@ -1,8 +1,38 @@
 import Link from 'next/link';
+import JsonLd from '@/components/JsonLd';
+import { buildBreadcrumbSchema, buildPageMetadata, buildServiceSchema } from '@/lib/seo';
+
+export const metadata = buildPageMetadata({
+  title: 'General Dentistry — Digital Diagnostics & Foundational Care',
+  description:
+    'Digital X-rays, intraoral diagnostics, biocompatible restorations, and routine dental checkups in Barranquilla with bilingual care in English and Español.',
+  path: '/services/general-dentistry',
+  keywords: [
+    'general dentistry Barranquilla',
+    'digital dental diagnostics CBCT',
+    'bilingual dentist Colombia',
+  ],
+});
 
 export default function GeneralDentistry() {
   return (
     <>
+      <JsonLd
+        data={buildServiceSchema({
+          name: 'General Dentistry & Digital Diagnostics',
+          description:
+            'Comprehensive dental exams, digital imaging diagnostics, biocompatible fillings, and periodontal foundation care.',
+          path: '/services/general-dentistry',
+          serviceType: 'Diagnostic & General Dental Care',
+        })}
+      />
+      <JsonLd
+        data={buildBreadcrumbSchema([
+          { name: 'Home', path: '/' },
+          { name: 'Services', path: '/services' },
+          { name: 'General Dentistry', path: '/services/general-dentistry' },
+        ])}
+      />
       <section id="subheader" className="bg-color-op-1 text-center">
         <div className="container relative z-2">
           <div className="row align-items-center">

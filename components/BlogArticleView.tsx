@@ -1,6 +1,8 @@
 import Link from 'next/link';
+import JsonLd from '@/components/JsonLd';
 import { blogPosts, type BlogPost } from '@/lib/blogPosts';
 import { siteConfig } from '@/lib/siteConfig';
+import { buildBreadcrumbSchema } from '@/lib/seo';
 
 export default function BlogArticleView({ post }: { post: BlogPost }) {
   const otherPosts = blogPosts.filter((p) => p.slug !== post.slug).slice(0, 4);
@@ -11,6 +13,7 @@ export default function BlogArticleView({ post }: { post: BlogPost }) {
     description: post.metaDescription,
     articleSection: post.category,
     keywords: post.keywords.join(', '),
+    inLanguage: 'en-US',
     mainEntityOfPage: `${siteConfig.domain}/blog/${post.slug}/`,
     author: {
       '@type': 'Person',
@@ -20,16 +23,21 @@ export default function BlogArticleView({ post }: { post: BlogPost }) {
     publisher: {
       '@type': 'Organization',
       name: siteConfig.brandName,
-      url: siteConfig.domain,
+      url: `${siteConfig.domain}/`,
     },
     datePublished: post.dateFull,
+    dateModified: post.dateFull,
   };
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
+      <JsonLd data={articleJsonLd} />
+      <JsonLd
+        data={buildBreadcrumbSchema([
+          { name: 'Home', path: '/' },
+          { name: 'Dental Guides', path: '/blog' },
+          { name: post.title, path: `/blog/${post.slug}` },
+        ])}
       />
       <section id="subheader" className="bg-color-op-1 text-center">
         <div className="container relative z-2">

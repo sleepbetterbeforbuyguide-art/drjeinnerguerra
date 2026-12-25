@@ -1,16 +1,46 @@
-import type { Metadata } from 'next';
 import Link from 'next/link';
+import JsonLd from '@/components/JsonLd';
 import { siteConfig } from '@/lib/siteConfig';
+import { buildBreadcrumbSchema, buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
+export const metadata = buildPageMetadata({
   title: 'Dental Veneers Training & Clinical Courses — Dr. Jeinner Guerra',
   description:
     'Hands-on cosmetic dentistry and porcelain veneer education led by Dr. Jeinner Guerra, including minimally invasive preparation, Digital Smile Design, and clinical photography.',
+  path: '/courses',
+  keywords: [
+    'porcelain veneers training course',
+    'Digital Smile Design dental education',
+    'Dr. Jeinner Guerra Biodentium Academy',
+    'minimally invasive veneers course',
+  ],
+});
+
+const courseJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Course',
+  name: 'Porcelain Veneers & Digital Smile Design Clinical Training',
+  description:
+    'Hands-on continuing dental education covering minimally invasive preparation, Digital Smile Design mock-up workflows, rubber-dam adhesive cementation, and dental photography.',
+  provider: {
+    '@type': 'Person',
+    name: 'Dr. Jeinner Guerra',
+    sameAs: siteConfig.instagramUrl,
+  },
+  inLanguage: ['es', 'en'],
+  url: `${siteConfig.domain}/courses/`,
 };
 
 export default function CoursesPage() {
   return (
     <>
+      <JsonLd data={courseJsonLd} />
+      <JsonLd
+        data={buildBreadcrumbSchema([
+          { name: 'Home', path: '/' },
+          { name: 'Courses & Clinical Training', path: '/courses' },
+        ])}
+      />
       <section id="subheader" className="bg-color-op-1 text-center">
         <div className="container relative z-2">
           <div className="row align-items-center">

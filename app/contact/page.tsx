@@ -1,10 +1,30 @@
 import Link from 'next/link';
 import ContactForm from '@/components/ContactForm';
+import JsonLd from '@/components/JsonLd';
 import { siteConfig } from '@/lib/siteConfig';
+import { buildBreadcrumbSchema, buildPageMetadata } from '@/lib/seo';
+
+export const metadata = buildPageMetadata({
+  title: 'Contact Dr. Jeinner Guerra — Bilingual Dental Concierge',
+  description:
+    'Reach Dr. Jeinner Guerra’s clinic at Centro empresarial Las Americas III in Barranquilla, Colombia or connect via WhatsApp (+57 304 5936563) in English or Español.',
+  path: '/contact',
+  keywords: [
+    'contact Dr. Jeinner Guerra',
+    'Barranquilla cosmetic dentist address',
+    'dental concierge WhatsApp',
+  ],
+});
 
 export default function Contact() {
   return (
     <>
+      <JsonLd
+        data={buildBreadcrumbSchema([
+          { name: 'Home', path: '/' },
+          { name: 'Contact', path: '/contact' },
+        ])}
+      />
       <section id="subheader" className="bg-color-op-1 text-center">
         <div className="container relative z-2">
           <div className="row align-items-center">

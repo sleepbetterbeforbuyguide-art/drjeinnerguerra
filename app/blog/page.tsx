@@ -1,16 +1,30 @@
-import type { Metadata } from 'next';
 import Link from 'next/link';
+import JsonLd from '@/components/JsonLd';
 import { blogPosts } from '@/lib/blogPosts';
+import { buildBreadcrumbSchema, buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
+export const metadata = buildPageMetadata({
   title: 'Dental Education Blog — Porcelain Veneers & Smile Design Guides',
   description:
     'Evidence-based patient guides by Dr. Jeinner Guerra covering minimal-prep porcelain veneers, lentes cerámicos, Digital Smile Design, USA dental travel timelines, and veneer care.',
-};
+  path: '/blog',
+  keywords: [
+    'porcelain veneers guide',
+    'lentes ceramicos patient education',
+    'E.max vs zirconia veneers',
+    'USA dental travel veneers timeline',
+  ],
+});
 
 export default function Blog() {
   return (
     <>
+      <JsonLd
+        data={buildBreadcrumbSchema([
+          { name: 'Home', path: '/' },
+          { name: 'Blog', path: '/blog' },
+        ])}
+      />
       <section id="subheader" className="bg-color-op-1 text-center">
         <div className="container relative z-2">
           <div className="row align-items-center">

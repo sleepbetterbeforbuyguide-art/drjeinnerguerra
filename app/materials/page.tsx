@@ -1,15 +1,29 @@
-import type { Metadata } from 'next';
 import Link from 'next/link';
+import JsonLd from '@/components/JsonLd';
+import { buildBreadcrumbSchema, buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
+export const metadata = buildPageMetadata({
   title: 'Ceramic Materials & In-House Dental Lab — E.max & Zirconia',
   description:
     'Learn about the biocompatible dental ceramics used by Dr. Jeinner Guerra and Porcelainveneers LAB S.A.S., including E.max lithium disilicate veneers and zirconia oral rehabilitation crowns.',
-};
+  path: '/materials',
+  keywords: [
+    'E.max lithium disilicate veneers',
+    'zirconia dental crowns oral rehabilitation',
+    'Porcelainveneers LAB S.A.S.',
+    'in-house ceramic dental lab',
+  ],
+});
 
 export default function MaterialsPage() {
   return (
     <>
+      <JsonLd
+        data={buildBreadcrumbSchema([
+          { name: 'Home', path: '/' },
+          { name: 'Materials & Ceramic Lab', path: '/materials' },
+        ])}
+      />
       <section id="subheader" className="bg-color-op-1 text-center">
         <div className="container relative z-2">
           <div className="row align-items-center">

@@ -1,10 +1,30 @@
 import Link from 'next/link';
 import BookingForm from '@/components/BookingForm';
+import JsonLd from '@/components/JsonLd';
 import { siteConfig } from '@/lib/siteConfig';
+import { buildBreadcrumbSchema, buildPageMetadata } from '@/lib/seo';
+
+export const metadata = buildPageMetadata({
+  title: 'Book Smile Consultation — In-Clinic & Virtual USA Pre-Evaluation',
+  description:
+    'Schedule your virtual smile photo evaluation or in-person porcelain veneer and Digital Smile Design appointment with Dr. Jeinner Guerra (English & Español).',
+  path: '/booking',
+  keywords: [
+    'book porcelain veneers consultation',
+    'virtual smile evaluation USA patients',
+    'Dr. Jeinner Guerra appointment',
+  ],
+});
 
 export default function Booking() {
   return (
     <>
+      <JsonLd
+        data={buildBreadcrumbSchema([
+          { name: 'Home', path: '/' },
+          { name: 'Book Appointment', path: '/booking' },
+        ])}
+      />
       <section id="subheader" className="bg-color-op-1 text-center">
         <div className="container relative z-2">
           <div className="row align-items-center">
