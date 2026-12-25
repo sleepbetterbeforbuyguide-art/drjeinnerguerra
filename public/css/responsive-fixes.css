@@ -13,6 +13,22 @@
   display: none !important;
 }
 
+/* Override Dentia template bug where .d-flex sets white-space: nowrap globally */
+.d-flex {
+  white-space: normal !important;
+}
+
+.d-flex > * {
+  min-width: 0;
+}
+
+.table-responsive {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
 /* Prevent horizontal overflow on all viewports while keeping sticky/position working */
 html,
 body {
