@@ -7,11 +7,11 @@ import { buildBreadcrumbSchema, buildPageMetadata } from '@/lib/seo';
 export const metadata = buildPageMetadata({
   title: 'Contact Dr. Jeinner Guerra — Bilingual Dental Concierge',
   description:
-    'Reach Dr. Jeinner Guerra’s clinic at Centro empresarial Las Americas III in Barranquilla, Colombia or connect via WhatsApp (+57 304 5936563) in English or Español.',
+    'Reach Dr. Jeinner Guerra’s clinic at 50 5th Ave, New York, NY 10011, USA or connect via WhatsApp (+1 (651) 314-3273) in English or Español.',
   path: '/contact',
   keywords: [
     'contact Dr. Jeinner Guerra',
-    'Barranquilla cosmetic dentist address',
+    'New York cosmetic dentist address',
     'dental concierge WhatsApp',
   ],
 });
