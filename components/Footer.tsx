@@ -17,10 +17,10 @@ export default function Footer() {
             </p>
 
             <div className="social-icons mb-sm-30">
-              <a href={siteConfig.instagramUrl} target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i className="fa-brands fa-instagram"></i><span className="visually-hidden">Instagram</span></a>
-              <a href={siteConfig.whatsappUrl} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i className="fa-brands fa-whatsapp"></i><span className="visually-hidden">WhatsApp</span></a>
-              <Link href="/contact" aria-label="Contact by Email"><i className="fa-solid fa-envelope"></i><span className="visually-hidden">Contact by Email</span></Link>
-              <Link href="/booking" aria-label="Book Appointment"><i className="fa-regular fa-calendar-check"></i><span className="visually-hidden">Book Appointment</span></Link>
+              <a href={siteConfig.instagramUrl} target="_blank" rel="nofollow noopener noreferrer" aria-label="Instagram" title="Instagram"><i className="fa-brands fa-instagram"></i><span className="visually-hidden">Instagram</span></a>
+              <a href={siteConfig.whatsappUrl} target="_blank" rel="nofollow noopener noreferrer" aria-label="WhatsApp" title="WhatsApp"><i className="fa-brands fa-whatsapp"></i><span className="visually-hidden">WhatsApp</span></a>
+              <Link href="/contact" aria-label="Contact by Email" title="Contact by Email"><i className="fa-solid fa-envelope"></i><span className="visually-hidden">Contact by Email</span></Link>
+              <Link href="/booking" aria-label="Book Appointment" title="Book Appointment"><i className="fa-regular fa-calendar-check"></i><span className="visually-hidden">Book Appointment</span></Link>
             </div>
           </div>
           <div className="col-lg-4 col-sm-12 order-lg-1 order-sm-2">

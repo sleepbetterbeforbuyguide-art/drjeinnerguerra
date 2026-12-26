@@ -20,7 +20,7 @@ export default function Header({
               <div className="de-flex-col">
                 {/* logo begin */}
                 <div id="logo">
-                  <Link href="/" aria-label="Dr. Jeinner Guerra Home">
+                  <Link href="/" aria-label="Dr. Jeinner Guerra Home" title="Dr. Jeinner Guerra Home">
                     <span className="visually-hidden">Dr. Jeinner Guerra Home</span>
                     <span className="logo-main logo">
                       <BrandLogo variant={isLightHeader ? 'dark' : 'white'} />

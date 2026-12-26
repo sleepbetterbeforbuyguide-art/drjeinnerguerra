@@ -151,6 +151,17 @@ a.btn-main.fx-slide:before {
   display: none !important;
 }
 
+/* Keep .btn-plus labels readable and accessible at all times (desktop & mobile) */
+.btn-plus {
+  max-width: 100% !important;
+  width: auto !important;
+  color: #10244b !important;
+}
+
+.btn-plus span {
+  opacity: 1 !important;
+}
+
 /* Override Dentia template bug where .d-flex sets white-space: nowrap globally */
 .d-flex {
   white-space: normal !important;

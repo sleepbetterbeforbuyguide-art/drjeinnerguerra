@@ -180,7 +180,7 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                     <a
                       href={review.officialUrl}
                       target="_blank"
-                      rel="nofollow noopener noreferrer"
+                      rel="nofollow sponsored noopener noreferrer"
                       className="btn-main w-100 w-sm-auto text-center"
                     >
                       <span>Visit Official {review.productName} Site</span>
@@ -271,7 +271,7 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                       <div className="bg-light p-4 rounded-1 h-100 d-flex flex-column border">
                         <h3 className="fs-18 mb-2">{item.scenario}</h3>
                         <p className="fs-14 mb-3 flex-grow-1">{item.guidance}</p>
-                        <Link href={item.actionHref} className="btn-plus mt-auto">
+                        <Link href={item.actionHref} className="btn-plus mt-auto" aria-label={item.actionLabel}>
                           <i className="fa fa-plus"></i>
                           <span>{item.actionLabel}</span>
                         </Link>
@@ -440,7 +440,7 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                         <a
                           href={review.officialUrl}
                           target="_blank"
-                          rel="nofollow noopener noreferrer"
+                          rel="nofollow sponsored noopener noreferrer"
                           className={tier.recommended ? 'btn-main w-100' : 'btn-main btn-line w-100'}
                         >
                           <span>Order {review.productName}</span>
@@ -724,7 +724,7 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                   <a
                     href={review.officialUrl}
                     target="_blank"
-                    rel="nofollow noopener noreferrer"
+                    rel="nofollow sponsored noopener noreferrer"
                     className="btn-main"
                   >
                     <span>Get {review.productName} From Official Website</span>

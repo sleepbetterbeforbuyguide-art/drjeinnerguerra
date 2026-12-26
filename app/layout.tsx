@@ -199,7 +199,7 @@ export default function RootLayout({
         <ImageProtection />
         <ScriptHandler />
         <div id="wrapper">
-          <a href="#top" id="back-to-top" aria-label="Back to top"><span className="visually-hidden">Back to top</span></a>
+          <a href="#top" id="back-to-top" aria-label="Back to top" title="Back to top"><span className="visually-hidden">Back to top</span></a>
 
           {/* preloader begin */}
           <Preloader />
@@ -252,10 +252,10 @@ export default function RootLayout({
                 <p>Led by Dr. Jeinner Guerra ({siteConfig.instagramHandle}), our practice is renowned for minimally invasive porcelain veneers, Digital Smile Design, and aesthetic oral rehabilitation—welcoming patients from the USA and worldwide.</p>
 
                 <div className="social-icons">
-                    <a href={siteConfig.instagramUrl} target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i className="fa-brands fa-instagram"></i><span className="visually-hidden">Instagram</span></a>
-                    <a href={siteConfig.whatsappUrl} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i className="fa-brands fa-whatsapp"></i><span className="visually-hidden">WhatsApp</span></a>
-                    <Link href="/contact" aria-label="Contact Dr. Jeinner Guerra"><i className="fa-solid fa-envelope"></i><span className="visually-hidden">Contact</span></Link>
-                    <Link href="/booking" aria-label="Book Appointment"><i className="fa-regular fa-calendar-check"></i><span className="visually-hidden">Book Appointment</span></Link>
+                    <a href={siteConfig.instagramUrl} target="_blank" rel="nofollow noopener noreferrer" aria-label="Instagram" title="Instagram"><i className="fa-brands fa-instagram"></i><span className="visually-hidden">Instagram</span></a>
+                    <a href={siteConfig.whatsappUrl} target="_blank" rel="nofollow noopener noreferrer" aria-label="WhatsApp" title="WhatsApp"><i className="fa-brands fa-whatsapp"></i><span className="visually-hidden">WhatsApp</span></a>
+                    <Link href="/contact" aria-label="Contact Dr. Jeinner Guerra" title="Contact Dr. Jeinner Guerra"><i className="fa-solid fa-envelope"></i><span className="visually-hidden">Contact</span></Link>
+                    <Link href="/booking" aria-label="Book Appointment" title="Book Appointment"><i className="fa-regular fa-calendar-check"></i><span className="visually-hidden">Book Appointment</span></Link>
                 </div>
             </div>
         </div>

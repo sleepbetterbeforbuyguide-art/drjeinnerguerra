@@ -81,7 +81,7 @@ export default function CoursesPage() {
                 <li>Adhesive cementation protocols under rubber-dam isolation</li>
                 <li>Clinical dental photography for lab communication &amp; case documentation</li>
               </ul>
-              <a href={siteConfig.whatsappUrl} target="_blank" rel="noopener noreferrer" className="btn-main me-2">
+              <a href={siteConfig.whatsappUrl} target="_blank" rel="nofollow noopener noreferrer" className="btn-main me-2">
                 <span>Inquire About Upcoming Dates</span>
               </a>
               <Link href="/contact" className="btn-main btn-line">
