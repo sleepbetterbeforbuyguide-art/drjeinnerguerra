@@ -93,9 +93,9 @@ export default function MaterialsPage() {
                   <li>Minimal-prep enamel bonding with high stain resistance</li>
                   <li>Seamless match alongside natural surrounding teeth</li>
                 </ul>
-                <Link href="/blog/emax-vs-zirconia-porcelain-veneers-crowns-comparison" className="btn-plus">
+                <Link href="/services/cosmetic-dentistry" className="btn-plus">
                   <i className="fa fa-plus"></i>
-                  <span>Read E.max vs. Zirconia guide</span>
+                  <span>Explore E.max veneers</span>
                 </Link>
               </div>
             </div>

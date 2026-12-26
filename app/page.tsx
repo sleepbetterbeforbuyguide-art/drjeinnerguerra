@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import JsonLd from '@/components/JsonLd';
 import { siteConfig } from '@/lib/siteConfig';
-import { blogPosts } from '@/lib/blogPosts';
 import { buildBreadcrumbSchema, buildPageMetadata } from '@/lib/seo';
 
 export const metadata = buildPageMetadata({
@@ -356,9 +355,9 @@ export default function Home() {
                 <div className="fs-32 fw-bold id-color mb-2">01</div>
                 <h3 className="h4">Virtual Review &amp; 3D Scan</h3>
                 <p className="mb-3">Start from the USA or locally with smile photo screening, diagnostic X-rays, and micron-accurate 3D intraoral scanning.</p>
-                <Link className="btn-plus" href="/blog/flying-from-usa-for-porcelain-veneers-5-to-7-day-timeline">
+                <Link className="btn-plus" href="/booking">
                   <i className="fa fa-plus"></i>
-                  <span>View timeline</span>
+                  <span>Book screening</span>
                 </Link>
               </div>
             </div>
@@ -368,7 +367,7 @@ export default function Home() {
                 <div className="fs-32 fw-bold id-color mb-2">02</div>
                 <h3 className="h4">Digital Smile Mock-Up</h3>
                 <p className="mb-3">Preview your custom tooth proportions and shade in-mouth before final ceramic work begins—requesting any adjustments upfront.</p>
-                <Link className="btn-plus" href="/blog/digital-smile-design-3d-mockup-preview-before-veneers">
+                <Link className="btn-plus" href="/services/cosmetic-dentistry">
                   <i className="fa fa-plus"></i>
                   <span>How DSD works</span>
                 </Link>
@@ -392,7 +391,7 @@ export default function Home() {
                 <div className="fs-32 fw-bold id-color mb-2">04</div>
                 <h3 className="h4">Bite Balance &amp; Aftercare</h3>
                 <p className="mb-3">Precision occlusal equilibration, custom protective nightguards, and complete records for routine care back home.</p>
-                <Link className="btn-plus" href="/blog/porcelain-veneers-aftercare-sensitivity-coffee-nightguard">
+                <Link className="btn-plus" href="/services/preventive-dentistry">
                   <i className="fa fa-plus"></i>
                   <span>Care guide</span>
                 </Link>
@@ -406,44 +405,102 @@ export default function Home() {
         <div className="container">
           <div className="row g-4 justify-content-center">
             <div className="col-lg-8 text-center">
-              <div className="subtitle id-color wow fadeInUp mb-3">Patient Education</div>
-              <h2 className="wow fadeInUp" data-wow-delay=".2s">Veneer &amp; Smile Design Guides</h2>
-              <p className="col-lg-10 mx-auto mb-0 wow fadeInUp">Honest, research-backed guides written to help USA and international patients compare treatments, plan timelines, and care for porcelain veneers.</p>
+              <div className="subtitle id-color wow fadeInUp mb-3">Clinic Spotlight &amp; Reviews</div>
+              <h2 className="wow fadeInUp" data-wow-delay=".2s">Explore Smile Treatments &amp; Reviews</h2>
+              <p className="col-lg-10 mx-auto mb-0 wow fadeInUp">Discover bespoke porcelain veneer craftsmanship, our dedicated ceramic laboratory, and honest dentist-reviewed oral health supplements.</p>
               <div className="spacer-single"></div>
             </div>
           </div>
           <div className="row g-4">
-            {blogPosts.slice(0, 3).map((post) => (
-              <div key={post.slug} className="col-lg-4 col-md-6">
-                <div className="bg-light rounded-1 overflow-hidden h-100 d-flex flex-column">
-                  <Link href={`/blog/${post.slug}`}>
-                    <span className="visually-hidden">{post.title}</span>
-                    <img
-                      src={post.image}
-                      width={760}
-                      height={428}
-                      decoding="async"
-                      className="w-100"
-                      style={{ height: '210px', objectFit: 'cover' }}
-                      alt={post.title}
-                    />
+            <div className="col-lg-4 col-md-6">
+              <div className="bg-light rounded-1 overflow-hidden h-100 d-flex flex-column">
+                <Link href="/reviews/prodentim-reviews">
+                  <span className="visually-hidden">ProDentim Dentist Review</span>
+                  <img
+                    src="/images/reviews/prodentim/prodentim-og.jpg"
+                    width={760}
+                    height={428}
+                    decoding="async"
+                    className="w-100"
+                    style={{ height: '210px', objectFit: 'cover' }}
+                    alt="ProDentim oral probiotic supplement evaluated by Dr. Jeinner Guerra"
+                  />
+                </Link>
+                <div className="p-4 d-flex flex-column flex-grow-1">
+                  <div className="fs-14 id-color mb-2">Oral Probiotics · Dentist Review</div>
+                  <Link href="/reviews/prodentim-reviews">
+                    <h3 className="h4 mb-2">ProDentim Review: Ingredients, Evidence &amp; Price</h3>
                   </Link>
-                  <div className="p-4 d-flex flex-column flex-grow-1">
-                    <div className="fs-14 id-color mb-2">{post.category} · {post.readTime}</div>
-                    <Link href={`/blog/${post.slug}`}>
-                      <h3 className="h4 mb-2">{post.title}</h3>
+                  <p className="mb-3 op-8">In-depth clinical evaluation of ProDentim 3.5B CFU oral probiotics, veneer safety, side effects, and official bundle pricing.</p>
+                  <div className="mt-auto">
+                    <Link className="btn-plus" href="/reviews/prodentim-reviews">
+                      <i className="fa fa-plus"></i>
+                      <span>Read review</span>
                     </Link>
-                    <p className="mb-3 op-8">{post.excerpt}</p>
-                    <div className="mt-auto">
-                      <Link className="btn-plus" href={`/blog/${post.slug}`}>
-                        <i className="fa fa-plus"></i>
-                        <span>Read guide</span>
-                      </Link>
-                    </div>
                   </div>
                 </div>
               </div>
-            ))}
+            </div>
+
+            <div className="col-lg-4 col-md-6">
+              <div className="bg-light rounded-1 overflow-hidden h-100 d-flex flex-column">
+                <Link href="/materials">
+                  <span className="visually-hidden">In-House Ceramic Lab and Materials</span>
+                  <img
+                    src="/images/editorial/veneers-craft.jpg"
+                    width={760}
+                    height={428}
+                    decoding="async"
+                    className="w-100"
+                    style={{ height: '210px', objectFit: 'cover' }}
+                    alt="Porcelainveneers LAB S.A.S. ceramic shade matching and E.max layering"
+                  />
+                </Link>
+                <div className="p-4 d-flex flex-column flex-grow-1">
+                  <div className="fs-14 id-color mb-2">Ceramic Materials · In-House Lab</div>
+                  <Link href="/materials">
+                    <h3 className="h4 mb-2">E.max &amp; Zirconia Ceramic Craftsmanship</h3>
+                  </Link>
+                  <p className="mb-3 op-8">Explore how Porcelainveneers LAB S.A.S. hand-layers minimal-prep E.max veneers and high-strength zirconia restorations.</p>
+                  <div className="mt-auto">
+                    <Link className="btn-plus" href="/materials">
+                      <i className="fa fa-plus"></i>
+                      <span>Explore materials</span>
+                    </Link>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div className="col-lg-4 col-md-6">
+              <div className="bg-light rounded-1 overflow-hidden h-100 d-flex flex-column">
+                <Link href="/gallery">
+                  <span className="visually-hidden">Smile Gallery Results</span>
+                  <img
+                    src="/images/editorial/smile-lifestyle.jpg"
+                    width={760}
+                    height={428}
+                    decoding="async"
+                    className="w-100"
+                    style={{ height: '210px', objectFit: 'cover' }}
+                    alt="Natural smile transformation and veneer artistry at Dr. Jeinner Guerra clinic"
+                  />
+                </Link>
+                <div className="p-4 d-flex flex-column flex-grow-1">
+                  <div className="fs-14 id-color mb-2">Patient Results · Bilingual Care</div>
+                  <Link href="/gallery">
+                    <h3 className="h4 mb-2">Smile Transformation Gallery &amp; Cases</h3>
+                  </Link>
+                  <p className="mb-3 op-8">View natural porcelain veneer symmetry, conservative enamel preparation, and clinic diagnostics in Barranquilla.</p>
+                  <div className="mt-auto">
+                    <Link className="btn-plus" href="/gallery">
+                      <i className="fa fa-plus"></i>
+                      <span>View gallery</span>
+                    </Link>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -455,7 +512,7 @@ export default function Home() {
               <h2 className="mb-0 fs-32">Ready to plan your porcelain veneers or smile consultation?</h2>
             </div>
             <div className="col-md-4 d-flex flex-wrap gap-2 justify-content-md-end">
-              <Link className="btn-main btn-line fx-slide" href="/blog"><span>Read Guides</span></Link>
+              <Link className="btn-main btn-line fx-slide" href="/reviews"><span>Dental Reviews</span></Link>
               <Link className="btn-main btn-line fx-slide" href="/booking"><span>Book Consultation</span></Link>
             </div>
           </div>

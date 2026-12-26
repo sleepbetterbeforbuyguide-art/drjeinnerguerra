@@ -123,13 +123,13 @@ export default function NotFound() {
             <div className="col-lg-3 col-md-6">
               <div className="border p-4 rounded-1 h-100 d-flex flex-column bg-white">
                 <img src="/images/icons/tooth-1.png" className="w-50px mb-3" alt="" />
-                <h3 className="h4 mb-2">Patient Guides</h3>
+                <h3 className="h4 mb-2">Dental Reviews</h3>
                 <p className="mb-3 op-8 flex-grow-1">
-                  In-depth 2027 dental guides on timelines, materials, and veneer aftercare.
+                  Evidence-based dentist evaluations of oral health supplements and veneer-safe daily care.
                 </p>
-                <Link href="/blog" className="btn-plus">
+                <Link href="/reviews" className="btn-plus">
                   <i className="fa fa-plus"></i>
-                  <span>Read guides</span>
+                  <span>Read reviews</span>
                 </Link>
               </div>
             </div>

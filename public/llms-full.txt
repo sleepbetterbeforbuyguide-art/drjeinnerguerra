@@ -48,43 +48,7 @@ Dr. Jeinner Guerra teaches hands-on postgraduate clinical modules for dentists i
 
 ---
 
-## 5. Summary of USA & International Patient Education Guides (`/blog/`)
-
-1. **Minimal-Prep Porcelain Veneers vs. Composite Bonding: Which Lasts Longer?**
-   - URL: https://drjeinnerguerra.com/blog/minimal-prep-porcelain-veneers-vs-composite-bonding-usa-guide/
-   - Key Points: Glazed ceramic (0.2–0.5 mm) is non-porous, resists coffee/wine staining, and typically lasts 10–15+ years; composite bonding averages 4–7 years and requires periodic resurfacing.
-
-2. **What Are Lentes Cerámicos? Ultra-Thin Ceramic Veneers Explained for US Patients**
-   - URL: https://drjeinnerguerra.com/blog/what-are-lentes-ceramicos-ultra-thin-veneers-guide/
-   - Key Points: Explains ceramic dental lenses, honest candidate screening (gaps, mild wear, narrow teeth vs. rotated teeth needing alignment), and how incisal translucency prevents a flat "chiclet" look.
-
-3. **Digital Smile Design: How to Preview Your Veneers in 3D Before Bonding**
-   - URL: https://drjeinnerguerra.com/blog/digital-smile-design-3d-mockup-preview-before-veneers/
-   - Key Points: Covers studio facial-dynamics photography, 3D intraoral scanning (no putty trays), and an in-mouth resin mock-up "test drive" to verify length, shade, and F/V/S phonetics.
-
-4. **Flying From the USA for Porcelain Veneers: 2027 Step-by-Step 5-to-7 Day Clinic Timeline**
-   - URL: https://drjeinnerguerra.com/blog/flying-from-usa-for-porcelain-veneers-5-to-7-day-timeline/
-   - Key Points: Bilingual photo/X-ray pre-screening before travel; Day 1 diagnostics/3D scan; Day 2 DSD mock-up & provisionals; Days 3–4 studio ceramic layering; Day 5 try-in & rubber-dam adhesive bonding; Days 6–7 bite equilibration, polishing, and nightguard delivery.
-
-5. **Porcelain Veneer Care Guide: Sensitivity, Coffee Stains & Nightguard Rules**
-   - URL: https://drjeinnerguerra.com/blog/porcelain-veneers-aftercare-sensitivity-coffee-nightguard/
-   - Key Points: Mild cold sensitivity typically settles within 1–2 weeks; avoid abrasive charcoal or baking-soda pastes; rinse after dark drinks; wear a custom hard-acrylic occlusal nightguard if you clench or grind.
-
-6. **Worn Teeth & Bite Balance: Why Oral Rehabilitation Comes Before Veneers**
-   - URL: https://drjeinnerguerra.com/blog/oral-rehabilitation-worn-teeth-before-cosmetic-veneers/
-   - Key Points: Explains why posterior molar height and bite stability must be evaluated before placing front veneers so heavy jaw forces do not chip anterior ceramics.
-
-7. **E.max Lithium Disilicate vs. Zirconia: Which Dental Ceramic Fits Your Smile?**
-   - URL: https://drjeinnerguerra.com/blog/emax-vs-zirconia-porcelain-veneers-crowns-comparison/
-   - Key Points: Compares E.max optical translucency (best for front veneers) with high-strength multilayer zirconia (best for molar crowns, bridges, and bruxism support).
-
-8. **Why an In-House Ceramic Lab Matters for Custom Porcelain Veneers**
-   - URL: https://drjeinnerguerra.com/blog/in-house-ceramic-lab-vs-outsourced-dental-veneers/
-   - Key Points: Explains how Porcelainveneers LAB S.A.S. eliminates external courier delays and enables side-by-side clinician and ceramist shade tuning for international patients.
-
----
-
-## 5.5. Clinician-Evaluated Dental Supplement Reviews (`/reviews/`)
+## 5. Clinician-Evaluated Dental Supplement Reviews (`/reviews/`)
 - **ProDentim Dentist Review (`/reviews/prodentim-reviews/`, Score: 4.5/5.0):** Evaluates ProDentim's 3.5 billion CFU chewable oral probiotic blend (*Lactobacillus paracasei*, *Bifidobacterium lactis BL-04*, *Lactobacillus reuteri*, *Streptococcus salivarius*, plus 100 mg chicory inulin, tricalcium phosphate, and peppermint/spearmint). Covers CDC gum-prevalence context, Frontiers in Dental Medicine and PMC12425399 halitosis literature, cosmetic dentistry guidance for porcelain veneers (dissolve slowly, avoid aggressive biting on anterior edges), NCCIH safety notes, and verified pricing (2 bottles $158 / $79 per bottle, 3 bottles $207 / $69 per bottle, 6 bottles $294 / $49 per bottle, 60-day guarantee).
 
 ---

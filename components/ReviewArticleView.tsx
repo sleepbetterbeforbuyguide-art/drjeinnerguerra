@@ -2,7 +2,6 @@ import Link from 'next/link';
 import JsonLd from '@/components/JsonLd';
 import MobileStickyOrderBar from '@/components/MobileStickyOrderBar';
 import ReviewFaqAccordion from '@/components/ReviewFaqAccordion';
-import { blogPosts } from '@/lib/blogPosts';
 import type { DentalReview } from '@/lib/reviews';
 import { buildBreadcrumbSchema, buildPublisherSchema } from '@/lib/seo';
 import { siteConfig } from '@/lib/siteConfig';
@@ -815,16 +814,26 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                 </div>
 
                 <div className="p-4 bg-light rounded-1 border">
-                  <h2 className="fs-20 mb-3">Related Dental Guides</h2>
+                  <h2 className="fs-20 mb-3">Clinic Services &amp; Care</h2>
                   <ul className="list-unstyled mb-0 d-flex flex-column gap-3">
-                    {blogPosts.slice(0, 3).map((post) => (
-                      <li key={post.slug}>
-                        <Link href={`/blog/${post.slug}`} className="fw-600 text-dark d-block">
-                          {post.title}
-                        </Link>
-                        <small className="text-muted">{post.category} · {post.readTime}</small>
-                      </li>
-                    ))}
+                    <li>
+                      <Link href="/services/cosmetic-dentistry" className="fw-600 text-dark d-block">
+                        Porcelain Veneers &amp; Digital Smile Design
+                      </Link>
+                      <small className="text-muted">Minimally invasive lentes cerámicos</small>
+                    </li>
+                    <li>
+                      <Link href="/materials" className="fw-600 text-dark d-block">
+                        E.max &amp; Zirconia Ceramic Lab
+                      </Link>
+                      <small className="text-muted">Porcelainveneers LAB S.A.S.</small>
+                    </li>
+                    <li>
+                      <Link href="/booking" className="fw-600 text-dark d-block">
+                        Book a Bilingual Smile Consultation
+                      </Link>
+                      <small className="text-muted">English &amp; Español care</small>
+                    </li>
                   </ul>
                 </div>
               </div>

@@ -83,7 +83,7 @@ export default function Footer() {
                   Copyright 2027 - {siteConfig.brandName} ({siteConfig.domainLabel})
                 </div>
                 <ul className="menu-simple">
-                  <li><Link href="/blog">Dental Guides</Link></li>
+                  <li><Link href="/reviews">Dental Reviews</Link></li>
                   <li><Link href="/faq">Patient FAQ</Link></li>
                   <li><Link href="/booking">Book Consultation</Link></li>
                 </ul>
