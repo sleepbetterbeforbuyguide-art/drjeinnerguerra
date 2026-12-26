@@ -5,17 +5,10 @@ import { blogPosts } from '@/lib/blogPosts';
 import { buildBreadcrumbSchema, buildPageMetadata } from '@/lib/seo';
 
 export const metadata = buildPageMetadata({
-  title: 'Dr. Jeinner Guerra | Porcelain Veneers & Smile Design',
+  title: 'Porcelain Veneers in New York | Dr. Jeinner Guerra',
   absoluteTitle: true,
   description: siteConfig.description,
   path: '/',
-  keywords: [
-    'porcelain veneers Barranquilla',
-    'lentes cerámicos Dr. Jeinner Guerra',
-    'Digital Smile Design 3D mockup',
-    'porcelain veneers for US patients',
-    'E.max veneers and oral rehabilitation',
-  ],
 });
 
 const homeHowToSchema = {

@@ -27,7 +27,6 @@ export function buildPageMetadata({
   absoluteTitle = false,
   description,
   path,
-  keywords,
   type = 'website',
   image,
 }: PageSeoInput): Metadata {
@@ -40,7 +39,6 @@ export function buildPageMetadata({
   return {
     title: absoluteTitle ? { absolute: title } : title,
     description,
-    keywords,
     authors: [{ name: 'Dr. Jeinner Guerra', url: `${siteConfig.domain}/about/` }],
     creator: 'Dr. Jeinner Guerra',
     publisher: siteConfig.brandName,
@@ -96,10 +94,11 @@ export function buildPublisherSchema() {
     address: {
       '@type': 'PostalAddress',
       streetAddress:
-        'Centro empresarial Las Americas III, Cl. 77 #59-35, Nte. Centro Historico',
-      addressLocality: 'Barranquilla',
-      addressRegion: 'Atlántico',
-      addressCountry: 'CO',
+        '50 5th Ave',
+      addressLocality: 'New York',
+      addressRegion: 'NY',
+      postalCode: '10011',
+      addressCountry: 'US',
     },
   };
 }
