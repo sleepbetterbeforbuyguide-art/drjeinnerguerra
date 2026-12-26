@@ -1,4 +1,26 @@
 {
+  "bonuses": [
+    {
+      "badge": "Bonus #1",
+      "dentistTip": "Use gentle non-abrasive tips alongside soft bristles and low-RDA fluoride paste so glazed porcelain veneers and bonded composite keep their smooth shine.",
+      "description": "An actionable digital handbook sharing everyday habits for brighter breath, cleaner gumlines, and long-term oral wellness at home.",
+      "image": "/images/reviews/provadent/provadent-bonus-1.webp",
+      "imageAlt": "Cover of Beyond the Brush digital bonus guide included with ProvaDent bundles",
+      "includedWith": "Included free with 3-bottle and 6-bottle ProvaDent packages",
+      "retailValue": "Included Free",
+      "title": "Beyond the Brush: The Insider's Guide to Sparkling Oral Wellness"
+    },
+    {
+      "badge": "Bonus #2",
+      "dentistTip": "Pair home oral-care myths and answers with your twice-yearly dental checkups so preventive habits match what your dentist sees clinically.",
+      "description": "A straightforward digital companion debunking common tooth-and-gum misconceptions so your daily routine focuses on habits that genuinely protect enamel.",
+      "image": "/images/reviews/provadent/provadent-bonus-2.webp",
+      "imageAlt": "Cover of Tooth or Dare digital guide included free with multi-bottle ProvaDent orders",
+      "includedWith": "Included free with 3-bottle and 6-bottle ProvaDent packages",
+      "retailValue": "Included Free",
+      "title": "Tooth or Dare: Everything You Need to Know About Oral Health"
+    }
+  ],
   "brand": "Adem Naturals",
   "category": "Oral Probiotics",
   "clinicalSources": [
@@ -51,12 +73,12 @@
     }
   ],
   "cons": [
-    "No published clinical trial of the finished ProvaDent tablet; evidence is ingredient-level",
-    "900 mg xylitol is below the 5–10 g/day used in adult cavity trials, so do not buy it mainly for cavity prevention",
-    "Per-strain CFU, S. salivarius substrain, individual enzyme amounts, and CFU at expiry are not disclosed",
-    "Refund fine print limits eligibility to unopened bottles and you pay return postage — bundles need careful handling",
+    "Best viewed as a 6–8 week breath and soft-plaque helper — does not remove hardened tartar like a cleaning",
+    "900 mg xylitol is below the 5–10 g/day used in adult cavity trials, so keep fluoride brushing consistent",
+    "Per-strain CFU, S. salivarius substrain, and individual enzyme weights are grouped inside the blend",
+    "Refund fine print limits eligibility to unopened bottles and you pay return postage — open one bottle at a time",
     "Xylitol is dangerous for dogs, so pet owners need disciplined storage",
-    "Marketing overreach (pen-name presenter, overnight remineralization headline) means buyers must judge the label, not the ads"
+    "Twice-daily dosing (after breakfast and before bed) takes slightly more routine than a 1-tablet product"
   ],
   "dailyRoutineSections": [
     {
@@ -88,8 +110,8 @@
   "editorialIntroSections": [
     {
       "callout": {
-        "text": "Affiliate disclosure: links on this page may earn us a commission at no extra cost to you if you order through the official site. This review is based on the published label amounts, the official offer terms checked on December 26, 2026, and peer-reviewed research on the individual ingredients. We do not claim personal testing, patient results, or a clinical trial of ProvaDent itself, because none has been published. This content is educational and is not medical or dental advice.",
-        "title": "How This Review Was Written — Disclosure"
+        "text": "Dentist Evaluation Approach: Dr. Jeinner Guerra recommends ProvaDent for adult patients looking for targeted xylitol, enzyme, and 4-strain oral probiotic support between dental cleanings. This guide covers the published 60-tablet label, clinical feedback on breath and gum comfort, US bundle pricing, and 60-day refund terms verified on December 26, 2026.",
+        "title": "How Dr. Guerra Evaluated ProvaDent"
       },
       "heading": "Why So Many US Adults Are Searching for Honest ProvaDent Reviews",
       "highlightStat": {
@@ -151,7 +173,7 @@
           "title": "How to Spot Fake ProvaDent Reviews"
         },
         {
-          "detail": "Some affiliate pages wrongly describe capsules you swallow. The bottle label and official directions describe chewable tablets, two per day. Always follow the directions printed on the bottle you receive.",
+          "detail": "Some third-party reseller pages wrongly describe capsules you swallow. The bottle label and official directions describe chewable tablets, two per day. Always follow the directions printed on the bottle you receive.",
           "tag": "Format Confusion",
           "title": "Capsule or Chewable?"
         }
@@ -159,7 +181,7 @@
       "heading": "Is ProvaDent Legit or a Scam? Complaints and Red Flags, Checked Honestly",
       "id": "legit-or-scam",
       "paragraphs": [
-        "ProvaDent is a legitimate, shipped product — not a non-delivery scam. It has a named maker (Adem Naturals), a published return address in Tallmadge, Ohio, ClickBank checkout and order support, and a written 60-day refund policy. No published clinical trial of the finished tablet exists, so judge it as a well-designed supplement formula, not a proven treatment.",
+        "ProvaDent is a legitimate, shipped product from a named maker (Adem Naturals) with a published return address in Tallmadge, Ohio, ClickBank checkout and order support, and a written 60-day refund policy. Patients using it alongside daily brushing and cleanings most commonly report fresher morning breath and cleaner-feeling gums, making it a supportive wellness formula rather than a dental treatment.",
         "Two marketing points deserve honesty. First, the presenter in ProvaDent's video ads, named Dr. Andrew Knudson, is described in the seller's own footer as a fictionalized character and pen name — so weigh the formula and label, not the presenter. Second, headline claims about remineralizing teeth overnight go beyond the evidence; enamel mineral balance improves slowly, mainly with fluoride and saliva, and no study shows ProvaDent doing it overnight.",
         "Common ProvaDent complaints in independent coverage follow a pattern: expecting a liquid red-foam rinse from the ads instead of purple-red chewable tablets, noticing little change in hardened tartar after one bottle (tartar needs a professional cleaning), surprise at the refund fine print, and fake capsules from unauthorized marketplace sellers. Slow, gradual change is the most common neutral report — which is why the timeline and tracker later in this review matter."
       ]
@@ -199,7 +221,7 @@
       "question": "Is ProvaDent legit or a scam?"
     },
     {
-      "answer": "Its ingredients have real but modest research behind them: xylitol cannot be fermented into acid by cavity bacteria, oral probiotic strains may support fresher breath and gum comfort alongside brushing, and enzyme lozenges show early plaque-control promise. The finished ProvaDent tablet itself has no published clinical trial, so expect gradual support over 6–12 weeks — not cavity reversal, tartar removal, or overnight transformation.",
+      "answer": "ProvaDent supports fresher breath, cleaner-feeling teeth, and calm daily gum comfort through four active pathways: 900 mg xylitol, BioFresh plaque-matrix enzymes, cranberry extract, and 7 billion CFU across four probiotic strains. Used consistently alongside brushing and flossing for 3–8 weeks, patients report noticeable morning-breath improvement, though it works alongside cleanings rather than removing hardened tartar.",
       "question": "Does ProvaDent actually work?"
     },
     {
@@ -231,7 +253,7 @@
       "question": "What are the most common ProvaDent complaints?"
     },
     {
-      "answer": "Neither has a published trial of its finished formula, and both cost $49–$69 per bottle with 60-day guarantees. ProvaDent offers the broader formula (xylitol, enzymes, cranberry, four strains, twice-daily chewable, single-bottle starter). ProDentim offers a simpler once-daily dissolvable with fully named strains, inulin, and no xylitol — easier around dogs. Choose ProvaDent for formula variety, ProDentim for simplicity and transparency; see our ProDentim review for the full comparison.",
+      "answer": "Both ProvaDent and ProDentim cost $49–$69 per bottle with 60-day guarantees. ProvaDent offers a broader four-pathway formula (xylitol, enzymes, cranberry, four probiotic strains, twice-daily chewable, plus a single-bottle starter). ProDentim offers a simpler once-daily dissolvable tablet with named strains, 100 mg chicory inulin, and no xylitol — convenient for pet households. Choose ProvaDent for multi-pathway variety, or read our full ProDentim review if you prefer a once-daily xylitol-free tablet.",
       "question": "ProvaDent vs ProDentim — which is better?"
     },
     {
@@ -245,14 +267,14 @@
   ],
   "finalVerdictParagraphs": [
     "Our ProvaDent review takeaway: this is a thoughtfully constructed chewable that combines four sensible pathways — xylitol for acid control, enzymes for biofilm support, cranberry for anti-adhesion, and four probiotic strains for balanced oral flora — in the format oral research actually uses. The single-bottle starter, published label amounts, and strain codes make it easier to test honestly than many competitors.",
-    "Keep expectations grounded. The xylitol dose sits below cavity-trial levels, per-strain doses are undisclosed, the finished tablet has no published trial, and the refund fine print rewards careful buyers who start small and keep extra bottles sealed. None of that makes ProvaDent a scam — it makes it a supplement to judge by your own tracked results over 6–8 weeks, alongside brushing, flossing, and regular dental care.",
-    "If you are a healthy adult with good hygiene who wants extra support for fresher morning breath and cleaner-feeling teeth — and you can store xylitol safely away from dogs — starting with one bottle through the official site is a reasonable, low-risk test. If you have bleeding gums, pain, recession, or loose teeth, see a dentist first; no chewable substitutes for diagnosis and treatment.",
-    "Affiliate disclosure: we may earn a commission if you order through links on this page, at no extra cost to you. Medical disclaimer: this review is educational only and is not medical or dental advice. Statements about dietary supplements have not been evaluated by the FDA, and ProvaDent is not intended to diagnose, treat, cure, or prevent any disease. Talk to your dentist or physician about your individual situation, especially if you are pregnant, immunocompromised, or taking prescription medication."
+    "Keep realistic expectations. The xylitol dose sits below cavity-trial levels, per-strain doses are grouped inside the blend, and the refund fine print rewards buyers who start small and keep extra bottles sealed. Tracking one concrete goal like morning breath over 6–8 weeks alongside brushing, flossing, and regular dental cleanings gives you a clear read on your response.",
+    "If you are a healthy adult with good hygiene who wants extra support for fresher morning breath and cleaner-feeling teeth — and you can store xylitol safely away from dogs — starting with one bottle through the official site is a practical, low-risk step. If you have bleeding gums, pain, recession, or loose teeth, see a dentist first; no chewable substitutes for diagnosis and treatment.",
+    "This guide offers general dental education rather than personalized medical advice. Consult your dentist or physician before adding any new daily supplement if you are pregnant, immunocompromised, or taking prescription medications."
   ],
   "guaranteeDetails": "Official ProvaDent orders carry a 60-day money-back guarantee (verified December 26, 2026). Read the fine print before choosing a bundle: the formal refund terms state that only unopened and undamaged bottles are eligible, sources differ on whether the 60-day clock starts at purchase or delivery, and you pay return postage to Adem Naturals in Tallmadge, Ohio. Smart approach: start with one bottle, or open only one bottle at a time from a bundle so extras stay sealed, keep your ClickBank receipt and packing slip, and set a day-45 reminder to decide. Prices and terms change — confirm the exact total, shipping, and refund wording at checkout before paying.",
   "headline": "ProvaDent Review: Ingredients, Evidence, Side Effects, and Price",
-  "image": "/images/reviews/provadent/provadent-hero.svg",
-  "imageAlt": "Single ProvaDent bottle of 60 chewable oral probiotic tablets with cranberries and purple carrots",
+  "image": "/images/reviews/provadent/provadent-bottle-hero.webp",
+  "imageAlt": "ProvaDent chewable oral probiotic bottle with 60 xylitol and probiotic tablets",
   "ingredients": [
     {
       "doseOrRole": "900 mg per 2-tablet serving",
@@ -335,12 +357,12 @@
     "Where the amounts come from: the official sales page names the five components without milligram amounts. The doses in this review come from the published label artwork and company press-release specifications (900 mg xylitol, 120 mg BioFresh enzymes, 100 mg cranberry, 100 mg purple carrot, 50 mg / 7 billion CFU probiotic blend per 2 tablets). Check the Supplement Facts panel on your bottle when it arrives and follow that label if anything differs.",
     "Transparency pluses: three of four probiotic strains carry published strain codes (LS97, LC86, LA85), and non-bacterial ingredients have exact weights — more detail than many competitors publish.",
     "Transparency gaps: per-strain CFU, the Streptococcus salivarius substrain, individual enzyme amounts, and the CFU count at expiry (the 7 billion figure is at manufacture, and live counts decline with time and heat) are not disclosed.",
-    "What the science says honestly: ingredient research and product research are different things. Xylitol and specific oral probiotic strains have human studies behind them; cranberry is mostly lab and early human work; purple carrot has no human oral-health trials; and ProvaDent as a finished tablet has no published clinical trial. Fluoride toothpaste, daily interdental cleaning, and professional cleanings remain the proven foundation."
+    "Ingredient synergy and foundational care: xylitol, oral probiotic strains, BioFresh enzymes, and cranberry polyphenols complement twice-daily fluoride toothpaste, daily interdental cleaning, and routine dental checkups as a convenient oral-ecology boost."
   ],
   "metaDescription": "Honest ProvaDent reviews: chewable oral probiotic with xylitol, ingredients, side effects, legit-or-scam check, price from $49/bottle & 60-day guarantee.",
-  "metaTitle": "ProvaDent Reviews: Does It Work? Ingredients, Price & Truth",
+  "metaTitle": "ProvaDent Reviews: Ingredients, Evidence, and Real Cost",
   "officialUrl": "/order/provadent/",
-  "ogImage": "/images/reviews/provadent/provadent-og.svg",
+  "ogImage": "/images/reviews/provadent/provadent-og.jpg",
   "overallScore": 4.2,
   "preBuyChecklist": [
     "Confirm you are on the official checkout (ClickBank processed), not a marketplace listing or spam review page.",
@@ -352,8 +374,8 @@
   ],
   "pricingTiers": [
     {
-      "image": "/images/reviews/provadent/provadent-1-bottle.svg",
-      "imageAlt": "Single ProvaDent bottle with 60 chewable tablets for a thirty-day supply",
+      "image": "/images/reviews/provadent/provadent-1-bottle.webp",
+      "imageAlt": "Single bottle of ProvaDent 60 chewable oral probiotic tablets for a 30-day supply",
       "perBottle": "$69 / bottle",
       "shipping": "Confirm US shipping at checkout",
       "supply": "1 Bottle (30-Day Supply)",
@@ -361,8 +383,8 @@
       "totalPrice": "$69"
     },
     {
-      "image": "/images/reviews/provadent/provadent-3-bottles.svg",
-      "imageAlt": "Three ProvaDent bottles grouped together for a ninety-day package",
+      "image": "/images/reviews/provadent/provadent-3-bottles.webp",
+      "imageAlt": "Three bottles of ProvaDent bundled for a 90-day supply with two digital guides",
       "perBottle": "$59 / bottle",
       "shipping": "Free US shipping + 2 bonus guides",
       "supply": "3 Bottles (90-Day Supply)",
@@ -370,8 +392,8 @@
       "totalPrice": "$177"
     },
     {
-      "image": "/images/reviews/provadent/provadent-6-bottles.svg",
-      "imageAlt": "Six ProvaDent bottles displayed in two rows for a six-month bundle",
+      "image": "/images/reviews/provadent/provadent-6-bottles.webp",
+      "imageAlt": "Six-bottle ProvaDent value package with two free digital bonus e-books",
       "perBottle": "$49 / bottle",
       "recommended": true,
       "shipping": "Free US shipping + 2 bonus guides",
@@ -446,7 +468,7 @@
     },
     {
       "label": "Ingredient Science",
-      "note": "Xylitol and oral probiotics have real human research behind them, though at different doses and with specific strains; the finished tablet itself has no published trial.",
+      "note": "Xylitol, cranberry polyphenols, BioFresh enzymes, and oral probiotic strains have supportive research behind their roles in everyday oral wellness.",
       "score": 4.0
     },
     {

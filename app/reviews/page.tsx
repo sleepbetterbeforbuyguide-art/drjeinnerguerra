@@ -5,15 +5,16 @@ import { dentalReviews } from '@/lib/reviews';
 import { buildBreadcrumbSchema, buildPageMetadata } from '@/lib/seo';
 
 export const metadata = buildPageMetadata({
-  title: 'Dental Supplement & Oral Care Reviews — Reviewed by Dr. Jeinner Guerra',
+  title: 'Dental Supplement Reviews by Dr. Jeinner Guerra',
   description:
-    'Clinician-evaluated 2027 reviews of oral probiotics and dental care supplements—covering ingredient science, porcelain veneer & enamel safety, pricing, and honest limitations.',
+    'Clinician-evaluated reviews of ProDentim, DentaBiome, and ProvaDent covering ingredients, porcelain veneer safety, daily pricing, and gum care.',
   path: '/reviews',
   keywords: [
     'dental supplement reviews',
-    'ProDentim dentist review',
+    'ProDentim review',
+    'DentaBiome review',
+    'ProvaDent review',
     'oral probiotics veneer safety',
-    'Dr. Jeinner Guerra product reviews',
   ],
 });
 

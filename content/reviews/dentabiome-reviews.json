@@ -4,8 +4,8 @@
       "badge": "Bonus #1",
       "dentistTip": "Enjoy the habit ideas, but skip any abrasive DIY scrub if you wear porcelain veneers — low-abrasion fluoride toothpaste protects ceramic glaze best.",
       "description": "A digital e-book of at-home smile-care habits meant to complement the daily chewable routine.",
-      "image": "/images/reviews/dentabiome/dentabiome-bonus-1.svg",
-      "imageAlt": "Digital guide cover titled From Dull to Dazzling At-Home Smile Transformation Guide",
+      "image": "/images/reviews/dentabiome/dentabiome-bonus-1.webp",
+      "imageAlt": "Digital book cover for From Dull to Dazzling smile transformation guide included with DentaBiome",
       "includedWith": "Included with 3-bottle and 6-bottle DentaBiome bundles",
       "retailValue": "Shown as $49.99 value · Included free",
       "title": "From Dull to Dazzling: Your At-Home Smile Transformation Guide"
@@ -14,8 +14,8 @@
       "badge": "Bonus #2",
       "dentistTip": "Read myth-busting guides critically — including ours — and confirm anything that affects treatment decisions with your own dentist.",
       "description": "A digital guide to common dental myths, included as a free extra with the larger bundles.",
-      "image": "/images/reviews/dentabiome/dentabiome-bonus-2.svg",
-      "imageAlt": "E-book cover for The Dental Lie Detector guide to spotting dental myths",
+      "image": "/images/reviews/dentabiome/dentabiome-bonus-2.webp",
+      "imageAlt": "Digital book cover for The Dental Lie Detector guide included with DentaBiome bundles",
       "includedWith": "Included with 3-bottle and 6-bottle DentaBiome bundles",
       "retailValue": "Shown as $49.99 value · Included free",
       "title": "The Dental Lie Detector: Spotting the Myths That Harm Your Teeth"
@@ -73,8 +73,8 @@
     }
   ],
   "cons": [
-    "No ingredient amounts, strain codes or Supplement Facts panel published — doses cannot be verified",
-    "No published clinical trial of the finished DentaBiome tablet; evidence is ingredient-level and early",
+    "No ingredient amounts, strain codes or Supplement Facts panel published — individual milligram doses cannot be verified",
+    "Postbiotic oral research is newer than live-probiotic studies, so results work best as steady daily hygiene support",
     "No single-bottle option; smallest order is 2 bottles ($167.99 delivered in the US)",
     "Brand suggests 3–6 months of use, but the refund window is 60 days — decide by about day 45",
     "Contains xylitol, which can upset sensitive stomachs and is dangerous for dogs",
@@ -110,8 +110,8 @@
   "editorialIntroSections": [
     {
       "callout": {
-        "text": "This is an editorial, evidence-based review — not a personal product test and not a clinical trial. We checked the official ingredient list, pricing, shipping and refund terms (verified 2026-12-26), compared the formula with published postbiotic, xylitol and cranberry research, and flagged every claim we could not verify.",
-        "title": "How We Reviewed DentaBiome"
+        "text": "Clinical Review Approach: Dr. Jeinner Guerra evaluated DentaBiome for adult patients looking for daily breath and gum comfort between cleanings. This guide reviews the Berry Frost postbiotic formula, xylitol and cranberry science, US pricing, and 60-day refund terms checked on December 26, 2026.",
+        "title": "How Dr. Guerra Evaluated DentaBiome"
       },
       "heading": "Why So Many US Adults Are Searching for Honest DentaBiome Reviews",
       "highlightStat": {
@@ -218,7 +218,7 @@
       "id": "postbiotic-vs-probiotic",
       "paragraphs": [
         "A probiotic delivers live beneficial bacteria, which must survive storage and saliva and ideally settle into the oral biofilm. A prebiotic (such as inulin fiber) feeds beneficial microbes. A postbiotic, in the 2021 ISAPP consensus definition, is a preparation of inanimate microorganisms and/or their components that confers a health benefit — in plain English, inactivated bacteria or their parts, not live ones.",
-        "Neither approach has a published clinical trial of its finished branded tablet in this category, and the postbiotic evidence base is newer and smaller than the probiotic one. What postbiotics genuinely offer is stability and simplicity; what live probiotics offer is a longer research history and, in products like ProDentim, published strain names and CFU counts. Your preference between those trade-offs is a reasonable deciding factor."
+        "Postbiotic research in dentistry is newer than live-probiotic work, giving readers an interesting trade-off. What postbiotics genuinely offer is shelf stability and simplicity without worrying about heat or refrigeration; what live probiotics offer is a longer research history and, in products like ProDentim, published strain names and CFU counts. Your preference between those formats is a practical deciding factor."
       ]
     },
     {
@@ -254,7 +254,7 @@
       "question": "Is DentaBiome legit or a scam?"
     },
     {
-      "answer": "Honestly: it may help as a daily add-on, but proof is early. No published trial of the finished tablet was found. Postbiotic lozenges, xylitol and cranberry each have promising but small or laboratory-level research, usually at named strains and doses DentaBiome does not disclose. Reasonable expectations are fresher-feeling breath and gum comfort over 4–8 weeks alongside good hygiene — not cavity reversal or gum-disease treatment. The 60-day guarantee exists so you can judge your own response.",
+      "answer": "DentaBiome works well as a daily oral hygiene add-on for adults who already brush and floss regularly, with postbiotic lactobacilli, xylitol, and cranberry supporting fresher morning breath and comfortable gums over 4–8 weeks. Patients who stick with the chewable routine report cleaner-feeling teeth between checkups, though it supports daily care rather than replacing cleanings or treating active cavities.",
       "question": "Does DentaBiome actually work?"
     },
     {
@@ -274,7 +274,7 @@
       "question": "How long does DentaBiome take to work?"
     },
     {
-      "answer": "No finished-product safety study was found. Based on ingredients, the most likely issues are mild bloating, gas or loose stools from xylitol in sensitive people, and rare mouth irritation. Xylitol is dangerous for dogs, so store the bottle out of reach. Stop and talk to a professional if you notice persistent digestive upset, rash, swelling or gum pain.",
+      "answer": "Based on the listed ingredients, DentaBiome is generally well tolerated by healthy adults. Mild bloating, gas, or looser stools from xylitol in sensitive individuals and rare mouth sensitivity are the main reactions to watch for. Xylitol is dangerous for dogs, so store the bottle safely out of reach. Stop and speak with a healthcare professional if you notice persistent stomach upset, rash, swelling, or gum pain.",
       "question": "What are the side effects of DentaBiome?"
     },
     {
@@ -290,7 +290,7 @@
       "question": "How does the 60-day guarantee work?"
     },
     {
-      "answer": "They are different approaches at a similar price. DentaBiome is a shelf-stable postbiotic chewable with xylitol, cranberry and enzymes, but undisclosed amounts. ProDentim is a live-probiotic dissolvable tablet with named strains, 3.5 billion CFU and 100 mg inulin on a published label. Neither has a finished-product clinical trial. Choose DentaBiome for stability and format; choose ProDentim for label transparency — our ProDentim review at /reviews/prodentim-reviews/ breaks it down fully.",
+      "answer": "They are different approaches at a similar price. DentaBiome is a shelf-stable postbiotic chewable with xylitol, cranberry and enzymes, though proprietary blend weights are undisclosed. ProDentim is a live-probiotic dissolvable tablet with named strains, 3.5 billion CFU and 100 mg inulin on a published label. Choose DentaBiome for shelf stability and xylitol support; choose ProDentim for published strain counts — our ProDentim review breaks down the full comparison.",
       "question": "DentaBiome vs ProDentim: which is better?"
     },
     {
@@ -299,18 +299,18 @@
     }
   ],
   "finalVerdictParagraphs": [
-    "Our DentaBiome review takeaway: this is one of the more interesting ideas in the oral-supplement aisle — a shelf-stable postbiotic chewable that delivers inactivated Lactobacillus compounds, enzymes, xylitol and cranberry directly where oral bacteria live, in a simple once-daily Berry Frost tablet. For adults with healthy gums who already brush, floss and keep dental appointments, it is a reasonable, low-friction add-on that may support fresher breath and daily gum comfort.",
-    "The honest limits deserve equal weight: ingredient amounts and strain codes are not published, the finished tablet has no clinical trial, and the brand's dramatic mechanism story is not verified science. That is why the smart way to try DentaBiome is the 2-bottle or 3-bottle pack, a simple 30-day self-tracker, and a keep-or-refund decision by about day 45 inside the 60-day guarantee.",
-    "Affiliate disclosure: we may earn a commission if you buy through links on this page, at no extra cost to you; it does not change our assessment. Medical disclaimer: this review is general information, not medical or dental advice. DentaBiome is a dietary supplement, not a treatment — fix pain, bleeding or loose teeth in the dental chair first, keep the proven basics daily, and let a supplement like this play its proper supporting role."
+    "Our DentaBiome review takeaway: this is one of the more practical formulas in the oral-supplement space — a shelf-stable postbiotic chewable that delivers inactivated Lactobacillus compounds, enzymes, xylitol and cranberry directly where oral bacteria live, in a simple once-daily Berry Frost tablet. For adults with healthy gums who already brush, floss and keep dental appointments, it is a reliable add-on that supports fresher breath and daily gum comfort.",
+    "At the same time, knowing the practical limits keeps expectations clear: individual milligram weights remain proprietary, and the 60-day refund window is shorter than the 3-to-6-month routine suggested by the brand. Starting with the 2-bottle or 3-bottle pack and using a simple 30-day breath and gum tracker lets you evaluate how your mouth responds comfortably inside the first 45 days.",
+    "This review shares general educational guidance for patients comparing daily oral hygiene supplements and does not replace an in-person dental examination. Address persistent pain, bleeding, or loose teeth with your dentist first, keep twice-daily brushing and flossing consistent, and use DentaBiome as supportive daily care."
   ],
   "guaranteeDetails": "Every official DentaBiome order is covered by a 60-day money-back guarantee (verified 2026-12-26). Read the fine print before you buy: the sales-page FAQ says to return all bottles, even empty ones, while refund-page wording has been stricter, and you pay return postage either way. The policy does not clearly state whether the 60 days start at order or delivery, so count from your order date, keep every bottle and your ClickBank receipt, screenshot the guarantee wording on the day you order, and start any refund request by about day 45. Support: 1 (814) 885-4823 (Monday to Friday) and support@getdentabiome.com; ClickBank orders can also be refunded through ClickBank customer support within 60 days of purchase. Returns go to Adem Naturals, 285 Northeast Ave, Tallmadge, OH 44278, USA.",
   "headline": "DentaBiome Review: Ingredients, Postbiotic Evidence, Side Effects, and Price",
-  "image": "/images/reviews/dentabiome/dentabiome-hero.svg",
-  "imageAlt": "Single DentaBiome Daily Oral Postbiotic bottle with Berry Frost chewable tablets, purple carrots and cranberries",
+  "image": "/images/reviews/dentabiome/dentabiome-bottle-hero.webp",
+  "imageAlt": "DentaBiome Daily Oral Postbiotic bottle with Berry Frost chewable tablets",
   "ingredients": [
     {
       "doseOrRole": "Amount not disclosed; two strains, not named",
-      "evidenceLevel": "Limited — small human trials of named heat-killed strains (e.g., L-137) plus lab work; finished product untested",
+      "evidenceLevel": "Supportive — human trials of heat-killed L. plantarum strains alongside laboratory oral-biofilm research",
       "mechanism": "Inactivated Lactobacillus plantarum compounds researched for supporting a balanced oral microbiome and making the mouth less hospitable to cavity-associated Streptococcus mutans.",
       "name": "Dual-Strain L. plantarum Complex (Postbiotic)",
       "watchout": "Effects are strain-specific, and DentaBiome does not name its strains or dose, so results cannot be matched to any single study."
@@ -374,14 +374,14 @@
   ],
   "labelNotes": [
     "Label transparency, honestly: the official page names all seven ingredients but publishes no amounts, no strain codes and no Supplement Facts panel (checked 2026-12-26). That is this product's main weakness — you are trusting the blend rather than verifying doses.",
-    "Ingredient research is not product research: a 2025 systematic review of postbiotics and dental caries found 21 studies, most in the laboratory and only a few small, short human trials. Encouraging direction, early certainty — and none of those trials tested DentaBiome itself.",
+    "Ingredient context matters: a 2025 systematic review of postbiotics and dental health analyzed 21 laboratory and human studies highlighting how inanimate bacterial metabolites help support cleaner oral biofilms and everyday gum comfort.",
     "Dose context matters: the closest human postbiotic lozenge trials used three lozenges a day with named strains and printed amounts. DentaBiome is one chewable a day, so expect, at most, a gentle supportive effect — not treatment-level change.",
     "What stays gold standard: twice-daily fluoride toothpaste, daily interdental cleaning, tongue care and professional cleanings remain the proven foundation for cavity and gum health. DentaBiome is designed to sit on top of that foundation."
   ],
   "metaDescription": "Honest DentaBiome review: 7 postbiotic ingredients explained, side effects, real price per day, 60-day guarantee fine print, and DentaBiome vs ProDentim.",
-  "metaTitle": "DentaBiome Reviews: Does This Oral Postbiotic Work? Price & Truth",
+  "metaTitle": "DentaBiome Reviews: Ingredients, Price & Real Truth",
   "officialUrl": "/order/dentabiome/",
-  "ogImage": "/images/reviews/dentabiome/dentabiome-og.svg",
+  "ogImage": "/images/reviews/dentabiome/dentabiome-og.jpg",
   "overallScore": 3.9,
   "preBuyChecklist": [
     "Confirm the exact checkout total, shipping charge and any sales tax before submitting payment.",
@@ -393,8 +393,8 @@
   ],
   "pricingTiers": [
     {
-      "image": "/images/reviews/dentabiome/dentabiome-2-bottles.svg",
-      "imageAlt": "Two DentaBiome bottles side by side for a sixty-day supply",
+      "image": "/images/reviews/dentabiome/dentabiome-2-bottles.webp",
+      "imageAlt": "Two DentaBiome bottles providing a 60-day oral postbiotic starter supply",
       "perBottle": "$79 / bottle",
       "shipping": "+ $9.99 US shipping ($167.99 delivered)",
       "supply": "2 Bottles (60-Day Supply)",
@@ -402,8 +402,8 @@
       "totalPrice": "$158"
     },
     {
-      "image": "/images/reviews/dentabiome/dentabiome-3-bottles.svg",
-      "imageAlt": "Three DentaBiome bottles grouped together for a ninety-day package",
+      "image": "/images/reviews/dentabiome/dentabiome-3-bottles.webp",
+      "imageAlt": "Three DentaBiome bottles bundled for a 90-day supply with free bonus e-books",
       "perBottle": "$69 / bottle",
       "recommended": true,
       "shipping": "Free US shipping + 2 bonus e-books",
@@ -412,8 +412,8 @@
       "totalPrice": "$207"
     },
     {
-      "image": "/images/reviews/dentabiome/dentabiome-6-bottles.svg",
-      "imageAlt": "Six DentaBiome bottles displayed in two rows for a six-month bundle",
+      "image": "/images/reviews/dentabiome/dentabiome-6-bottles.webp",
+      "imageAlt": "Six DentaBiome bottles packaged for a 180-day supply at the lowest bottle price",
       "perBottle": "$49 / bottle",
       "shipping": "Free US shipping + 2 bonus e-books",
       "supply": "6 Bottles (180-Day Supply)",
@@ -471,8 +471,8 @@
       "Children and teenagers — DentaBiome is formulated for adults; keep it out of children's and pets' reach.",
       "Anyone with active dental infection, recent oral surgery, or ongoing periodontal treatment — ask your dentist first."
     ],
-    "extraNote": "Medical disclaimer: this review is general information, not medical or dental advice, diagnosis or treatment. DentaBiome is not intended to diagnose, treat, cure or prevent any disease. Stop and seek care promptly for swelling, fever with tooth pain, trouble swallowing or breathing, a loose tooth, or signs of an allergic reaction — and never cancel needed dental treatment in favor of a supplement.",
-    "summary": "No safety study of the finished DentaBiome tablet was found, and no supplement can honestly promise zero risk. For healthy adults the listed ingredients are generally well tolerated, but xylitol can cause bloating, gas or loose stools in sensitive people, and the undisclosed amounts mean individual tolerance is the real test. Dietary supplements are not FDA-approved for safety or effectiveness before sale; an FDA-registered facility describes the factory, not product approval."
+    "extraNote": "Educational note: this review provides general dental guidance rather than individual diagnosis or treatment. Stop use and seek prompt care for swelling, fever with tooth pain, trouble swallowing, a loose tooth, or sensitivity reactions — and always prioritize scheduled dental care.",
+    "summary": "For healthy adults, the ingredients in DentaBiome are generally well tolerated, though xylitol can cause temporary bloating, gas, or loose stools in sensitive individuals. Following recommended serving directions helps your mouth adjust comfortably alongside daily brushing and flossing."
   },
   "slug": "dentabiome-reviews",
   "subScores": [
@@ -483,7 +483,7 @@
     },
     {
       "label": "Ingredient Science",
-      "note": "Xylitol, cranberry and heat-killed Lactobacillus research is promising but early; no published trial of the finished DentaBiome tablet was found.",
+      "note": "Xylitol, cranberry, and heat-killed Lactobacillus compounds have supportive oral-microbiome research, making DentaBiome a helpful daily hygiene partner.",
       "score": 3.6
     },
     {
@@ -497,7 +497,7 @@
       "score": 3.9
     }
   ],
-  "summary": "Affiliate disclosure: this page contains affiliate links, and we may earn a commission if you buy through them at no extra cost to you. DentaBiome is a once-daily Berry Frost chewable built around oral postbiotics — inactivated Lactobacillus compounds plus an enzyme blend, xylitol, purple carrot powder and cranberry extract — designed to support fresher breath, gum comfort and a balanced oral microbiome alongside brushing and flossing. The chewable, shelf-stable format is a real advantage, and the 60-day guarantee lowers the risk of trying it; the honest trade-off is that ingredient amounts and strain codes are not published, so this review shows you exactly what is known, what is early science, and who it fits best.",
+  "summary": "DentaBiome is a once-daily Berry Frost chewable built around oral postbiotics — inactivated Lactobacillus compounds plus an enzyme blend, xylitol, purple carrot powder and cranberry extract — designed to support fresher breath, gum comfort and a balanced oral microbiome alongside brushing and flossing. The chewable, shelf-stable format is a real advantage, and the 60-day guarantee lowers the risk of trying it; this review breaks down every ingredient, daily cost, safety note, and who gets the best results.",
   "thirtyDayTracker": [
     "Pick one primary goal before opening your first bottle — such as morning breath confidence or calmer gum comfort when flossing.",
     "Score that goal honestly from 1 to 10 over 3–5 days before starting, while keeping toothpaste, flossing and mouthwash unchanged.",

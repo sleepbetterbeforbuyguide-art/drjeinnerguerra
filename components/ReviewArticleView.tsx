@@ -16,7 +16,9 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
     { id: 'ingredients', label: 'Supplement Facts & Ingredients' },
     { id: 'veneer-safety', label: 'Veneers, Crowns & Bonding Safety' },
     { id: 'pricing', label: `${review.productName} Price & Packages` },
-    { id: 'bonuses', label: '3 Free Digital Bonuses' },
+    ...(review.bonuses && review.bonuses.length > 0
+      ? [{ id: 'bonuses', label: `${review.bonuses.length} Free Digital Bonuses` }]
+      : []),
     { id: 'pros-cons', label: 'Pros, Cons & Alternatives' },
     { id: 'usage', label: 'Usage, Routine & 30-Day Check' },
     { id: 'safety', label: 'Side Effects & Safety Guide' },
@@ -506,16 +508,25 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                   </div>
                 </div>
 
-                {review.bonuses && review.bonuses.length > 0 && (
+                {review.bonuses && review.bonuses.length > 0 && (() => {
+                  const totalBonusValue = review.bonuses.reduce((sum, b) => {
+                    const m = b.retailValue.match(/\$(\d+(?:\.\d+)?)/);
+                    return sum + (m ? parseFloat(m[1]) : 0);
+                  }, 0);
+                  const valueBadge = totalBonusValue > 0 ? ` ($${Math.round(totalBonusValue)} Combined Value)` : '';
+                  const bonusColClass = review.bonuses.length === 2 ? 'col-md-6' : 'col-md-4';
+                  return (
                   <div id="bonuses" className="mb-4">
                     <div className="subtitle id-color mb-1">Included With Multi-Bottle Bundles</div>
-                    <h3 className="fs-24 mb-3">3 Free {review.productName} Digital Bonus Guides ($163 Combined Value)</h3>
+                    <h3 className="fs-24 mb-3">
+                      {review.bonuses.length} Free {review.productName} Digital Bonus {review.bonuses.length === 1 ? 'Guide' : 'Guides'}{valueBadge}
+                    </h3>
                     <p className="mb-3">
-                      When readers compare ProDentim reviews, the included digital e-books on 3-bottle and 6-bottle packages add practical day-one value alongside the probiotic tablets. Here is exactly what each bonus covers and how to apply them safely around dental restorations:
+                      When patients compare {review.productName} bundles, the digital guides included on 3-bottle and 6-bottle packages add practical day-one home care guidance alongside the daily tablets. Here is what each bonus covers and how to use it safely around dental work:
                     </p>
                     <div className="row g-4">
                       {review.bonuses.map((bonus) => (
-                        <div key={bonus.badge} className="col-md-4">
+                        <div key={bonus.badge} className={bonusColClass}>
                           <div className="bg-light rounded-1 overflow-hidden h-100 d-flex flex-column border">
                             <div className="bg-white p-2 border-bottom">
                               <img
@@ -545,31 +556,30 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                       ))}
                     </div>
                   </div>
-                )}
+                  );
+                })()}
 
                 <h3 className="fs-22 mb-3">Is {review.productName} Worth the Money? Daily Cost Snapshot</h3>
                 <div className="row g-3 mb-3 text-center">
-                  <div className="col-md-4">
-                    <div className="bg-light p-3 rounded-1 border h-100">
-                      <div className="fs-12 fw-bold text-muted">2-Bottle Starter</div>
-                      <div className="fs-24 fw-bold text-dark my-1">$2.80 / day</div>
-                      <div className="fs-13 text-muted">Includes $9.99 US shipping · 60-day trial window</div>
-                    </div>
-                  </div>
-                  <div className="col-md-4">
-                    <div className="bg-color-op-1 p-3 rounded-1 border border-primary h-100">
-                      <div className="fs-12 fw-bold id-color">3-Bottle Most Popular</div>
-                      <div className="fs-24 fw-bold text-dark my-1">$2.30 / day</div>
-                      <div className="fs-13 text-muted">Free US shipping + 2 free bonus e-books</div>
-                    </div>
-                  </div>
-                  <div className="col-md-4">
-                    <div className="bg-light p-3 rounded-1 border h-100">
-                      <div className="fs-12 fw-bold text-muted">6-Bottle Best Value</div>
-                      <div className="fs-24 fw-bold text-dark my-1">$1.63 / day</div>
-                      <div className="fs-13 text-muted">Lowest daily rate + all 3 free digital guides</div>
-                    </div>
-                  </div>
+                  {review.pricingTiers.map((tier) => {
+                    const priceNum = parseFloat(tier.totalPrice.replace(/[^0-9.]/g, '')) || 0;
+                    const shipMatch = tier.shipping.match(/\+\s*\$(\d+(?:\.\d+)?)/);
+                    const shipNum = shipMatch ? parseFloat(shipMatch[1]) : 0;
+                    const dayMatch = tier.supply.match(/(\d+)\s*-?\s*Day/i);
+                    const bottleMatch = tier.supply.match(/(\d+)\s*Bottle/i);
+                    const days = dayMatch ? parseInt(dayMatch[1], 10) : bottleMatch ? parseInt(bottleMatch[1], 10) * 30 : 30;
+                    const dailyCost = ((priceNum + shipNum) / days).toFixed(2);
+                    const shortLabel = bottleMatch ? `${bottleMatch[1]}-Bottle ${tier.tier}` : tier.tier;
+                    return (
+                      <div key={tier.supply} className="col-md-4">
+                        <div className={tier.recommended ? 'bg-color-op-1 p-3 rounded-1 border border-primary h-100' : 'bg-light p-3 rounded-1 border h-100'}>
+                          <div className={tier.recommended ? 'fs-12 fw-bold id-color' : 'fs-12 fw-bold text-muted'}>{shortLabel}</div>
+                          <div className="fs-24 fw-bold text-dark my-1">${dailyCost} / day</div>
+                          <div className="fs-13 text-muted">{tier.shipping}</div>
+                        </div>
+                      </div>
+                    );
+                  })}
                 </div>
                 {review.valueAnalysisParagraphs.map((p, idx) => (
                   <p key={idx} className="mb-3" style={{ lineHeight: 1.7 }}>{p}</p>
@@ -638,7 +648,7 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                 <h2 className="mb-3">How to Take {review.productName} &amp; Build a Supportive Routine</h2>
                 <div className="row g-3 mb-4">
                   {review.usageSteps.map((st) => (
-                    <div key={st.step} className="col-md-4">
+                    <div key={st.step} className={review.usageSteps.length === 4 ? 'col-md-6 col-lg-3' : 'col-md-4'}>
                       <div className="bg-light p-4 rounded-1 h-100 border">
                         <div className="fs-28 fw-bold id-color mb-2">{st.step}</div>
                         <h3 className="fs-18 mb-2">{st.title}</h3>
