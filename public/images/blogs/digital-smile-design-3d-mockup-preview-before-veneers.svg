@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Digital Smile Design 3D mock-up preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f3b4c"/>
+      <stop offset="0.55" stop-color="#146b7a"/>
+      <stop offset="1" stop-color="#2aa198"/>
+    </linearGradient>
+    <linearGradient id="tooth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dff3f2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1020" cy="90" r="190" fill="#ffffff" opacity="0.08"/>
+  <circle cx="120" cy="560" r="160" fill="#ffffff" opacity="0.07"/>
+  <!-- digital frame -->
+  <g fill="none" stroke="#bfe8e2" stroke-width="3" opacity="0.9">
+    <rect x="760" y="120" width="300" height="340" rx="24" stroke-dasharray="10 10"/>
+    <path d="M760 190h300M835 120v340M985 120v340" opacity="0.45"/>
+  </g>
+  <!-- tooth illustration -->
+  <g transform="translate(800,150)">
+    <path d="M110 30 C70 5 15 25 12 85 C10 130 35 165 45 215 C52 255 60 300 82 300 C105 300 100 235 120 235 C140 235 135 300 158 300 C180 300 188 255 195 215 C205 165 230 130 228 85 C225 25 170 5 130 30 C122 35 118 35 110 30 Z" fill="url(#tooth)" stroke="#0f3b4c" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M55 95 C75 70 105 62 130 72" fill="none" stroke="#2aa198" stroke-width="7" stroke-linecap="round" opacity="0.7"/>
+    <circle cx="120" cy="150" r="9" fill="#e8a33d"/>
+    <circle cx="55" cy="120" r="6" fill="#146b7a"/>
+    <circle cx="190" cy="120" r="6" fill="#146b7a"/>
+  </g>
+  <!-- smile arc -->
+  <path d="M790 505 Q910 565 1030 505" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity="0.9"/>
+  <text x="90" y="205" font-family="Georgia, 'Times New Roman', serif" font-size="62" font-weight="bold" fill="#ffffff">Digital Smile</text>
+  <text x="90" y="278" font-family="Georgia, 'Times New Roman', serif" font-size="62" font-weight="bold" fill="#ffffff">Design</text>
+  <text x="92" y="345" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#d7f0ec">Preview your veneers in 3D</text>
+  <text x="92" y="388" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#d7f0ec">before bonding</text>
+  <rect x="92" y="425" width="120" height="6" rx="3" fill="#e8a33d"/>
+  <text x="92" y="565" font-family="Arial, Helvetica, sans-serif" font-size="24" letter-spacing="2" fill="#bfe8e2">drjeinnerguerra.com</text>
+</svg>
