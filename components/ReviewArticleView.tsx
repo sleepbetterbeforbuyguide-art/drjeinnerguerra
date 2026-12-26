@@ -153,7 +153,7 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
               <div className="d-flex justify-content-between align-items-center gap-2 pb-3 mb-3 mb-lg-4 border-bottom">
                 <div className="d-flex align-items-center min-w-0">
                   <img
-                    src="/images/doctor/dr-jeinner-guerra-avatar.webp"
+                    src="/images/doctor/dr-jeinner-guerra-avatar-v2.webp"
                     width={44}
                     height={44}
                     className="circle me-2 me-sm-3 flex-shrink-0"

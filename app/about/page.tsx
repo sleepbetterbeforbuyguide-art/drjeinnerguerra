@@ -96,13 +96,13 @@ export default function About() {
                 <div className="row g-4 align-items-center">
                   <div className="col-md-4 text-center">
                     <img
-                      src="/images/doctor/dr-jeinner-guerra-portrait.webp"
-                      width={900}
-                      height={675}
+                      src="/images/doctor/dr-jeinner-guerra-studio.webp"
+                      width={800}
+                      height={1080}
                       decoding="async"
                       className="rounded-1 w-100"
-                      style={{ maxWidth: '300px', aspectRatio: '4 / 3', objectFit: 'cover', objectPosition: 'center top' }}
-                      alt="Dr. Jeinner Guerra holding a dental tooth model in his clinic"
+                      style={{ maxWidth: '240px', height: 'auto', aspectRatio: '20 / 27', objectFit: 'cover', objectPosition: 'center top' }}
+                      alt="Dr. Jeinner Guerra studio portrait in clinical coat"
                     />
                   </div>
                   <div className="col-md-8">
