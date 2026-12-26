@@ -413,7 +413,7 @@ export default function Home() {
             </div>
           </div>
           <div className="row g-4">
-            {[blogPosts[0], blogPosts[1], blogPosts[5]].map((post) => (
+            {blogPosts.slice(0, 3).map((post) => (
               <div key={post.slug} className="col-lg-4 col-md-6">
                 <div className="bg-light rounded-1 overflow-hidden h-100 d-flex flex-column">
                   <Link href={`/blog/${post.slug}`}>

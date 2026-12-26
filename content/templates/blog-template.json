@@ -1,0 +1,41 @@
+{
+  "slug": "blog-post-slug",
+  "title": "Blog Title: Main Keyword ke Saath Clear Heading",
+  "metaDescription": "150-160 characters description, main keyword ke saath.",
+  "keywords": [
+    "main keyword",
+    "related keyword"
+  ],
+  "category": "Oral Microbiome",
+  "readTime": "6 min read",
+  "dateDay": "26",
+  "dateMonth": "Dec",
+  "dateFull": "December 26, 2026",
+  "dateIso": "2026-12-26",
+  "image": "/images/blogs/blog-post-slug.webp",
+  "imageAlt": "Image ka clear description",
+  "relatedReviewSlug": "PRODUCT-SLUG-reviews",
+  "relatedReviewLabel": "Read the Full Product Dentist Review",
+  "excerpt": "1-2 line excerpt jo blog listing par dikhega.",
+  "intro": "Intro paragraph: reader ki problem aur is guide mein kya milega.",
+  "sections": [
+    {
+      "heading": "Section Heading",
+      "paragraphs": [
+        "Paragraph 1.",
+        "Paragraph 2."
+      ],
+      "bullets": [
+        "Bullet point 1",
+        "Bullet point 2"
+      ]
+    },
+    {
+      "heading": "Doosra Section",
+      "paragraphs": [
+        "Paragraph."
+      ]
+    }
+  ],
+  "keyTakeaway": "Ek line ka main takeaway."
+}
