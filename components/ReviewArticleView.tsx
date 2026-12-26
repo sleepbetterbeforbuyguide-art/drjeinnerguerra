@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import JsonLd from '@/components/JsonLd';
+import MobileStickyOrderBar from '@/components/MobileStickyOrderBar';
 import ReviewFaqAccordion from '@/components/ReviewFaqAccordion';
 import { blogPosts } from '@/lib/blogPosts';
 import type { DentalReview } from '@/lib/reviews';
@@ -127,12 +128,12 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
         </div>
       </section>
 
-      <section>
+      <section className="review-article">
         <div className="container">
           <div className="row g-4 g-lg-5">
             <div className="col-lg-8">
               {/* Compact Author & Rating Bar */}
-              <div className="d-flex justify-content-between align-items-center gap-2 pb-3 mb-4 border-bottom">
+              <div className="d-flex justify-content-between align-items-center gap-2 pb-3 mb-3 mb-lg-4 border-bottom">
                 <div className="d-flex align-items-center min-w-0">
                   <img
                     src="/images/doctor/dr-jeinner-guerra-thumb.webp"
@@ -148,7 +149,7 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                       <Link href="/about" className="id-color">Dr. Jeinner Guerra</Link>
                     </div>
                     <div className="fs-12 text-muted mt-1 text-nowrap">
-                      Updated Jan 2027
+                      Clinical Guide · {review.readTime}
                     </div>
                   </div>
                 </div>
@@ -156,6 +157,24 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                   ★ {review.overallScore.toFixed(1)} / 5.0
                 </div>
               </div>
+
+              {/* Mobile Quick-Jump Table of Contents */}
+              <details className="mobile-toc-details bg-light rounded-1 border p-3 mb-4 d-lg-none">
+                <summary className="fw-bold text-dark fs-15 d-flex justify-content-between align-items-center">
+                  <span>In This {review.productName} Guide ({tocItems.length} Sections)</span>
+                  <i className="fa fa-angle-down id-color ms-2"></i>
+                </summary>
+                <ul className="list-unstyled mb-0 mt-3 pt-2 border-top d-flex flex-column gap-2 fs-14">
+                  {tocItems.map((item) => (
+                    <li key={item.id}>
+                      <a href={`#${item.id}`} className="text-dark d-block py-1">
+                        <i className="fa fa-angle-right id-color me-2"></i>
+                        {item.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </details>
 
               {/* Short Verdict & Product Hero */}
               <div className="bg-color-op-1 rounded-1 p-3 p-md-4 mb-4 mb-md-5">
@@ -761,7 +780,27 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
             {/* Sticky Sidebar */}
             <div className="col-lg-4">
               <div style={{ position: 'sticky', top: '110px' }}>
-                <div className="p-4 bg-light rounded-1 mb-4 border">
+                <div className="p-4 bg-color-op-1 rounded-1 mb-4 border border-primary d-none d-lg-block">
+                  <div className="d-flex justify-content-between align-items-center mb-2">
+                    <span className="fw-bold text-dark fs-18">{review.productName}</span>
+                    <span className="badge bg-color text-white px-2 py-1">
+                      ★ {review.overallScore.toFixed(1)} / 5
+                    </span>
+                  </div>
+                  <p className="fs-14 mb-3">
+                    From <strong>$49 / bottle</strong> · Free US shipping on bundles · 60-day guarantee
+                  </p>
+                  <a
+                    href={review.officialUrl}
+                    target="_blank"
+                    rel="nofollow sponsored noopener noreferrer"
+                    className="btn-main w-100 text-center"
+                  >
+                    <span>Buy {review.productName} Now</span>
+                  </a>
+                </div>
+
+                <div className="p-4 bg-light rounded-1 mb-4 border d-none d-lg-block">
                   <h2 className="fs-20 mb-3">In This {review.productName} Review</h2>
                   <ul className="list-unstyled mb-0 d-flex flex-column gap-2">
                     {tocItems.map((item) => (
@@ -793,6 +832,12 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
           </div>
         </div>
       </section>
+
+      <MobileStickyOrderBar
+        productName={review.productName}
+        officialUrl={review.officialUrl}
+        overallScore={review.overallScore}
+      />
     </>
   );
 }
