@@ -80,7 +80,7 @@ export default function Footer() {
             <div className="col-md-12">
               <div className="de-flex">
                 <div className="de-flex-col">
-                  Copyright 2027 - {siteConfig.brandName} ({siteConfig.domainLabel})
+                  Copyright {new Date().getFullYear()} - {siteConfig.brandName} ({siteConfig.domainLabel})
                 </div>
                 <ul className="menu-simple">
                   <li><Link href="/reviews">Dental Reviews</Link></li>
