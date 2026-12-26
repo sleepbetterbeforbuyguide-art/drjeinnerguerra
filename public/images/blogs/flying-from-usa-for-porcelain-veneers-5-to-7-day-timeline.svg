@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b3b4f"/><stop offset="0.55" stop-color="#0e6b7a"/><stop offset="1" stop-color="#2a9d8f"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<circle cx="1020" cy="110" r="190" fill="#ffffff" opacity="0.08"/><circle cx="90" cy="560" r="150" fill="#ffffff" opacity="0.06"/>
+<g transform="translate(830,190)" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.95">
+<path d="M70 20 C40 -5 -30 5 -35 55 C-38 95 -15 115 -8 165 C-2 205 8 255 32 255 C58 255 52 185 85 185 C118 185 112 255 138 255 C162 255 172 205 178 165 C185 115 208 95 205 55 C200 5 130 -5 100 20 C92 27 78 27 70 20 Z" fill="#ffffff" fill-opacity="0.12"/>
+<path d="M10 70 C35 45 135 45 160 70" stroke="#ffd166"/>
+</g>
+<g fill="none" stroke="#ffd166" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round"><path d="M650 470 C760 380 860 500 970 410"/></g>
+<circle cx="650" cy="470" r="9" fill="#ffd166"/><circle cx="970" cy="410" r="9" fill="#ffd166"/>
+<text x="80" y="150" font-family="Arial,sans-serif" font-size="24" letter-spacing="4" fill="#bfe8e2">USA PATIENT GUIDE</text>
+<text x="80" y="250" font-family="Georgia,serif" font-size="52" font-weight="bold" fill="#ffffff">Flying From the USA</text><text x="80" y="312" font-family="Georgia,serif" font-size="52" font-weight="bold" fill="#ffffff">for Porcelain Veneers</text><text x="80" y="374" font-family="Georgia,serif" font-size="52" font-weight="bold" fill="#ffffff">5-to-7 Day Timeline</text>
+<line x1="80" y1="520" x2="260" y2="520" stroke="#ffd166" stroke-width="5" stroke-linecap="round"/>
+<text x="80" y="568" font-family="Arial,sans-serif" font-size="24" fill="#dff5f2">drjeinnerguerra.com</text>
+</svg>
