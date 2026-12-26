@@ -1,16 +1,4 @@
 {
-  "redirects": [
-    {
-      "source": "/order/prodentim",
-      "destination": "https://df48abid31upami9xbtb0nw8fe.hop.clickbank.net",
-      "statusCode": 302
-    },
-    {
-      "source": "/order/prodentim/",
-      "destination": "https://df48abid31upami9xbtb0nw8fe.hop.clickbank.net",
-      "statusCode": 302
-    }
-  ],
   "headers": [
     {
       "source": "/images/(.*)",

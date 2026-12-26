@@ -182,7 +182,7 @@ export const dentalReviews: DentalReview[] = [
       'Quality manufacturing seals showing GMP certified, FDA registered facility, and GMO-free icons',
     guaranteeImage: '/images/reviews/prodentim/prodentim-60-day-guarantee.webp',
     guaranteeImageAlt: 'Circular gold ribbon seal displaying a 60-day satisfaction guarantee badge',
-    officialUrl: '/order/prodentim',
+    officialUrl: '/order/prodentim/',
     overallScore: 4.5,
     verdictTitle: 'Dentist-Recommended Daily Oral Microbiome Support for Fresher Breath & Gum Comfort',
     summary:
