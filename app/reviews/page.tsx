@@ -47,17 +47,19 @@ export default function ReviewsPage() {
         <div className="container">
           <div className="bg-color-op-1 rounded-1 p-4 mb-5">
             <div className="row g-3 align-items-center">
-              <div className="col-md-2 text-center">
+              <div className="col-md-3 text-center">
                 <img
-                  src="/images/doctor/dr-jeinner-guerra.jpg"
+                  src="/images/doctor/dr-jeinner-guerra-portrait.webp"
+                  width={900}
+                  height={675}
                   loading="lazy"
                   decoding="async"
                   className="rounded-1 w-100"
-                  style={{ maxWidth: '110px', aspectRatio: '1 / 1', objectFit: 'cover' }}
-                  alt="Dr. Jeinner Guerra"
+                  style={{ maxWidth: '220px', aspectRatio: '4 / 3', objectFit: 'cover', objectPosition: 'center top' }}
+                  alt="Dr. Jeinner Guerra smiling in clinic coat holding a tooth model"
                 />
               </div>
-              <div className="col-md-10">
+              <div className="col-md-9">
                 <div className="subtitle id-color mb-1">Cosmetic &amp; Restorative Perspective</div>
                 <h2 className="fs-24 mb-2">How Dr. Jeinner Guerra Evaluates Oral Supplements</h2>
                 <p className="mb-0">

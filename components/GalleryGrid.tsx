@@ -3,7 +3,7 @@
 import { useState } from 'react';
 
 const galleryItems = [
-  { id: 1, category: 'dentists', image: '/images/doctor/dr-jeinner-guerra.jpg', label: 'Dr. Jeinner Guerra Studio Portrait' },
+  { id: 1, category: 'dentists', image: '/images/doctor/dr-jeinner-guerra-portrait.webp', label: 'Dr. Jeinner Guerra Clinical Portrait' },
   { id: 2, category: 'services', image: '/images/doctor/veneer-3.jpg', label: 'Ultra-thin porcelain veneers natural symmetry' },
   { id: 3, category: 'services', image: '/images/doctor/veneer-1.jpg', label: 'Lentes cerámicos smile design finish' },
   { id: 4, category: 'services', image: '/images/doctor/veneer-2.jpg', label: 'Minimal-prep E.max ceramic translucency' },

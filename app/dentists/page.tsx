@@ -48,7 +48,14 @@ export default function Dentists() {
                 </div>
                 <div className="row g-0 align-items-center">
                   <div className="col-md-4">
-                    <img src="/images/doctor/dr-jeinner-guerra.jpg" className="w-100 rounded" alt="Dr. Jeinner Guerra" />
+                    <img
+                      src="/images/doctor/dr-jeinner-guerra-portrait.webp"
+                      width={900}
+                      height={675}
+                      decoding="async"
+                      className="w-100 rounded"
+                      alt="Dr. Jeinner Guerra in clinical coat holding a dental arch model"
+                    />
                   </div>
                   <div className="col-md-8">
                     <div className="h-100 p-40">

@@ -75,7 +75,7 @@ export default function Blog() {
                     <p className="mb-3 op-8">{post.excerpt}</p>
                     <div className="mt-auto">
                       <img
-                        src="/images/doctor/dr-jeinner-guerra-thumb.webp"
+                        src="/images/doctor/dr-jeinner-guerra-avatar.webp"
                         width={20}
                         height={20}
                         decoding="async"

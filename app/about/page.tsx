@@ -94,15 +94,18 @@ export default function About() {
             <div className="col-lg-10">
               <div className="bg-white rounded-1 p-4 p-md-5">
                 <div className="row g-4 align-items-center">
-                  <div className="col-md-3 text-center">
+                  <div className="col-md-4 text-center">
                     <img
-                      src="/images/doctor/dr-jeinner-guerra.jpg"
+                      src="/images/doctor/dr-jeinner-guerra-portrait.webp"
+                      width={900}
+                      height={675}
+                      decoding="async"
                       className="rounded-1 w-100"
-                      style={{ maxWidth: '210px', aspectRatio: '1 / 1', objectFit: 'cover' }}
-                      alt="Dr. Jeinner Guerra"
+                      style={{ maxWidth: '300px', aspectRatio: '4 / 3', objectFit: 'cover', objectPosition: 'center top' }}
+                      alt="Dr. Jeinner Guerra holding a dental tooth model in his clinic"
                     />
                   </div>
-                  <div className="col-md-9">
+                  <div className="col-md-8">
                     <div className="subtitle id-color mb-2">Founder &amp; Lead Specialist</div>
                     <h3 className="mb-1">Dr. Jeinner Guerra</h3>
                     <p className="fw-600 mb-3">Cosmetic Dentistry, Porcelain Veneers (Lentes Cerámicos) &amp; Oral Rehabilitation</p>

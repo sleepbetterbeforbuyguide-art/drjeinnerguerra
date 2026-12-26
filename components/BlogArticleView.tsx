@@ -60,7 +60,7 @@ export default function BlogArticleView({ post }: { post: BlogPost }) {
                 <div className="post-text">
                   <div className="d-flex align-items-center mb-4">
                     <img
-                      src="/images/doctor/dr-jeinner-guerra-thumb.webp"
+                      src="/images/doctor/dr-jeinner-guerra-avatar.webp"
                       width={44}
                       height={44}
                       className="circle me-3 flex-shrink-0"
