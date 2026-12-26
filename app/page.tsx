@@ -322,16 +322,16 @@ export default function Home() {
               <div className="row g-4 align-items-center">
                 <div className="col-6 text-end">
                   <div className="w-80 rounded-1 overflow-hidden mb-25 wow zoomIn d-inline-block">
-                    <img src="/images/editorial/veneers-craft.jpg" width={760} height={428} decoding="async" className="w-100 wow scaleIn" style={{ aspectRatio: '4 / 3', height: 'auto', objectFit: 'cover' }} alt="Porcelain Veneers and Shade Guide" />
+                    <img src="/images/homepage/veneers-shade-guide.webp" width={760} height={428} decoding="async" className="w-100 wow scaleIn" style={{ aspectRatio: '4 / 3', height: 'auto', objectFit: 'cover' }} alt="Dr. Jeinner Guerra shade matching porcelain veneers in clinic" />
                   </div>
                   <div className="w-100 rounded-1 overflow-hidden mb-25 wow zoomIn d-inline-block">
-                    <img src="/images/editorial/digital-smile-3d.jpg" width={760} height={428} decoding="async" className="w-100 wow scaleIn" style={{ aspectRatio: '4 / 3', height: 'auto', objectFit: 'cover' }} alt="3D Digital Smile Design Studio" />
+                    <img src="/images/homepage/digital-smile-scan.webp" width={760} height={428} decoding="async" className="w-100 wow scaleIn" style={{ aspectRatio: '4 / 3', height: 'auto', objectFit: 'cover' }} alt="Dr. Jeinner Guerra digital scan for smile design in clinic" />
                   </div>
                 </div>
 
                 <div className="col-6">
                   <div className="w-100 rounded-1 overflow-hidden mb-25 wow zoomIn d-inline-block">
-                    <img src="/images/editorial/smile-lifestyle.jpg" width={760} height={428} decoding="async" className="w-100 wow scaleIn" style={{ aspectRatio: '4 / 5', height: 'auto', objectFit: 'cover', objectPosition: 'center top' }} alt="Natural Confident Smile Design Result" />
+                    <img src="/images/homepage/smiling-patient.webp" width={760} height={428} decoding="async" className="w-100 wow scaleIn" style={{ aspectRatio: '4 / 5', height: 'auto', objectFit: 'cover', objectPosition: 'center top' }} alt="Dr. Jeinner Guerra in clinic" />
                   </div>
                 </div>
               </div>
