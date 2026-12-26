@@ -37,7 +37,7 @@ const clinicJsonLd = {
       "@id": `${siteConfig.domain}/#website`,
       url: `${siteConfig.domain}/`,
       name: siteConfig.brandName,
-      inLanguage: ["en-US", "es-CO"],
+      inLanguage: "en-US",
       publisher: { "@id": `${siteConfig.domain}/#clinic` },
     },
     {

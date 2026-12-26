@@ -2,7 +2,7 @@ import Link from 'next/link';
 import JsonLd from '@/components/JsonLd';
 import MobileStickyOrderBar from '@/components/MobileStickyOrderBar';
 import ReviewFaqAccordion from '@/components/ReviewFaqAccordion';
-import { blogPosts } from '@/lib/blogPosts';
+import { getBlogPostsForReview } from '@/lib/blogPosts';
 import type { DentalReview } from '@/lib/reviews';
 import { buildBreadcrumbSchema, buildPublisherSchema } from '@/lib/seo';
 import { siteConfig } from '@/lib/siteConfig';
@@ -26,24 +26,39 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
 
   const publisherSchema = buildPublisherSchema();
 
+  // Schema sab kuch review JSON se banta hai — naya review add karne par
+  // yahan coding nahi karni padegi. Prices pricingTiers se, dates data se.
+  const tierPrices = review.pricingTiers
+    .map((tier) => Number(String(tier.totalPrice).replace(/[^0-9.]/g, '')))
+    .filter((price) => Number.isFinite(price) && price > 0);
+  const publishedIso = review.publishedDateIso || review.updatedDateIso;
+  const modifiedIso = review.updatedDateIso || review.publishedDateIso;
+  const relatedGuides = getBlogPostsForReview(review.slug, review.category, 5);
+
   const reviewJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Product',
     name: review.productName,
     description: review.metaDescription,
     category: review.category,
+    image: [`${siteConfig.domain}${review.image}`],
+    brand: { '@type': 'Brand', name: review.brand || review.productName },
     offers: {
       '@type': 'AggregateOffer',
-      lowPrice: '158',
-      highPrice: '294',
+      ...(tierPrices.length
+        ? {
+            lowPrice: String(Math.min(...tierPrices)),
+            highPrice: String(Math.max(...tierPrices)),
+            offerCount: String(tierPrices.length),
+          }
+        : {}),
       priceCurrency: 'USD',
-      offerCount: '3',
     },
     review: {
       '@type': 'Review',
       name: review.headline,
       reviewBody: review.summary,
-      datePublished: '2026-12-25',
+      ...(publishedIso ? { datePublished: publishedIso } : {}),
       reviewRating: {
         '@type': 'Rating',
         ratingValue: review.overallScore.toFixed(1),
@@ -76,8 +91,8 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
     keywords: review.keywords.join(', '),
     inLanguage: 'en-US',
     mainEntityOfPage: `${siteConfig.domain}/reviews/${review.slug}/`,
-    datePublished: '2026-12-25',
-    dateModified: '2026-12-26',
+    ...(publishedIso ? { datePublished: publishedIso } : {}),
+    ...(modifiedIso ? { dateModified: modifiedIso } : {}),
     author: {
       '@type': 'Person',
       '@id': `${siteConfig.domain}/#doctor`,
@@ -815,9 +830,9 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                 </div>
 
                 <div className="p-4 bg-light rounded-1 border">
-                  <h2 className="fs-20 mb-3">Related ProDentim &amp; Dental Guides</h2>
+                  <h2 className="fs-20 mb-3">Related {review.productName} &amp; Dental Guides</h2>
                   <ul className="list-unstyled mb-0 d-flex flex-column gap-3">
-                    {blogPosts.slice(0, 5).map((post) => (
+                    {relatedGuides.map((post) => (
                       <li key={post.slug}>
                         <Link href={`/blog/${post.slug}`} className="fw-600 text-dark d-block">
                           {post.title}

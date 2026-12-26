@@ -1,11 +1,11 @@
 import Link from 'next/link';
 import JsonLd from '@/components/JsonLd';
-import { blogPosts, type BlogPost } from '@/lib/blogPosts';
+import { getRelatedBlogPosts, type BlogPost } from '@/lib/blogPosts';
 import { siteConfig } from '@/lib/siteConfig';
 import { buildBreadcrumbSchema, buildPublisherSchema } from '@/lib/seo';
 
 export default function BlogArticleView({ post }: { post: BlogPost }) {
-  const otherPosts = blogPosts.filter((p) => p.slug !== post.slug).slice(0, 4);
+  const otherPosts = getRelatedBlogPosts(post, 4);
   const articleJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
@@ -24,7 +24,7 @@ export default function BlogArticleView({ post }: { post: BlogPost }) {
     },
     publisher: buildPublisherSchema(),
     datePublished: post.dateIso,
-    dateModified: post.dateIso,
+    dateModified: post.updatedDateIso || post.dateIso,
   };
 
   return (
