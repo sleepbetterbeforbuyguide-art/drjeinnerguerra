@@ -1,8 +1,7 @@
 import { readdirSync, readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { join, basename } from "node:path";
-const src = ".blog-images-b64";
-const out = "public/images/blogs";
-if (existsSync(src)) {
+function decodeDir(src, out) {
+  if (!existsSync(src)) return;
   mkdirSync(out, { recursive: true });
   for (const f of readdirSync(src)) {
     if (!f.endsWith(".b64")) continue;
@@ -12,3 +11,5 @@ if (existsSync(src)) {
     console.log("decoded", name + ".webp", data.length);
   }
 }
+decodeDir(".blog-images-b64", "public/images/blogs");
+decodeDir(".homepage-images-b64", "public/images/homepage");
