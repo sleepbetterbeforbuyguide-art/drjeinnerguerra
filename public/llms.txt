@@ -24,6 +24,23 @@
 - [Frequently Asked Questions](https://drjeinnerguerra.com/faq/): Answers on travel timelines, veneer longevity, materials, and bilingual consultations.
 - [Book Consultation](https://drjeinnerguerra.com/booking/): Schedule an in-clinic or virtual smile assessment.
 
+## ProDentim & Oral Microbiome Topical Guides
+- [Can You Use ProDentim With Porcelain Veneers, Crowns, or Bonding?](https://drjeinnerguerra.com/blog/can-you-use-prodentim-with-porcelain-veneers-and-crowns/)
+- [Best Time to Take ProDentim: Morning Brushing & Mouthwash Timing](https://drjeinnerguerra.com/blog/best-time-to-take-prodentim-and-mouthwash-routine/)
+- [Inside ProDentim Ingredients: How L. Reuteri, BL-04 & Inulin Work Together](https://drjeinnerguerra.com/blog/prodentim-ingredients-lactobacillus-reuteri-bl04-inulin-guide/)
+- [Taking ProDentim After Antibiotics or With Dry Mouth: Dentist Guidelines](https://drjeinnerguerra.com/blog/prodentim-after-antibiotics-and-dry-mouth-care/)
+- [Spotting Look-Alike ProDentim Sites & Using the 60-Day Refund Policy Safely](https://drjeinnerguerra.com/blog/how-to-spot-fake-prodentim-websites-and-verify-guarantee/)
+
+## Clinic Veneer & Smile Design Guides
+- [Minimal-Prep Porcelain Veneers vs. Composite Bonding: Which Lasts Longer?](https://drjeinnerguerra.com/blog/minimal-prep-porcelain-veneers-vs-composite-bonding-usa-guide/)
+- [What Are Lentes Cerámicos? Ultra-Thin Ceramic Veneers Explained for US Patients](https://drjeinnerguerra.com/blog/what-are-lentes-ceramicos-ultra-thin-veneers-guide/)
+- [Digital Smile Design: How to Preview Your Veneers in 3D Before Bonding](https://drjeinnerguerra.com/blog/digital-smile-design-3d-mockup-preview-before-veneers/)
+- [Flying From the USA for Porcelain Veneers: 5-to-7 Day Clinic Timeline](https://drjeinnerguerra.com/blog/flying-from-usa-for-porcelain-veneers-5-to-7-day-timeline/)
+- [Porcelain Veneer Care Guide: Sensitivity, Coffee Stains & Nightguard Rules](https://drjeinnerguerra.com/blog/porcelain-veneers-aftercare-sensitivity-coffee-nightguard/)
+- [Worn Teeth & Bite Balance: Why Oral Rehabilitation Comes Before Veneers](https://drjeinnerguerra.com/blog/oral-rehabilitation-worn-teeth-before-cosmetic-veneers/)
+- [E.max Lithium Disilicate vs. Zirconia: Which Dental Ceramic Fits Your Smile?](https://drjeinnerguerra.com/blog/emax-vs-zirconia-porcelain-veneers-crowns-comparison/)
+- [Why an In-House Ceramic Lab Matters for Custom Porcelain Veneers](https://drjeinnerguerra.com/blog/in-house-ceramic-lab-vs-outsourced-dental-veneers/)
+
 ## Content & Media Policy
 - Text documentation and educational pages on this site may be read and cited with attribution to **Dr. Jeinner Guerra (https://drjeinnerguerra.com)** for user-requested search and clinical guidance.
 - Clinical photographs, doctor portraits, and brand assets under `/images/` are proprietary and excluded from automated bulk scraping, image indexing, and model training datasets.

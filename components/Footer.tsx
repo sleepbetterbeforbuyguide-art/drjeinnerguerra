@@ -84,7 +84,7 @@ export default function Footer() {
                 </div>
                 <ul className="menu-simple">
                   <li><Link href="/reviews">Dental Reviews</Link></li>
-                  <li><Link href="/faq">Patient FAQ</Link></li>
+                  <li><Link href="/blog">Dental Guides</Link></li>
                   <li><Link href="/booking">Book Consultation</Link></li>
                 </ul>
               </div>

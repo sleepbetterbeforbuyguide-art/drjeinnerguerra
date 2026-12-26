@@ -1,4 +1,5 @@
 import type { MetadataRoute } from 'next';
+import { blogPosts } from '@/lib/blogPosts';
 import { dentalReviews } from '@/lib/reviews';
 import { siteConfig } from '@/lib/siteConfig';
 
@@ -20,6 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/courses/',
     '/gallery/',
     '/faq/',
+    '/blog/',
     '/booking/',
     '/contact/',
   ];
@@ -29,16 +31,23 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const pageEntries: MetadataRoute.Sitemap = staticRoutes.map((route) => ({
     url: `${siteConfig.domain}${route}`,
     lastModified: now,
-    changeFrequency: route === '' ? 'weekly' : 'monthly',
+    changeFrequency: route === '' || route === '/blog/' ? 'weekly' : 'monthly',
     priority: route === '' ? 1 : 0.8,
+  }));
+
+  const blogEntries: MetadataRoute.Sitemap = blogPosts.map((post) => ({
+    url: `${siteConfig.domain}/blog/${post.slug}/`,
+    lastModified: new Date(post.dateIso),
+    changeFrequency: 'monthly',
+    priority: 0.78,
   }));
 
   const reviewEntries: MetadataRoute.Sitemap = dentalReviews.map((review) => ({
     url: `${siteConfig.domain}/reviews/${review.slug}/`,
     lastModified: now,
     changeFrequency: 'monthly',
-    priority: 0.8,
+    priority: 0.85,
   }));
 
-  return [...pageEntries, ...reviewEntries];
+  return [...pageEntries, ...reviewEntries, ...blogEntries];
 }

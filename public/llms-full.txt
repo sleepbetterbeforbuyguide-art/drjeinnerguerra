@@ -48,7 +48,17 @@ Dr. Jeinner Guerra teaches hands-on postgraduate clinical modules for dentists i
 
 ---
 
-## 5. Clinician-Evaluated Dental Supplement Reviews (`/reviews/`)
+## 5. ProDentim & Oral Microbiome Topical Authority Guides (`/blog/`)
+
+1. **Can You Use ProDentim With Porcelain Veneers, Crowns, or Bonding?** (`/blog/can-you-use-prodentim-with-porcelain-veneers-and-crowns/`) — Explains non-abrasive dissolving protocol around glazed porcelain margins and why localized bleeding warrants a clinical check.
+2. **Best Time to Take ProDentim: Morning Brushing & Mouthwash Timing** (`/blog/best-time-to-take-prodentim-and-mouthwash-routine/`) — Covers separating antiseptic rinses by 2–4 hours, morning tongue scraping, and reflux comfort.
+3. **Inside ProDentim Ingredients: How L. Reuteri, BL-04 & Inulin Work Together** (`/blog/prodentim-ingredients-lactobacillus-reuteri-bl04-inulin-guide/`) — Breaks down the 3.5B CFU probiotic strains, *S. salivarius*, 100 mg chicory inulin, and label transparency.
+4. **Taking ProDentim After Antibiotics or With Dry Mouth: Dentist Guidelines** (`/blog/prodentim-after-antibiotics-and-dry-mouth-care/`) — Reviews antibiotic spacing, medication-induced dry mouth, hydration habits, and medical contraindications.
+5. **Spotting Look-Alike ProDentim Sites & Using the 60-Day Refund Policy Safely** (`/blog/how-to-spot-fake-prodentim-websites-and-verify-guarantee/`) — Provides checkout verification steps and transparent 2/3/6 bottle daily cost math.
+
+---
+
+## 5.5. Clinician-Evaluated Dental Supplement Reviews (`/reviews/`)
 - **ProDentim Dentist Review (`/reviews/prodentim-reviews/`, Score: 4.5/5.0):** Evaluates ProDentim's 3.5 billion CFU chewable oral probiotic blend (*Lactobacillus paracasei*, *Bifidobacterium lactis BL-04*, *Lactobacillus reuteri*, *Streptococcus salivarius*, plus 100 mg chicory inulin, tricalcium phosphate, and peppermint/spearmint). Covers CDC gum-prevalence context, Frontiers in Dental Medicine and PMC12425399 halitosis literature, cosmetic dentistry guidance for porcelain veneers (dissolve slowly, avoid aggressive biting on anterior edges), NCCIH safety notes, and verified pricing (2 bottles $158 / $79 per bottle, 3 bottles $207 / $69 per bottle, 6 bottles $294 / $49 per bottle, 60-day guarantee).
 
 ---
