@@ -104,7 +104,7 @@ export default function AdminCmsClient() {
     setLoading(true);
     setStatusMsg(null);
     try {
-      const res = await fetch('/api/muse/content?kind=all', {
+      const res = await fetch('/api/muse/content/?kind=all', {
         headers: { Authorization: `Bearer ${authToken}` },
       });
       if (!res.ok) {
@@ -139,7 +139,7 @@ export default function AdminCmsClient() {
     setLoading(true);
     setStatusMsg(null);
     try {
-      const res = await fetch(`/api/muse/content?kind=blog&slug=${encodeURIComponent(slug)}`, {
+      const res = await fetch(`/api/muse/content/?kind=blog&slug=${encodeURIComponent(slug)}`, {
         headers: { Authorization: `Bearer ${token}` },
       });
       const post = await res.json();
@@ -208,7 +208,7 @@ export default function AdminCmsClient() {
             .filter(Boolean),
         })),
       };
-      const res = await fetch('/api/muse/content', {
+      const res = await fetch('/api/muse/content/', {
         method: 'POST',
         headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
         body: JSON.stringify({ kind: 'blog', payload }),
@@ -228,7 +228,7 @@ export default function AdminCmsClient() {
     if (!confirm(`Delete blog "${slug}"?`)) return;
     setLoading(true);
     try {
-      const res = await fetch(`/api/muse/content?kind=blog&slug=${encodeURIComponent(slug)}`, {
+      const res = await fetch(`/api/muse/content/?kind=blog&slug=${encodeURIComponent(slug)}`, {
         method: 'DELETE',
         headers: { Authorization: `Bearer ${token}` },
       });
@@ -247,7 +247,7 @@ export default function AdminCmsClient() {
     setLoading(true);
     setStatusMsg(null);
     try {
-      const res = await fetch(`/api/muse/content?kind=review&slug=${encodeURIComponent(slug)}`, {
+      const res = await fetch(`/api/muse/content/?kind=review&slug=${encodeURIComponent(slug)}`, {
         headers: { Authorization: `Bearer ${token}` },
       });
       const data = await res.json();
@@ -266,7 +266,7 @@ export default function AdminCmsClient() {
     setStatusMsg(null);
     try {
       const payload = JSON.parse(reviewJsonText);
-      const res = await fetch('/api/muse/content', {
+      const res = await fetch('/api/muse/content/', {
         method: 'POST',
         headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
         body: JSON.stringify({ kind: 'review', payload }),
@@ -287,7 +287,7 @@ export default function AdminCmsClient() {
     setLoading(true);
     setStatusMsg(null);
     try {
-      const res = await fetch('/api/muse/content', {
+      const res = await fetch('/api/muse/content/', {
         method: 'POST',
         headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
         body: JSON.stringify({ kind: 'orderLink', payload: { slug: orderSlug, destination: orderDest } }),
@@ -309,7 +309,7 @@ export default function AdminCmsClient() {
     if (!confirm(`Delete /order/${slug}/ redirect?`)) return;
     setLoading(true);
     try {
-      const res = await fetch(`/api/muse/content?kind=orderLink&slug=${encodeURIComponent(slug)}`, {
+      const res = await fetch(`/api/muse/content/?kind=orderLink&slug=${encodeURIComponent(slug)}`, {
         method: 'DELETE',
         headers: { Authorization: `Bearer ${token}` },
       });
@@ -329,7 +329,7 @@ export default function AdminCmsClient() {
     setLoading(true);
     setStatusMsg(null);
     try {
-      const res = await fetch('/api/muse/content', {
+      const res = await fetch('/api/muse/content/', {
         method: 'POST',
         headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
         body: JSON.stringify({ kind: 'siteSettings', payload: settings }),
