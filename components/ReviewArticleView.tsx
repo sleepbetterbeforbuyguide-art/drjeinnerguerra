@@ -231,15 +231,41 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                             </div>
                             <div className="row g-2 text-center">
                               <div className="col-6">
-                                <div className="bg-white rounded-1 border p-2 h-100">
-                                  <div className="fs-11 text-uppercase fw-bold text-muted">Lowest Price</div>
-                                  <div className="fs-14 fw-bold id-color">{bestPerBottle}</div>
+                                <div
+                                  className="bg-white border h-100 d-flex flex-column justify-content-center px-2 py-2"
+                                  style={{ borderRadius: '8px' }}
+                                >
+                                  <div
+                                    className="text-uppercase fw-bold text-muted mb-1"
+                                    style={{ fontSize: '11px', letterSpacing: '0.05em', lineHeight: 1.2 }}
+                                  >
+                                    Best Price
+                                  </div>
+                                  <div
+                                    className="fw-bold id-color"
+                                    style={{ fontSize: '15px', lineHeight: 1.25 }}
+                                  >
+                                    {bestPerBottle}
+                                  </div>
                                 </div>
                               </div>
                               <div className="col-6">
-                                <div className="bg-white rounded-1 border p-2 h-100">
-                                  <div className="fs-11 text-uppercase fw-bold text-muted">Refund Policy</div>
-                                  <div className="fs-14 fw-bold text-dark">60-Day Guarantee</div>
+                                <div
+                                  className="bg-white border h-100 d-flex flex-column justify-content-center px-2 py-2"
+                                  style={{ borderRadius: '8px' }}
+                                >
+                                  <div
+                                    className="text-uppercase fw-bold text-muted mb-1"
+                                    style={{ fontSize: '11px', letterSpacing: '0.05em', lineHeight: 1.2 }}
+                                  >
+                                    Money-Back
+                                  </div>
+                                  <div
+                                    className="fw-bold text-dark"
+                                    style={{ fontSize: '15px', lineHeight: 1.25 }}
+                                  >
+                                    60-Day Policy
+                                  </div>
                                 </div>
                               </div>
                             </div>
