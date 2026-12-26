@@ -35,7 +35,7 @@ export default function MobileStickyOrderBar({
               {productName} Official Offer
             </div>
             <div className="fs-12 text-muted lh-sm text-truncate">
-              ★ {overallScore.toFixed(1)}/5 · From $49/btl · 60-Day Guarantee
+              ★ {overallScore.toFixed(1)}/5 · From $49 · 60-Day Refund
             </div>
           </div>
           <a
