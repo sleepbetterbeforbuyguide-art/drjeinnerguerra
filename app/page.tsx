@@ -65,8 +65,8 @@ export default function Home() {
               <div className="row g-4 align-items-center justify-content-between">
                 <div className="col-lg-7">
                   <div className="spacer-single sm-hide"></div>
-                  <div className="subtitle">Dr. Jeinner Guerra · {siteConfig.languages}</div>
-                  <h1>Crafting Natural Smiles With Porcelain Veneers &amp; Digital Smile Design</h1>
+                  <div className="subtitle">{siteConfig.heroSubtitle}</div>
+                  <h1>{siteConfig.heroHeadline}</h1>
                   <Link className="btn-main btn-line fx-slide" href="/booking"><span>Book Consultation</span></Link>
                 </div>
               </div>
@@ -169,8 +169,8 @@ export default function Home() {
             <div className="col-lg-6">
               <div className="me-lg-3">
                 <div className="subtitle s2 mb-3 wow fadeInUp" data-wow-delay=".0s">About Dr. Jeinner Guerra</div>
-                <h2 className="wow fadeInUp" data-wow-delay=".2s">Precision Smile Design &amp; Minimally Invasive Aesthetics</h2>
-                <p className="wow fadeInUp" data-wow-delay=".4s">Internationally recognized for ultra-thin porcelain veneers (lentes cerámicos) and oral rehabilitation, Dr. Jeinner Guerra ({siteConfig.instagramHandle}) blends digital facial harmony with gentle, preservative dentistry for patients from the USA and around the world.</p>
+                <h2 className="wow fadeInUp" data-wow-delay=".2s">{siteConfig.aboutHeadline}</h2>
+                <p className="wow fadeInUp" data-wow-delay=".4s">{siteConfig.aboutSummary}</p>
                 <ul className="ul-check text-dark cols-2 fw-600 mb-4 wow fadeInUp" data-wow-delay=".6s">
                   <li>Ultra-Thin Ceramic Veneers</li>
                   <li>3D Digital Smile Design</li>

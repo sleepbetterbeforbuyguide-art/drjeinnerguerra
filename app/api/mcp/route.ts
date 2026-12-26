@@ -1,10 +1,21 @@
 import { NextResponse } from 'next/server';
+import type { DentalReview } from '@/lib/reviews';
+import type { SiteSettings } from '@/lib/siteConfig';
 import {
   deleteBlogFromGitHub,
+  deleteOrderLinkFromGitHub,
+  deleteReviewFromGitHub,
   getBlogFromGitHub,
+  getOrderLinksFromGitHub,
+  getReviewFromGitHub,
   getSiteOverviewForMuse,
+  getSiteSettingsFromGitHub,
   listBlogsFromGitHub,
+  listReviewsFromGitHub,
+  updateSiteSettingsToGitHub,
   upsertBlogToGitHub,
+  upsertOrderLinkToGitHub,
+  upsertReviewToGitHub,
   verifyMuseBearerAuth,
   type UpsertBlogInput,
 } from '@/lib/museContentStore';
@@ -23,53 +34,42 @@ const MCP_TOOLS = [
   {
     name: 'get_site_overview',
     description:
-      'Inspect clinic metadata, live supplement reviews (like ProDentim), allowed local WebP/JPG image paths, and editorial SEO rules.',
-    inputSchema: {
-      type: 'object',
-      properties: {},
-      additionalProperties: false,
-    },
+      'Inspect clinic info, live reviews, /order/ affiliate links, local WebP/JPG images, and editorial SEO rules.',
+    inputSchema: { type: 'object', properties: {}, additionalProperties: false },
   },
   {
     name: 'list_blogs',
-    description: 'List all published blog posts on drjeinnerguerra.com with slugs, titles, categories, ISO dates, and URLs.',
-    inputSchema: {
-      type: 'object',
-      properties: {},
-      additionalProperties: false,
-    },
+    description: 'List all published blog posts with slugs, titles, categories, ISO dates, and URLs.',
+    inputSchema: { type: 'object', properties: {}, additionalProperties: false },
   },
   {
     name: 'get_blog',
-    description: 'Read the full JSON content, SEO metadata, sections, and internal links of a specific blog post by slug.',
+    description: 'Read full JSON content and SEO metadata of a blog post by slug.',
     inputSchema: {
       type: 'object',
       required: ['slug'],
-      properties: {
-        slug: { type: 'string', description: 'URL slug of the blog post' },
-      },
+      properties: { slug: { type: 'string' } },
       additionalProperties: false,
     },
   },
   {
     name: 'upsert_blog',
-    description:
-      'Create or update an original SEO-optimized blog post on drjeinnerguerra.com. Commits to GitHub and triggers automatic Vercel deployment.',
+    description: 'Create or update a blog post on drjeinnerguerra.com without touching code.',
     inputSchema: {
       type: 'object',
       required: ['slug', 'title', 'metaDescription', 'excerpt', 'intro', 'sections', 'keyTakeaway'],
       properties: {
-        slug: { type: 'string', description: 'URL-friendly lowercase slug (e.g. prodentim-vs-gum-mouthwash)' },
-        title: { type: 'string', description: 'SEO headline (50-65 characters recommended)' },
-        metaDescription: { type: 'string', description: 'Concise SERP description (max 160 chars)' },
+        slug: { type: 'string' },
+        title: { type: 'string' },
+        metaDescription: { type: 'string' },
         keywords: { type: 'array', items: { type: 'string' } },
-        category: { type: 'string', description: 'e.g. Oral Probiotics, Porcelain Veneers, Smile Design' },
-        readTime: { type: 'string', description: 'e.g. 5 min read' },
-        dateIso: { type: 'string', description: 'Publish date in YYYY-MM-DD format' },
-        image: { type: 'string', description: 'Approved path from get_site_overview.availableImages' },
-        imageAlt: { type: 'string', description: 'Natural descriptive alt text without keyword stuffing' },
-        relatedReviewSlug: { type: 'string', description: 'Optional review slug to link back to (e.g. prodentim-reviews)' },
-        relatedReviewLabel: { type: 'string', description: 'Anchor CTA text for linking to related review' },
+        category: { type: 'string' },
+        readTime: { type: 'string' },
+        dateIso: { type: 'string', description: 'YYYY-MM-DD' },
+        image: { type: 'string' },
+        imageAlt: { type: 'string' },
+        relatedReviewSlug: { type: 'string' },
+        relatedReviewLabel: { type: 'string' },
         excerpt: { type: 'string' },
         intro: { type: 'string' },
         sections: {
@@ -90,14 +90,103 @@ const MCP_TOOLS = [
   },
   {
     name: 'delete_blog',
-    description: 'Delete a blog post from drjeinnerguerra.com by slug via GitHub commit.',
+    description: 'Delete a blog post by slug.',
     inputSchema: {
       type: 'object',
       required: ['slug'],
+      properties: { slug: { type: 'string' } },
+      additionalProperties: false,
+    },
+  },
+  {
+    name: 'list_reviews',
+    description: 'List all dental supplement reviews on /reviews/ with scores, meta tags, and official links.',
+    inputSchema: { type: 'object', properties: {}, additionalProperties: false },
+  },
+  {
+    name: 'get_review',
+    description: 'Read the full JSON structure of a product review by slug (e.g. prodentim-reviews).',
+    inputSchema: {
+      type: 'object',
+      required: ['slug'],
+      properties: { slug: { type: 'string' } },
+      additionalProperties: false,
+    },
+  },
+  {
+    name: 'upsert_review',
+    description: 'Create or update a full dental supplement review JSON without editing TypeScript code.',
+    inputSchema: {
+      type: 'object',
+      required: ['slug', 'productName', 'headline'],
       properties: {
-        slug: { type: 'string', description: 'Slug of the blog post to delete' },
+        review: { type: 'object', description: 'Complete DentalReview JSON payload' },
+        slug: { type: 'string' },
+        productName: { type: 'string' },
+        headline: { type: 'string' },
+      },
+    },
+  },
+  {
+    name: 'delete_review',
+    description: 'Delete a product review by slug.',
+    inputSchema: {
+      type: 'object',
+      required: ['slug'],
+      properties: { slug: { type: 'string' } },
+      additionalProperties: false,
+    },
+  },
+  {
+    name: 'list_order_links',
+    description: 'List all /order/[slug]/ affiliate redirect mappings cleanly.',
+    inputSchema: { type: 'object', properties: {}, additionalProperties: false },
+  },
+  {
+    name: 'upsert_order_link',
+    description: 'Create or update a /order/<slug>/ 302 affiliate HopLink destination immediately (no rebuild required).',
+    inputSchema: {
+      type: 'object',
+      required: ['slug', 'destination'],
+      properties: {
+        slug: { type: 'string', description: 'e.g. prodentim' },
+        destination: { type: 'string', description: 'Full https:// affiliate destination URL' },
       },
       additionalProperties: false,
+    },
+  },
+  {
+    name: 'delete_order_link',
+    description: 'Remove an /order/<slug>/ affiliate link.',
+    inputSchema: {
+      type: 'object',
+      required: ['slug'],
+      properties: { slug: { type: 'string' } },
+      additionalProperties: false,
+    },
+  },
+  {
+    name: 'get_site_settings',
+    description: 'Read editable homepage headlines, clinic phone, WhatsApp, email, address, hours, and SEO description.',
+    inputSchema: { type: 'object', properties: {}, additionalProperties: false },
+  },
+  {
+    name: 'update_site_settings',
+    description: 'Update homepage headlines, clinic contact info, hours, or site SEO description without touching code.',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        heroHeadline: { type: 'string' },
+        heroSubtitle: { type: 'string' },
+        aboutHeadline: { type: 'string' },
+        aboutSummary: { type: 'string' },
+        description: { type: 'string' },
+        phone: { type: 'string' },
+        whatsappUrl: { type: 'string' },
+        email: { type: 'string' },
+        hours: { type: 'string' },
+        address: { type: 'string' },
+      },
     },
   },
 ];
@@ -150,11 +239,9 @@ export async function POST(request: Request) {
   if (method === 'notifications/initialized') {
     return new NextResponse(null, { status: 202, headers: SECURITY_HEADERS });
   }
-
   if (method === 'ping') {
     return NextResponse.json({ jsonrpc: '2.0', id, result: {} }, { headers: SECURITY_HEADERS });
   }
-
   if (method === 'initialize') {
     return NextResponse.json(
       {
@@ -163,16 +250,12 @@ export async function POST(request: Request) {
         result: {
           protocolVersion: '2025-03-26',
           capabilities: { tools: {} },
-          serverInfo: {
-            name: 'drjeinnerguerra-muse-cms',
-            version: '1.0.0',
-          },
+          serverInfo: { name: 'drjeinnerguerra-muse-cms', version: '2.0.0' },
         },
       },
       { headers: SECURITY_HEADERS },
     );
   }
-
   if (method === 'tools/list') {
     return NextResponse.json(
       { jsonrpc: '2.0', id, result: { tools: MCP_TOOLS } },
@@ -188,7 +271,7 @@ export async function POST(request: Request) {
       let data: unknown;
       switch (toolName) {
         case 'get_site_overview':
-          data = getSiteOverviewForMuse();
+          data = await getSiteOverviewForMuse();
           break;
         case 'list_blogs':
           data = await listBlogsFromGitHub();
@@ -202,6 +285,33 @@ export async function POST(request: Request) {
         case 'delete_blog':
           data = await deleteBlogFromGitHub(String(args.slug || ''));
           break;
+        case 'list_reviews':
+          data = await listReviewsFromGitHub();
+          break;
+        case 'get_review':
+          data = await getReviewFromGitHub(String(args.slug || ''));
+          break;
+        case 'upsert_review':
+          data = await upsertReviewToGitHub((args.review || args) as unknown as DentalReview);
+          break;
+        case 'delete_review':
+          data = await deleteReviewFromGitHub(String(args.slug || ''));
+          break;
+        case 'list_order_links':
+          data = await getOrderLinksFromGitHub();
+          break;
+        case 'upsert_order_link':
+          data = await upsertOrderLinkToGitHub(String(args.slug || ''), String(args.destination || ''));
+          break;
+        case 'delete_order_link':
+          data = await deleteOrderLinkFromGitHub(String(args.slug || ''));
+          break;
+        case 'get_site_settings':
+          data = await getSiteSettingsFromGitHub();
+          break;
+        case 'update_site_settings':
+          data = await updateSiteSettingsToGitHub(args as Partial<SiteSettings>);
+          break;
         default:
           return jsonRpcError(id, -32601, `Unknown tool: ${toolName}`);
       }
@@ -210,9 +320,7 @@ export async function POST(request: Request) {
         {
           jsonrpc: '2.0',
           id,
-          result: {
-            content: [{ type: 'text', text: JSON.stringify(data, null, 2) }],
-          },
+          result: { content: [{ type: 'text', text: JSON.stringify(data, null, 2) }] },
         },
         { headers: SECURITY_HEADERS },
       );

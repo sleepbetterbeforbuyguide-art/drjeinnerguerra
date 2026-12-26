@@ -1,10 +1,8 @@
 import { NextResponse } from 'next/server';
+import fallbackOrderLinks from '@/content/order-links.json';
+import { getOrderLinksFromGitHub } from '@/lib/museContentStore';
 
 export const dynamic = 'force-dynamic';
-
-const ORDER_DESTINATIONS: Record<string, string> = {
-  prodentim: 'https://df48abid31upami9xbtb0nw8fe.hop.clickbank.net/',
-};
 
 export async function GET(
   _request: Request,
@@ -12,8 +10,15 @@ export async function GET(
 ) {
   const { slug } = await params;
   const key = slug.toLowerCase().trim();
-  const destination = ORDER_DESTINATIONS[key];
 
+  let links: Record<string, string> = fallbackOrderLinks as Record<string, string>;
+  try {
+    links = await getOrderLinksFromGitHub();
+  } catch {
+    // Use bundled JSON fallback cleanly if GitHub API is unreachable or unconfigured
+  }
+
+  const destination = links[key];
   if (!destination) {
     return new NextResponse('Product offer not found.', {
       status: 404,
