@@ -18,7 +18,7 @@ export default function robots(): MetadataRoute.Robots {
           'Perplexity-User',
         ],
         allow: ['/', '/llms.txt', '/llms-full.txt'],
-        disallow: ['/images/'],
+        disallow: ['/images/', '/order', '/order/', '/go/', '/api/'],
       },
       {
         // Block bulk AI model-training crawlers and automated data/image scrapers.
@@ -45,6 +45,7 @@ export default function robots(): MetadataRoute.Robots {
         // Standard search engines index pages & guides normally; images remain protected via X-Robots-Tag.
         userAgent: '*',
         allow: '/',
+        disallow: ['/order', '/order/', '/go/', '/api/'],
       },
     ],
     sitemap: `${siteConfig.domain}/sitemap.xml`,

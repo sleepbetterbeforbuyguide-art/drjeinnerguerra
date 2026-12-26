@@ -1,4 +1,16 @@
 {
+  "redirects": [
+    {
+      "source": "/order/prodentim",
+      "destination": "https://df48abid31upami9xbtb0nw8fe.hop.clickbank.net",
+      "statusCode": 302
+    },
+    {
+      "source": "/order/prodentim/",
+      "destination": "https://df48abid31upami9xbtb0nw8fe.hop.clickbank.net",
+      "statusCode": 302
+    }
+  ],
   "headers": [
     {
       "source": "/images/(.*)",
@@ -39,6 +51,16 @@
         { "key": "X-Content-Type-Options", "value": "nosniff" },
         { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
         { "key": "Content-Security-Policy", "value": "frame-ancestors 'self'" }
+      ]
+    },
+    {
+      "source": "/order/(.*)",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive, nosnippet, sponsored" },
+        { "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate, max-age=0" },
+        { "key": "Pragma", "value": "no-cache" },
+        { "key": "Expires", "value": "0" },
+        { "key": "Referrer-Policy", "value": "no-referrer-when-downgrade" }
       ]
     }
   ]
