@@ -173,15 +173,15 @@ export const dentalReviews: DentalReview[] = [
     image: '/images/reviews/prodentim/prodentim-hero.webp',
     ogImage: '/images/reviews/prodentim/prodentim-og.jpg',
     imageAlt:
-      'ProDentim Advanced Oral Probiotics 30 soft tablets bottle with mint leaves, strawberries, and beneficial oral probiotic graphic',
+      'Single ProDentim 30-tablet bottle surrounded by fresh strawberries and mint leaves',
     blendImage: '/images/reviews/prodentim/prodentim-blend.webp',
     blendImageAlt:
-      'ProDentim botanical and mineral blend scoops including chicory root inulin, malic acid, and tricalcium phosphate',
+      'Wooden scoops filled with plant fibers, peppermint leaf, and fine white powder',
     certificationsImage: '/images/reviews/prodentim/prodentim-certifications.webp',
     certificationsImageAlt:
-      'ProDentim GMP Certified, FDA Registered Facility, 100% Natural Ingredients, Made in USA, and GMO-Free quality seals',
+      'Quality manufacturing seals showing GMP certified, FDA registered facility, and GMO-free icons',
     guaranteeImage: '/images/reviews/prodentim/prodentim-60-day-guarantee.webp',
-    guaranteeImageAlt: 'ProDentim 60-day money-back satisfaction guarantee badge',
+    guaranteeImageAlt: 'Circular gold ribbon seal displaying a 60-day satisfaction guarantee badge',
     officialUrl: 'https://df48abid31upami9xbtb0nw8fe.hop.clickbank.net',
     overallScore: 4.5,
     verdictTitle: 'Dentist-Recommended Daily Oral Microbiome Support for Fresher Breath & Gum Comfort',
@@ -376,7 +376,7 @@ export const dentalReviews: DentalReview[] = [
       {
         name: 'Lactobacillus Paracasei',
         image: '/images/reviews/prodentim/strain-paracasei.webp',
-        imageAlt: 'Lactobacillus paracasei oral probiotic bacteria supporting gum health and open sinus passages in ProDentim',
+        imageAlt: 'Blue microscopic illustration of Lactobacillus paracasei rod-shaped bacteria',
         highlights: [
           'Supports the health of your gums',
           'Helps your sinuses stay free and open',
@@ -387,7 +387,7 @@ export const dentalReviews: DentalReview[] = [
       {
         name: 'B.lactis BL-04®',
         image: '/images/reviews/prodentim/strain-bl04.webp',
-        imageAlt: 'Bifidobacterium lactis BL-04 oral probiotic strain supporting mouth microbiome balance and immune health in ProDentim',
+        imageAlt: 'Green microscopic view of Bifidobacterium lactis BL-04 bacterial culture',
         highlights: [
           'Supports the balance of mouth bacteria',
           'Supports respiratory tract comfort',
@@ -399,7 +399,7 @@ export const dentalReviews: DentalReview[] = [
       {
         name: 'Lactobacillus Reuteri',
         image: '/images/reviews/prodentim/strain-reuteri.webp',
-        imageAlt: 'Lactobacillus reuteri oral probiotic bacteria helping calm gingival inflammation in ProDentim',
+        imageAlt: 'Purple close-up micrograph of Lactobacillus reuteri cells',
         highlights: [
           'Helps manage everyday gingival inflammation',
           'Supports a healthy mouth environment',
@@ -484,7 +484,7 @@ export const dentalReviews: DentalReview[] = [
         perBottle: '$79 / bottle',
         shipping: '+ $9.99 US shipping',
         image: '/images/reviews/prodentim/prodentim-2-bottles.webp',
-        imageAlt: 'ProDentim 2-bottle 60-day supply package at $79 per bottle',
+        imageAlt: 'Two white supplement bottles arranged side by side for a sixty-day supply',
       },
       {
         tier: 'Most Popular',
@@ -493,7 +493,7 @@ export const dentalReviews: DentalReview[] = [
         perBottle: '$69 / bottle',
         shipping: 'Free US shipping included',
         image: '/images/reviews/prodentim/prodentim-3-bottles.webp',
-        imageAlt: 'ProDentim 3-bottle 90-day supply Most Popular bundle with 2 bonus guides at $69 per bottle',
+        imageAlt: 'Three supplement bottles grouped together for a ninety-day package',
         recommended: true,
       },
       {
@@ -503,7 +503,7 @@ export const dentalReviews: DentalReview[] = [
         perBottle: '$49 / bottle',
         shipping: 'Free US shipping + 3 bonus guides',
         image: '/images/reviews/prodentim/prodentim-6-bottles.webp',
-        imageAlt: 'ProDentim 6-bottle 180-day supply Best Value bundle with 3 bonus e-books at $49 per bottle',
+        imageAlt: 'Six supplement bottles displayed in two rows for a six-month bundle',
       },
     ],
     bonuses: [
@@ -513,7 +513,7 @@ export const dentalReviews: DentalReview[] = [
         retailValue: 'RRP: $55 · Today: FREE',
         includedWith: 'Included FREE with 3-Bottle & 6-Bottle ProDentim bundles',
         image: '/images/reviews/prodentim/prodentim-bonus-1.webp',
-        imageAlt: 'Bad Breath Gone One Day Detox free digital bonus guide included with ProDentim multi-bottle orders',
+        imageAlt: 'Digital guide cover titled Bad Breath Gone One Day Detox showing fresh herbs',
         description:
           'Designed to kickstart your ProDentim routine right away, this digital e-book walks through 7 everyday kitchen herb and spice blends aimed at neutralizing odor-producing compounds naturally.',
         dentistTip:
@@ -525,7 +525,7 @@ export const dentalReviews: DentalReview[] = [
         retailValue: 'RRP: $54 · Today: FREE',
         includedWith: 'Included FREE with 3-Bottle & 6-Bottle ProDentim bundles',
         image: '/images/reviews/prodentim/prodentim-bonus-2.webp',
-        imageAlt: 'Hollywood White Teeth at Home free digital bonus guide for gentle everyday enamel brightness',
+        imageAlt: 'E-book cover for Hollywood White Teeth at Home featuring a bright natural smile',
         description:
           'Covers a quick 10-second daily surface-brightening habit alongside gentle, technique-focused brushing tips intended to help natural enamel reflect cleaner light without harsh bleaching trays.',
         dentistTip:
@@ -537,7 +537,7 @@ export const dentalReviews: DentalReview[] = [
         retailValue: 'RRP: $54 · Today: FREE',
         includedWith: 'Included FREE with the 6-Bottle Best Value ProDentim bundle',
         image: '/images/reviews/prodentim/prodentim-bonus-3.webp',
-        imageAlt: 'At-Home Oral Reset free digital guide for tongue hygiene and 3-ingredient oral rinses',
+        imageAlt: 'Cover graphic for At-Home Oral Reset guide with fresh citrus slices',
         description:
           'Walks through a fast 10-second mouth swish routine, gentle fruit-peel surface habits, a 3-ingredient home rinse, and a targeted tongue exercise that pairs naturally with daily brushing and ProDentim.',
         dentistTip:

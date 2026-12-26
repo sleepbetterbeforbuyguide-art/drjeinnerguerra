@@ -140,7 +140,7 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
                     height={44}
                     className="circle me-2 me-sm-3 flex-shrink-0"
                     style={{ width: '44px', height: '44px', objectFit: 'cover' }}
-                    alt="Dr. Jeinner Guerra"
+                    alt="Headshot portrait of cosmetic dentist Dr. Jeinner Guerra"
                   />
                   <div className="min-w-0">
                     <div className="fw-bold text-dark fs-15 lh-sm">
