@@ -194,49 +194,125 @@ export default function ReviewArticleView({ review }: { review: DentalReview }) 
               </details>
 
               {/* Short Verdict & Product Hero */}
-              <div className="bg-color-op-1 rounded-1 p-3 p-md-4 mb-4 mb-md-5">
-                <div className="row g-3 g-md-4 align-items-center">
-                  <div className="col-md-5">
-                    <div className="bg-white rounded-1 p-3 text-center">
-                      <img
-                        src={review.image}
-                        width={560}
-                        height={478}
-                        decoding="async"
-                        className="w-100"
-                        style={{ maxHeight: '240px', height: 'auto', objectFit: 'contain' }}
-                        alt={review.imageAlt}
-                      />
+              {(() => {
+                const lowestTier = review.pricingTiers[review.pricingTiers.length - 1];
+                const bestPerBottle = lowestTier ? lowestTier.perBottle : 'From $49 / bottle';
+                return (
+                  <div className="bg-white rounded-2 border shadow-sm overflow-hidden mb-4 mb-md-5">
+                    <div className="bg-color-op-1 px-3 px-md-4 py-3 border-bottom d-flex flex-wrap justify-content-between align-items-center gap-2">
+                      <div className="d-flex align-items-center gap-2 flex-wrap">
+                        <span className="badge bg-color text-white px-2 py-1 text-uppercase" style={{ letterSpacing: '0.04em' }}>
+                          Dentist Short Verdict
+                        </span>
+                        <span className="fs-13 fw-600 text-muted">{review.category}</span>
+                      </div>
+                      <div className="d-flex align-items-center gap-2">
+                        <span className="fs-13 fw-bold text-dark">Clinical Rating:</span>
+                        <span className="badge bg-color text-white px-3 py-2 fs-13 rounded-pill">
+                          ★ {review.overallScore.toFixed(1)} / 5.0
+                        </span>
+                      </div>
                     </div>
+
+                    <div className="p-3 p-md-4">
+                      <div className="row g-4 align-items-stretch">
+                        <div className="col-lg-5">
+                          <div className="bg-light rounded-2 border p-3 d-flex flex-column justify-content-between h-100">
+                            <div className="bg-white rounded-2 p-3 border text-center d-flex align-items-center justify-content-center flex-grow-1 mb-3">
+                              <img
+                                src={review.image}
+                                width={640}
+                                height={480}
+                                decoding="async"
+                                className="w-100"
+                                style={{ maxHeight: '230px', width: 'auto', maxWidth: '100%', objectFit: 'contain' }}
+                                alt={review.imageAlt}
+                              />
+                            </div>
+                            <div className="row g-2 text-center">
+                              <div className="col-6">
+                                <div className="bg-white rounded-1 border p-2 h-100">
+                                  <div className="fs-11 text-uppercase fw-bold text-muted">Lowest Price</div>
+                                  <div className="fs-14 fw-bold id-color">{bestPerBottle}</div>
+                                </div>
+                              </div>
+                              <div className="col-6">
+                                <div className="bg-white rounded-1 border p-2 h-100">
+                                  <div className="fs-11 text-uppercase fw-bold text-muted">Refund Policy</div>
+                                  <div className="fs-14 fw-bold text-dark">60-Day Guarantee</div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div className="col-lg-7 d-flex flex-column">
+                          <h2
+                            className="fw-bold mb-2"
+                            style={{ fontSize: 'clamp(1.22rem, 1.75vw, 1.48rem)', lineHeight: 1.32, color: '#0f2942' }}
+                          >
+                            {review.verdictTitle}
+                          </h2>
+                          <p className="mb-3" style={{ fontSize: '15px', lineHeight: 1.65, color: '#2c3749' }}>
+                            {review.summary}
+                          </p>
+
+                          <div className="bg-color-op-1 rounded-2 p-3 mb-3">
+                            <div className="fs-12 text-uppercase fw-bold id-color mb-2" style={{ letterSpacing: '0.04em' }}>
+                              Clinical Takeaways at a Glance
+                            </div>
+                            <ul className="list-unstyled mb-0 d-flex flex-column gap-2 fs-14 text-dark">
+                              {review.pros.slice(0, 3).map((item) => (
+                                <li key={item} className="d-flex align-items-start gap-2">
+                                  <i className="fa fa-check-circle text-success mt-1 flex-shrink-0"></i>
+                                  <span>{item}</span>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+
+                          <div className="mt-auto">
+                            <div className="d-flex flex-wrap gap-2">
+                              <a
+                                href={review.officialUrl}
+                                target="_blank"
+                                rel="nofollow sponsored noopener noreferrer"
+                                className="btn-main flex-grow-1 flex-sm-grow-0 text-center"
+                              >
+                                <span>Visit Official {review.productName} Site</span>
+                              </a>
+                              <a
+                                href="#pricing"
+                                className="btn-main btn-line flex-grow-1 flex-sm-grow-0 text-center"
+                              >
+                                <span>Compare Bundles</span>
+                              </a>
+                            </div>
+                            <div className="fs-12 text-muted mt-2">
+                              <i className="fa fa-shield id-color me-1"></i>
+                              One-time checkout · Official 60-day guarantee · Direct USA shipping
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    {review.certificationsImage && (
+                      <div className="bg-light border-top px-3 py-2 text-center">
+                        <img
+                          src={review.certificationsImage}
+                          width={760}
+                          height={128}
+                          decoding="async"
+                          className="img-fluid"
+                          style={{ maxHeight: '52px', width: 'auto', objectFit: 'contain' }}
+                          alt={review.certificationsImageAlt || `${review.productName} manufacturing certifications`}
+                        />
+                      </div>
+                    )}
                   </div>
-                  <div className="col-md-7">
-                    <div className="subtitle id-color mb-1">Short Verdict</div>
-                    <h2 className="fs-22 fs-md-24 mb-2">{review.verdictTitle}</h2>
-                    <p className="mb-3">{review.summary}</p>
-                    <a
-                      href={review.officialUrl}
-                      target="_blank"
-                      rel="nofollow sponsored noopener noreferrer"
-                      className="btn-main w-100 w-sm-auto text-center"
-                    >
-                      <span>Visit Official {review.productName} Site</span>
-                    </a>
-                  </div>
-                </div>
-                {review.certificationsImage && (
-                  <div className="bg-white rounded-1 p-2 p-md-3 mt-3 text-center">
-                    <img
-                      src={review.certificationsImage}
-                      width={760}
-                      height={128}
-                      decoding="async"
-                      className="img-fluid"
-                      style={{ maxHeight: '60px', width: 'auto', objectFit: 'contain' }}
-                      alt={review.certificationsImageAlt || `${review.productName} manufacturing certifications`}
-                    />
-                  </div>
-                )}
-              </div>
+                );
+              })()}
 
               {/* Quick Overview */}
               <div id="overview" className="mb-5">
