@@ -45,17 +45,34 @@ header.smaller.scroll-light.header-light,
 header.smaller.scroll-light:not(.header-mobile) {
   background: #ffffff !important;
   box-shadow: 0 2px 18px rgba(16, 36, 75, 0.08);
+  transition: none !important;
+}
+
+header.smaller.scroll-light:not(.header-mobile) #mainmenu > li > a,
+header.smaller.scroll-light:not(.header-mobile) #mainmenu > li.has-child:after,
+header.smaller.header-light:not(.header-mobile) #mainmenu > li > a {
+  color: #10244b !important;
+  transition: none !important;
+}
+
+header.smaller.scroll-light:not(.header-mobile) #btn-extra span {
+  border-bottom-color: #10244b !important;
+}
+
+@media (max-width: 992px) {
+  header:not(.header-light),
+  header.transparent:not(.header-light),
+  header.header-mobile:not(.header-light),
+  header.header-mobile:not(.header-light).smaller {
+    background: #10244b !important;
+    transition: none !important;
+  }
 }
 
 header.header-mobile.header-light,
 header.header-mobile.header-light.smaller {
   background: #ffffff !important;
   box-shadow: 0 2px 14px rgba(16, 36, 75, 0.08);
-}
-
-header.header-mobile:not(.header-light),
-header.header-mobile:not(.header-light).smaller {
-  background: #10244b !important;
 }
 
 @media (min-width: 993px) {
