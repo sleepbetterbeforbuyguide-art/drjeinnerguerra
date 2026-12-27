@@ -165,7 +165,7 @@ export default function BlogArticleView({ post }: { post: BlogPost }) {
                   <li><Link href="/services/cosmetic-dentistry">Porcelain Veneers</Link></li>
                   <li><Link href="/materials">E.max &amp; Zirconia Lab</Link></li>
                   <li><Link href="/services/restorative-dentistry">Oral Rehabilitation</Link></li>
-                  <li><Link href="/gallery">Smile Gallery</Link></li>
+                  <li><Link href="/dentists">Dr. Jeinner Guerra</Link></li>
                   <li><Link href="/booking">Book Consultation</Link></li>
                 </ul>
               </div>

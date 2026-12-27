@@ -39,16 +39,7 @@ Our practice integrates directly with **Porcelainveneers LAB S.A.S.**, combining
 
 ---
 
-## 4. Continuing Dental Education (`/courses/`)
-Dr. Jeinner Guerra teaches hands-on postgraduate clinical modules for dentists in Colombia and Spain (including faculty work with Biodentium Academy), covering:
-- Minimally invasive tooth preparation & enamel preservation
-- Digital Smile Design (DSD) planning & silicone mock-up workflows
-- Adhesive cementation protocols under rubber-dam isolation
-- Clinical dental photography for laboratory shade and contour communication
-
----
-
-## 5. ProDentim & Oral Microbiome Topical Authority Guides (`/blog/`)
+## 4. ProDentim & Oral Microbiome Topical Authority Guides (`/blog/`)
 
 1. **Can You Use ProDentim With Porcelain Veneers, Crowns, or Bonding?** (`/blog/can-you-use-prodentim-with-porcelain-veneers-and-crowns/`) — Explains non-abrasive dissolving protocol around glazed porcelain margins and why localized bleeding warrants a clinical check.
 2. **Best Time to Take ProDentim: Morning Brushing & Mouthwash Timing** (`/blog/best-time-to-take-prodentim-and-mouthwash-routine/`) — Covers separating antiseptic rinses by 2–4 hours, morning tongue scraping, and reflux comfort.

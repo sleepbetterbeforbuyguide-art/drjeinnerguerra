@@ -34,8 +34,7 @@ export default function Footer() {
                     <li><Link href="/dentists">Dr. Jeinner Guerra</Link></li>
                     <li><Link href="/materials">Ceramic Materials &amp; Lab</Link></li>
                     <li><Link href="/reviews">Dental Reviews</Link></li>
-                    <li><Link href="/courses">Dental Courses</Link></li>
-                    <li><Link href="/gallery">Smile Gallery</Link></li>
+                    <li><Link href="/blog">Dental Blog</Link></li>
                     <li><Link href="/contact">Contact</Link></li>
                   </ul>
                 </div>
