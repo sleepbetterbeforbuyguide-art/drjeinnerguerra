@@ -53,7 +53,7 @@ export default function Header({
                       <li><Link href="/services">All Services</Link></li>
                     </ul>
                   </li>
-                  <li><Link className="menu-item" href="/dentists">Dr. Guerra &amp; Team</Link></li>
+                  <li><Link className="menu-item" href="/dentists">Dr. Jeinner Guerra</Link></li>
                   <li>
                     <Link className="menu-item" href="/about">About</Link>
                     <ul>
