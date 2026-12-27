@@ -109,7 +109,7 @@ export default function Home() {
           </div>
 
           <div className="mh-800">
-            <div className="swiper wow scaleIn">
+            <div className="swiper">
               <div className="swiper-wrapper">
                 <div className="swiper-slide">
                   <div className="swiper-inner relative overflow-hidden">
@@ -176,13 +176,13 @@ export default function Home() {
             <div className="col-lg-6">
               <div className="row g-4">
                 <div className="col-6">
-                  <div className="rounded-1 overflow-hidden wow zoomIn">
+                  <div className="rounded-1 overflow-hidden">
                     <img
                       src="/images/misc/p1.webp"
                       width={580}
                       height={783}
                       decoding="async"
-                      className="w-100 wow scaleIn"
+                      className="w-100"
                       style={{ height: 'auto' }}
                       alt="Comprehensive oral exam and patient consultation"
                     />
@@ -190,13 +190,13 @@ export default function Home() {
                 </div>
                 <div className="col-6">
                   <div className="spacer-single sm-hide"></div>
-                  <div className="rounded-1 overflow-hidden wow zoomIn" data-wow-delay=".2s">
+                  <div className="rounded-1 overflow-hidden">
                     <img
                       src="/images/misc/p2.webp"
                       width={580}
                       height={783}
                       decoding="async"
-                      className="w-100 wow scaleIn"
+                      className="w-100"
                       style={{ height: 'auto' }}
                       alt="Gentle dental checkup for family and cosmetic care"
                     />
@@ -207,10 +207,10 @@ export default function Home() {
 
             <div className="col-lg-6">
               <div className="me-lg-3">
-                <div className="subtitle s2 mb-3 wow fadeInUp" data-wow-delay=".0s">Patient-First Dentistry</div>
-                <h2 className="wow fadeInUp" data-wow-delay=".2s">{siteConfig.aboutHeadline}</h2>
-                <p className="wow fadeInUp" data-wow-delay=".4s">{siteConfig.aboutSummary}</p>
-                <ul className="ul-check text-dark cols-2 fw-600 mb-4 wow fadeInUp" data-wow-delay=".6s">
+                <div className="subtitle s2 mb-3">Patient-First Dentistry</div>
+                <h2>{siteConfig.aboutHeadline}</h2>
+                <p>{siteConfig.aboutSummary}</p>
+                <ul className="ul-check text-dark cols-2 fw-600 mb-4">
                   <li>Exams, Cleanings &amp; X-Rays</li>
                   <li>Veneers, Bonding &amp; Whitening</li>
                   <li>Implants, Crowns &amp; Aligners</li>
@@ -232,9 +232,9 @@ export default function Home() {
         <div className="container">
           <div className="row g-4 justify-content-center mb-5">
             <div className="col-lg-8 text-center">
-              <div className="subtitle wow fadeInUp mb-2">Comprehensive Dental Services</div>
-              <h2 className="wow fadeInUp" data-wow-delay=".1s">Complete Care From Preventive Cleanings to Full Smiles</h2>
-              <p className="mb-0 text-muted wow fadeInUp" data-wow-delay=".2s">
+              <div className="subtitle mb-2">Comprehensive Dental Services</div>
+              <h2>Complete Care From Preventive Cleanings to Full Smiles</h2>
+              <p className="mb-0 text-muted">
                 Explore every treatment, specialty unit, nutrition resource, and clinician product review we offer under one coordinated practice.
               </p>
             </div>
@@ -341,9 +341,9 @@ export default function Home() {
         <div className="container">
           <div className="row gy-4 gx-5 align-items-center">
             <div className="col-lg-6">
-              <div className="subtitle id-color wow fadeInUp" data-wow-delay=".0s">Why Patients Choose Our Practice</div>
-              <h2 className="wow fadeInUp" data-wow-delay=".2s">Modern Diagnostics, Clear Plans &amp; Evidence-Based Care</h2>
-              <p className="wow fadeInUp" data-wow-delay=".4s">
+              <div className="subtitle id-color">Why Patients Choose Our Practice</div>
+              <h2>Modern Diagnostics, Clear Plans &amp; Evidence-Based Care</h2>
+              <p>
                 Whether you are booking a child&apos;s first dental checkup, deep periodontal cleaning, urgent tooth repair, or custom porcelain veneers, we combine conservative clinical care with clear, jargon-free guidance.
               </p>
 
@@ -383,26 +383,26 @@ export default function Home() {
             <div className="col-lg-6">
               <div className="row g-4 align-items-center">
                 <div className="col-6 text-end">
-                  <div className="w-80 rounded-1 overflow-hidden mb-25 wow zoomIn d-inline-block">
+                  <div className="w-80 rounded-1 overflow-hidden mb-25 d-inline-block">
                     <img
                       src="/images/homepage/veneers-shade-guide.webp"
                       width={760}
                       height={428}
                       loading="lazy"
                       decoding="async"
-                      className="w-100 wow scaleIn"
+                      className="w-100"
                       style={{ aspectRatio: '4 / 3', height: 'auto', objectFit: 'cover' }}
                       alt="Dr. Jeinner Guerra matching porcelain veneer shades for a patient"
                     />
                   </div>
-                  <div className="w-100 rounded-1 overflow-hidden mb-25 wow zoomIn d-inline-block">
+                  <div className="w-100 rounded-1 overflow-hidden mb-25 d-inline-block">
                     <img
                       src="/images/homepage/digital-smile-scan.webp"
                       width={760}
                       height={428}
                       loading="lazy"
                       decoding="async"
-                      className="w-100 wow scaleIn"
+                      className="w-100"
                       style={{ aspectRatio: '4 / 3', height: 'auto', objectFit: 'cover' }}
                       alt="Dr. Jeinner Guerra performing a 3D intraoral dental scan"
                     />
@@ -410,14 +410,14 @@ export default function Home() {
                 </div>
 
                 <div className="col-6">
-                  <div className="w-100 rounded-1 overflow-hidden mb-25 wow zoomIn d-inline-block">
+                  <div className="w-100 rounded-1 overflow-hidden mb-25 d-inline-block">
                     <img
                       src="/images/homepage/smiling-patient.webp"
                       width={760}
                       height={428}
                       loading="lazy"
                       decoding="async"
-                      className="w-100 wow scaleIn"
+                      className="w-100"
                       style={{ aspectRatio: '4 / 5', height: 'auto', objectFit: 'cover', objectPosition: 'center top' }}
                       alt="Dr. Jeinner Guerra in clinical dental coat"
                     />
@@ -493,9 +493,9 @@ export default function Home() {
         <div className="container">
           <div className="row">
             <div className="col-lg-8 offset-lg-2 text-center">
-              <div className="subtitle wow fadeInUp mb-2">Your Visit, Simplified</div>
-              <h2 className="wow fadeInUp" data-wow-delay=".2s">How Your Care Plan Works From Day One</h2>
-              <p className="wow fadeInUp">Every preventive, cosmetic, restorative, or periodontal treatment follows a structured four-step clinical protocol.</p>
+              <div className="subtitle mb-2">Your Visit, Simplified</div>
+              <h2>How Your Care Plan Works From Day One</h2>
+              <p>Every preventive, cosmetic, restorative, or periodontal treatment follows a structured four-step clinical protocol.</p>
               <div className="spacer-single"></div>
             </div>
           </div>
@@ -556,9 +556,9 @@ export default function Home() {
         <div className="container">
           <div className="row g-4 justify-content-center">
             <div className="col-lg-8 text-center">
-              <div className="subtitle id-color wow fadeInUp mb-2">Patient Education Library</div>
-              <h2 className="wow fadeInUp" data-wow-delay=".2s">Latest Dental Health, Veneer &amp; Probiotic Guides</h2>
-              <p className="col-lg-10 mx-auto mb-0 wow fadeInUp">Practical clinical articles helping patients understand daily oral hygiene, restorations, and supplement safety.</p>
+              <div className="subtitle id-color mb-2">Patient Education Library</div>
+              <h2>Latest Dental Health, Veneer &amp; Probiotic Guides</h2>
+              <p className="col-lg-10 mx-auto mb-0">Practical clinical articles helping patients understand daily oral hygiene, restorations, and supplement safety.</p>
               <div className="spacer-single"></div>
             </div>
           </div>

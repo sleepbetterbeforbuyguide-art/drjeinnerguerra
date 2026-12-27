@@ -59,24 +59,34 @@ header.header-mobile:not(.header-light).smaller {
 }
 
 @media (min-width: 993px) {
-  header.header-light:not(.smaller) .logo-main {
+  header.header-light:not(.smaller) .logo-main,
+  header.scroll-light:not(.smaller) .logo-main {
     display: inline-block !important;
   }
   header.header-light:not(.smaller) .logo-scroll,
-  header.header-light:not(.smaller) .logo-2 {
+  header.header-light:not(.smaller) .logo-2,
+  header.scroll-light:not(.smaller) .logo-scroll,
+  header.scroll-light:not(.smaller) .logo-2 {
     display: none !important;
   }
-  header.header-light.smaller .logo-main {
+  header.header-light.smaller .logo-main,
+  header.scroll-light.smaller .logo-main {
     display: none !important;
   }
-  header.header-light.smaller .logo-scroll {
+  header.header-light.smaller .logo-scroll,
+  header.scroll-light.smaller .logo-scroll,
+  header.scroll-light.smaller .logo-2 {
     display: inline-block !important;
   }
 }
 
-/* Eliminate preloader LCP delay completely */
+/* Eliminate preloader and wow.js hidden-paint delay completely */
 #de-loader {
   display: none !important;
+}
+
+.wow {
+  visibility: visible !important;
 }
 
 /* Guarantee visible buttons across all light & dark sections on desktop and mobile */
@@ -151,15 +161,31 @@ a.btn-main.fx-slide:before {
   display: none !important;
 }
 
-/* Keep .btn-plus labels readable and accessible at all times (desktop & mobile) */
+/* Keep .btn-plus labels readable and unclipped at all times (desktop & mobile) */
 .btn-plus {
   max-width: 100% !important;
   width: auto !important;
+  height: auto !important;
+  min-height: 36px !important;
+  padding: 6px 14px 6px 34px !important;
+  text-align: left !important;
   color: #10244b !important;
+  overflow: visible !important;
+  line-height: 1.35 !important;
+}
+
+.btn-plus i {
+  left: 12px !important;
 }
 
 .btn-plus span {
   opacity: 1 !important;
+  margin-left: 0 !important;
+  padding-right: 0 !important;
+  line-height: 1.35 !important;
+  white-space: normal !important;
+  overflow: visible !important;
+  text-overflow: unset !important;
 }
 
 /* Override Dentia template bug where .d-flex sets white-space: nowrap globally */
