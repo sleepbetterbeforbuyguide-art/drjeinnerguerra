@@ -9,7 +9,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [
     '/',
     '/about/',
-    '/dentists/',
     '/services/',
     '/services/general-dentistry/',
     '/services/cosmetic-dentistry/',

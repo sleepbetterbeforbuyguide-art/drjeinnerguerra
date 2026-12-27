@@ -58,7 +58,6 @@ export default function Header({
                       <li><Link href="/services">All Dental Services</Link></li>
                     </ul>
                   </li>
-                  <li><Link className="menu-item" href="/dentists">Dr. Jeinner Guerra</Link></li>
                   <li><Link className="menu-item" href="/about">About</Link></li>
                   <li><Link className="menu-item" href="/reviews">Reviews</Link></li>
                   <li><Link className="menu-item" href="/blog">Blog</Link></li>
