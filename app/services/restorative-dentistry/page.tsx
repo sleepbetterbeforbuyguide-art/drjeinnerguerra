@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import JsonLd from '@/components/JsonLd';
+import ServiceIncludedChecklist from '@/components/ServiceIncludedChecklist';
 import { buildBreadcrumbSchema, buildPageMetadata, buildServiceSchema } from '@/lib/seo';
 
 export const metadata = buildPageMetadata({
@@ -270,6 +271,8 @@ export default function RestorativeDentistry() {
           </div>
         </div>
       </section>
+
+      <ServiceIncludedChecklist categorySlug="restorative-dentistry" />
 
       <section className="bg-color text-light pt-50 pb-50">
         <div className="container">

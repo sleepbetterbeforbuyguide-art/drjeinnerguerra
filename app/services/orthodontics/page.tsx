@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import JsonLd from '@/components/JsonLd';
+import ServiceIncludedChecklist from '@/components/ServiceIncludedChecklist';
 import { buildBreadcrumbSchema, buildPageMetadata, buildServiceSchema } from '@/lib/seo';
 
 export const metadata = buildPageMetadata({
@@ -253,7 +254,7 @@ export default function Orthodontics() {
 
                     <div className="item">
                       <i className="icofont-quote-left id-color fs-40 mb-4 wow fadeInUp"></i>
-                      <h3 className="mb-4 wow fadeInUp fs-32">Dr. [Name] explained everything clearly and made me feel at ease about getting braces as an adult. So glad I went for it!</h3>
+                      <h3 className="mb-4 wow fadeInUp fs-32">Dr. Jeinner Guerra explained everything clearly and made me feel at ease about getting braces as an adult. So glad I went for it!</h3>
                       <span className="wow fadeInUp">Samantha L.</span>
                     </div>
 
@@ -316,6 +317,8 @@ export default function Orthodontics() {
           </div>
         </div>
       </section>
+
+      <ServiceIncludedChecklist categorySlug="orthodontics" />
 
       <section className="bg-color text-light pt-50 pb-50">
         <div className="container">

@@ -14,9 +14,9 @@
 ## Core Pages
 - [Homepage](https://drjeinnerguerra.com/): Overview of minimally invasive porcelain veneers, Digital Smile Design, oral rehabilitation, and USA patient education.
 - [About Dr. Jeinner Guerra](https://drjeinnerguerra.com/about/): Clinical background, enamel-preservation philosophy, and bilingual international patient care.
-- [Our Services](https://drjeinnerguerra.com/services/): Full scope of cosmetic, restorative, general, preventive, and orthodontic dental treatments.
-- [Cosmetic Dentistry](https://drjeinnerguerra.com/services/cosmetic-dentistry/): Minimal-prep porcelain veneers (lentes cerámicos), Digital Smile Design, and teeth whitening.
-- [Restorative Dentistry](https://drjeinnerguerra.com/services/restorative-dentistry/): Full-mouth oral rehabilitation, bite stabilization, crowns, and implant restorations.
+- [Dental Services](https://drjeinnerguerra.com/services/): General dentistry, cosmetic dentistry, restorative dentistry, orthodontics, gum & periodontal care, pediatric dentistry, oral surgery & emergency care, oral health & wellness, dental nutrition, and product reviews.
+- [Cosmetic Dentistry](https://drjeinnerguerra.com/services/cosmetic-dentistry/): Minimal-prep porcelain veneers (lentes cerámicos), whitening, bonding, gum contouring, and enamel restoration.
+- [Restorative Dentistry](https://drjeinnerguerra.com/services/restorative-dentistry/): Dental implants, crowns, bridges, dentures, full mouth reconstruction, inlays and onlays.
 - [Materials & Ceramic Lab](https://drjeinnerguerra.com/materials/): E.max lithium disilicate vs. zirconia ceramics and in-house Porcelainveneers LAB S.A.S. craftsmanship.
 - [Dental Supplement Reviews](https://drjeinnerguerra.com/reviews/): Dentist-evaluated oral health supplement reviews covering clinical evidence and porcelain veneer/enamel safety.
 - [ProDentim Dentist Review](https://drjeinnerguerra.com/reviews/prodentim-reviews/): Comprehensive dentist review of ProDentim (3.5B CFU oral probiotic, ingredients, veneer safety, side effects, pricing, and 60-day guarantee).

@@ -31,11 +31,16 @@ Our practice integrates directly with **Porcelainveneers LAB S.A.S.**, combining
 ---
 
 ## 3. Clinical Services (`/services/`)
-- **Cosmetic Dentistry (`/services/cosmetic-dentistry/`):** Ultra-thin E.max porcelain veneers (*lentes cerámicos*), Digital Smile Design (DSD), professional whitening, and minimally invasive aesthetic bonding.
-- **Restorative Dentistry (`/services/restorative-dentistry/`):** Full-mouth oral rehabilitation, zirconia crowns and bridges, ceramic onlays, and implant-supported restorations for worn or structurally compromised teeth.
-- **General Dentistry (`/services/general-dentistry/`):** Comprehensive exams, digital X-rays/CBCT diagnostics, hygienic cleanings, and foundational cavity care.
-- **Preventive Dentistry (`/services/preventive-dentistry/`):** Periodontal maintenance, custom occlusal nightguards to protect ceramics against nighttime grinding, and long-term hygiene protocols.
-- **Orthodontics (`/services/orthodontics/`):** Tooth alignment and bite leveling when pre-veneer orthodontic movement improves enamel conservation.
+- **General Dentistry (`/services/general-dentistry/`):** Comprehensive dental exams, professional teeth cleaning, digital X-rays, cavity fillings, root canal treatment, tooth extractions, preventive care, fluoride treatments, and dental sealants.
+- **Cosmetic Dentistry (`/services/cosmetic-dentistry/`):** Professional teeth whitening, porcelain veneers (*lentes cerámicos*), smile makeovers, cosmetic dental bonding, gum contouring, tooth reshaping, and dental enamel restoration.
+- **Restorative Dentistry (`/services/restorative-dentistry/`):** Dental implants, crowns, bridges, dentures, full mouth reconstruction, tooth-colored fillings, and ceramic inlays and onlays.
+- **Orthodontic Services (`/services/orthodontics/`):** Invisalign & clear aligners, traditional braces, teeth straightening, bite correction, overbite & underbite treatment, and retainers.
+- **Gum & Periodontal Care (`/services/gum-periodontal-care/`):** Gingivitis treatment, periodontitis treatment, deep teeth cleaning, scaling & root planing, gum recession treatment, gum disease prevention, and periodontal surgery.
+- **Pediatric Dentistry (`/services/pediatric-dentistry/`):** Children's dental checkups, cavity treatment, baby teeth care, fluoride treatments, dental sealants, and pediatric preventive dentistry.
+- **Oral Surgery & Emergency Care (`/services/oral-surgery-emergency-care/`):** Wisdom teeth removal, tooth extractions, emergency dental care, broken tooth treatment, dental abscess treatment, oral surgery, and impacted tooth treatment.
+- **Oral Health & Wellness (`/services/oral-health-wellness/`):** Bad breath treatment, sensitive teeth treatment, dry mouth management, enamel protection, oral hygiene consultation, nutritional guidance, and preventive education.
+- **Dental Health & Nutrition (`/services/dental-health-nutrition/`):** Vitamins & minerals for dental health, calcium and vitamin D, nutrition for healthy gums, oral-health foods, oral probiotics education, supplement safety & research, and evidence-based recommendations.
+- **Dental Products & Reviews (`/services/dental-products-reviews/`):** Electric toothbrush reviews, water flosser reviews, toothpaste comparisons, mouthwash reviews, oral probiotic reviews, dental supplement reviews, teeth whitening reviews, and product comparisons.
 
 ---
 

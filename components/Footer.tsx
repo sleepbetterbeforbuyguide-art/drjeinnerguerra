@@ -43,12 +43,16 @@ export default function Footer() {
                 <div className="widget">
                   <h2 className="footer-heading">Treatments</h2>
                   <ul>
-                    <li><Link href="/services/cosmetic-dentistry">Porcelain Veneers</Link></li>
-                    <li><Link href="/services/restorative-dentistry">Oral Rehabilitation</Link></li>
                     <li><Link href="/services/general-dentistry">General Dentistry</Link></li>
-                    <li><Link href="/services/orthodontics">Orthodontics</Link></li>
-                    <li><Link href="/services/preventive-dentistry">Preventive Care</Link></li>
-                    <li><Link href="/materials">E.max &amp; Zirconia</Link></li>
+                    <li><Link href="/services/cosmetic-dentistry">Cosmetic Dentistry</Link></li>
+                    <li><Link href="/services/restorative-dentistry">Restorative Dentistry</Link></li>
+                    <li><Link href="/services/orthodontics">Orthodontic Services</Link></li>
+                    <li><Link href="/services/gum-periodontal-care">Gum &amp; Periodontal Care</Link></li>
+                    <li><Link href="/services/pediatric-dentistry">Pediatric Dentistry</Link></li>
+                    <li><Link href="/services/oral-surgery-emergency-care">Oral Surgery &amp; Emergency</Link></li>
+                    <li><Link href="/services/oral-health-wellness">Oral Health &amp; Wellness</Link></li>
+                    <li><Link href="/services/dental-health-nutrition">Dental Health &amp; Nutrition</Link></li>
+                    <li><Link href="/services">All Dental Services</Link></li>
                   </ul>
                 </div>
               </div>
