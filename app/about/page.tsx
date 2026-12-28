@@ -6,11 +6,11 @@ import { siteConfig } from '@/lib/siteConfig';
 export const metadata = buildPageMetadata({
   title: 'About Dr. Jeinner Guerra — Cosmetic Dentist & Lab Director',
   description:
-    'Meet Dr. Jeinner Guerra (@odjeinnerguerra): clinical instructor at Biodentium Academy, Porcelainveneers LAB S.A.S. leader, and cosmetic & restorative dentist.',
+    'Meet Dr. Jeinner Guerra (@dr.jinner.guerra): clinical instructor at Biodentium Academy, Porcelainveneers LAB S.A.S. leader, and cosmetic & restorative dentist.',
   path: '/about',
   keywords: [
     'About Dr. Jeinner Guerra',
-    'odjeinnerguerra cosmetic dentist',
+    'dr.jinner.guerra cosmetic dentist',
     'Porcelainveneers LAB S.A.S.',
     'Biodentium Academy instructor',
     'minimally invasive porcelain veneers',
@@ -108,6 +108,16 @@ export default function About() {
                     >
                       <i className="fa-brands fa-instagram"></i>
                       <span>{siteConfig.instagramHandle}</span>
+                    </a>
+                    <a
+                      href={siteConfig.facebookUrl}
+                      target="_blank"
+                      rel="nofollow noopener noreferrer"
+                      className="btn-plus"
+                      aria-label="Follow Dr. Jeinner Guerra on Facebook"
+                    >
+                      <i className="fa-brands fa-facebook-f"></i>
+                      <span>Facebook</span>
                     </a>
                     <a
                       href={siteConfig.whatsappUrl}

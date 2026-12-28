@@ -69,6 +69,39 @@ export default function Contact() {
                   <div className="fw-bold text-dark"><i className="icofont-envelope me-2 id-color-2"></i>Email</div>
                   <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>
                 </div>
+
+                <div className="col-lg-12">
+                  <div className="fw-bold text-dark mb-2">Social Channels</div>
+                  <div className="d-flex flex-wrap gap-2">
+                    <a
+                      href={siteConfig.instagramUrl}
+                      target="_blank"
+                      rel="nofollow noopener noreferrer"
+                      className="btn-plus"
+                    >
+                      <i className="fa-brands fa-instagram"></i>
+                      <span>{siteConfig.instagramHandle}</span>
+                    </a>
+                    <a
+                      href={siteConfig.facebookUrl}
+                      target="_blank"
+                      rel="nofollow noopener noreferrer"
+                      className="btn-plus"
+                    >
+                      <i className="fa-brands fa-facebook-f"></i>
+                      <span>Facebook Page</span>
+                    </a>
+                    <a
+                      href={siteConfig.whatsappUrl}
+                      target="_blank"
+                      rel="nofollow noopener noreferrer"
+                      className="btn-plus"
+                    >
+                      <i className="fa-brands fa-whatsapp"></i>
+                      <span>WhatsApp</span>
+                    </a>
+                  </div>
+                </div>
               </div>
 
             </div>

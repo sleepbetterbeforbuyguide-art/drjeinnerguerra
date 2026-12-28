@@ -92,7 +92,7 @@ export function buildPublisherSchema() {
     },
     email: siteConfig.email,
     telephone: siteConfig.phone,
-    sameAs: [siteConfig.instagramUrl],
+    sameAs: [siteConfig.instagramUrl, siteConfig.facebookUrl],
     address: {
       '@type': 'PostalAddress',
       streetAddress:

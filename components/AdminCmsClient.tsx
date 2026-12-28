@@ -33,6 +33,7 @@ interface SiteSettingsDraft {
   phone: string;
   whatsappUrl: string;
   instagramUrl: string;
+  facebookUrl?: string;
   address: string;
   hours: string;
   languages: string;
@@ -846,6 +847,22 @@ export default function AdminCmsClient() {
                 className="form-control"
                 value={settings.email}
                 onChange={(e) => setSettings({ ...settings, email: e.target.value })}
+              />
+            </div>
+            <div className="col-md-6">
+              <label className="fw-600 fs-13 mb-1">Instagram URL</label>
+              <input
+                className="form-control"
+                value={settings.instagramUrl}
+                onChange={(e) => setSettings({ ...settings, instagramUrl: e.target.value })}
+              />
+            </div>
+            <div className="col-md-6">
+              <label className="fw-600 fs-13 mb-1">Facebook URL</label>
+              <input
+                className="form-control"
+                value={settings.facebookUrl || ''}
+                onChange={(e) => setSettings({ ...settings, facebookUrl: e.target.value })}
               />
             </div>
             <div className="col-12">

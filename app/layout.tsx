@@ -86,7 +86,7 @@ const clinicJsonLd = {
           { "@type": "Offer", itemOffered: { "@type": "Service", name: "E.max & Zirconia Ceramic Lab Restorations" } },
         ],
       },
-      sameAs: [siteConfig.instagramUrl],
+      sameAs: [siteConfig.instagramUrl, siteConfig.facebookUrl],
     },
     {
       "@type": "Person",
@@ -99,7 +99,7 @@ const clinicJsonLd = {
         { "@type": "Organization", name: "Biodentium Academy" },
       ],
       knowsLanguage: ["English", "Spanish"],
-      sameAs: [siteConfig.instagramUrl],
+      sameAs: [siteConfig.instagramUrl, siteConfig.facebookUrl],
       knowsAbout: [
         "Porcelain Veneers",
         "Lentes Cerámicos",
@@ -259,6 +259,7 @@ export default function RootLayout({
 
                 <div className="social-icons">
                     <a href={siteConfig.instagramUrl} target="_blank" rel="nofollow noopener noreferrer" aria-label="Instagram" title="Instagram"><i className="fa-brands fa-instagram"></i><span className="visually-hidden">Instagram</span></a>
+                    <a href={siteConfig.facebookUrl} target="_blank" rel="nofollow noopener noreferrer" aria-label="Facebook" title="Facebook"><i className="fa-brands fa-facebook-f"></i><span className="visually-hidden">Facebook</span></a>
                     <a href={siteConfig.whatsappUrl} target="_blank" rel="nofollow noopener noreferrer" aria-label="WhatsApp" title="WhatsApp"><i className="fa-brands fa-whatsapp"></i><span className="visually-hidden">WhatsApp</span></a>
                     <Link href="/contact" aria-label="Contact Dr. Jeinner Guerra" title="Contact Dr. Jeinner Guerra"><i className="fa-solid fa-envelope"></i><span className="visually-hidden">Contact</span></Link>
                     <Link href="/booking" aria-label="Book Appointment" title="Book Appointment"><i className="fa-regular fa-calendar-check"></i><span className="visually-hidden">Book Appointment</span></Link>
