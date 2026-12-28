@@ -154,7 +154,7 @@ export default function BlogArticleView({ post }: { post: BlogPost }) {
               <div className="widget widget-text">
                 <h2 className="h4">About Dr. Jeinner Guerra</h2>
                 <p>
-                  Dr. Jeinner Guerra ({siteConfig.instagramHandle}) specializes in ultra-thin porcelain veneers (lentes cerámicos), Digital Smile Design, and oral rehabilitation—supporting patients from the USA and worldwide in English and Español.
+                  Led by Dr. Jeinner Guerra ({siteConfig.instagramHandle}), our dental practice offers general, cosmetic, restorative, orthodontic, gum, pediatric, and emergency dental care—paired with oral health nutrition education and honest product reviews.
                 </p>
               </div>
 

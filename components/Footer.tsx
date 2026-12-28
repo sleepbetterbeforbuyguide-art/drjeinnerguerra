@@ -13,7 +13,7 @@ export default function Footer() {
             </div>
             <div className="spacer-20"></div>
             <p>
-              Dr. Jeinner Guerra ({siteConfig.instagramHandle}) specializes in minimally invasive porcelain veneers (lentes cerámicos), Digital Smile Design, and comprehensive oral rehabilitation—delivering natural, confident smiles in English and Español.
+              Led by {siteConfig.brandName} ({siteConfig.instagramHandle}), our dental practice provides comprehensive general, cosmetic, restorative, orthodontic, periodontal, pediatric, and emergency dental care—paired with oral wellness education, nutrition guidance, and honest product reviews.
             </p>
 
             <div className="social-icons mb-sm-30">

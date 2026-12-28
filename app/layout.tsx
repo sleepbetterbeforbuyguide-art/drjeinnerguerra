@@ -255,7 +255,7 @@ export default function RootLayout({
                 <div className="spacer-30-line"></div>
 
                 <div className="drawer-heading">About Dr. Jeinner Guerra</div>
-                <p>Led by Dr. Jeinner Guerra ({siteConfig.instagramHandle}), our practice is renowned for minimally invasive porcelain veneers, Digital Smile Design, and aesthetic oral rehabilitation—welcoming patients from the USA and worldwide.</p>
+                <p>Led by Dr. Jeinner Guerra ({siteConfig.instagramHandle}), our practice delivers general, cosmetic, restorative, orthodontic, periodontal, pediatric, and urgent dental care alongside evidence-based nutrition and oral care reviews.</p>
 
                 <div className="social-icons">
                     <a href={siteConfig.instagramUrl} target="_blank" rel="nofollow noopener noreferrer" aria-label="Instagram" title="Instagram"><i className="fa-brands fa-instagram"></i><span className="visually-hidden">Instagram</span></a>
