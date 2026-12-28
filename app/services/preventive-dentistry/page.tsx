@@ -155,8 +155,8 @@ export default function PreventiveDentistry() {
                       <img src="/images/ui/check-white.png" className="w-100" alt="" />
                     </span>
                     <div className="ps-90">
-                      <h3 className="h5">Bilingual Records</h3>
-                      <p className="mb-0">Clear English and Spanish home-care instructions coordinated for traveling US patients.</p>
+                      <h3 className="h5">Written Aftercare Guides</h3>
+                      <p className="mb-0">Clear English home-care instructions coordinated for every preventive and cosmetic patient.</p>
                     </div>
                   </div>
                 </div>
@@ -238,7 +238,7 @@ export default function PreventiveDentistry() {
           <div className="row g-4 align-items-center">
             <div className="col-md-9">
               <h3 className="mb-0 fs-32">Protect Your Smile Long-Term</h3>
-              <p className="mb-0">Schedule a preventive evaluation, veneer checkup, or custom nightguard fitting with our bilingual team.</p>
+              <p className="mb-0">Schedule a preventive evaluation, veneer checkup, or custom nightguard fitting with our clinical team.</p>
             </div>
             <div className="col-lg-3 text-lg-end">
               <Link className="btn-main fx-slide btn-line" href="/booking"><span>Book Consultation</span></Link>

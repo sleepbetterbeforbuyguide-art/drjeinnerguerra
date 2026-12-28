@@ -55,7 +55,7 @@ const clinicJsonLd = {
       email: siteConfig.email,
       priceRange: "$$$",
       medicalSpecialty: ["Cosmetic Dentistry", "Prosthodontics", "Oral Rehabilitation"],
-      availableLanguage: ["English", "Spanish"],
+      availableLanguage: ["English"],
       knowsLanguage: ["en", "es"],
       areaServed: [
         { "@type": "Country", name: "United States" },
@@ -80,7 +80,7 @@ const clinicJsonLd = {
         "@type": "OfferCatalog",
         name: "Cosmetic & Restorative Dental Treatments",
         itemListElement: [
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Ultra-Thin Porcelain Veneers (Lentes Cerámicos)" } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Ultra-Thin Porcelain Veneers" } },
           { "@type": "Offer", itemOffered: { "@type": "Service", name: "Digital Smile Design (3D Mock-Up Preview)" } },
           { "@type": "Offer", itemOffered: { "@type": "Service", name: "Oral Rehabilitation & Bite Stabilization" } },
           { "@type": "Offer", itemOffered: { "@type": "Service", name: "E.max & Zirconia Ceramic Lab Restorations" } },
@@ -98,11 +98,11 @@ const clinicJsonLd = {
         { "@type": "Organization", name: "Porcelainveneers LAB S.A.S." },
         { "@type": "Organization", name: "Biodentium Academy" },
       ],
-      knowsLanguage: ["English", "Spanish"],
+      knowsLanguage: ["English"],
       sameAs: [siteConfig.instagramUrl, siteConfig.facebookUrl],
       knowsAbout: [
         "Porcelain Veneers",
-        "Lentes Cerámicos",
+        "Ultra-Thin Porcelain Veneers",
         "Digital Smile Design",
         "E.max Lithium Disilicate",
         "Zirconia Oral Rehabilitation",
@@ -122,7 +122,7 @@ export const metadata: Metadata = {
   keywords: [
     "Dr. Jeinner Guerra",
     "porcelain veneers",
-    "lentes cerámicos",
+    "ultra-thin porcelain veneers",
     "Digital Smile Design",
     "E.max porcelain veneers",
     "oral rehabilitation",
@@ -237,7 +237,7 @@ export default function RootLayout({
 
                 <div className="drawer-heading">Signature Treatments</div>
                 <ul className="ul-check">
-                    <li><Link href="/services/cosmetic-dentistry">Porcelain Veneers (Lentes Cerámicos)</Link></li>
+                    <li><Link href="/services/cosmetic-dentistry">Ultra-Thin Porcelain Veneers</Link></li>
                     <li><Link href="/services/cosmetic-dentistry">Digital Smile Design</Link></li>
                     <li><Link href="/services/restorative-dentistry">Oral Rehabilitation</Link></li>
                     <li><Link href="/services/general-dentistry">General Dentistry</Link></li>
@@ -247,7 +247,7 @@ export default function RootLayout({
 
                 <div className="spacer-30-line"></div>
 
-                <div className="drawer-heading">Contact &amp; Concierge</div>
+                <div className="drawer-heading">Contact &amp; Scheduling</div>
                 <div><i className="icofont-clock-time me-2 op-5"></i>{siteConfig.hours} ({siteConfig.languages})</div>
                 <div><i className="icofont-location-pin me-2 op-5"></i>{siteConfig.address}</div>
                 <div><i className="icofont-envelope me-2 op-5"></i>{siteConfig.email}</div>

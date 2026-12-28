@@ -53,7 +53,7 @@ export default function BookingForm() {
       {status === 'success' ? (
         <div id="success_message_col" className="success p-40 h-100" style={{ display: 'block' }}>
           <h2 className="h3">Consultation Request Received</h2>
-          <p>Thank you for reaching out to Dr. Jeinner Guerra&apos;s dental concierge team. We will confirm your appointment shortly.</p>
+          <p>Thank you for reaching out to Dr. Jeinner Guerra&apos;s patient support team. We will confirm your appointment shortly.</p>
           <button
             type="button"
             className="btn-main"
@@ -67,11 +67,11 @@ export default function BookingForm() {
           <div className="row g-4">
             <div className="col-lg-12">
               <h2 className="h3 mb-3"><i className="fa fa-envelope-o id-color me-2"></i> Book Your Smile Consultation</h2>
-              <p>Schedule your in-person or international virtual consultation with Dr. Jeinner Guerra&apos;s team (English &amp; Español).</p>
+              <p>Schedule your in-person or international virtual consultation with Dr. Jeinner Guerra&apos;s team.</p>
               <div className="relative">
                 <select name="service" id="service" className="form-control" defaultValue="" required>
                   <option disabled value="">Select Treatment</option>
-                  <option value="Porcelain Veneers (Lentes Cerámicos)">Porcelain Veneers (Lentes Cerámicos)</option>
+                  <option value="Ultra-Thin Porcelain Veneers">Ultra-Thin Porcelain Veneers</option>
                   <option value="Digital Smile Design">Digital Smile Design</option>
                   <option value="Oral Rehabilitation">Oral Rehabilitation</option>
                   <option value="Cosmetic Dentistry & Whitening">Cosmetic Dentistry &amp; Whitening</option>

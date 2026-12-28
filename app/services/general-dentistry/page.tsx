@@ -6,12 +6,12 @@ import { buildBreadcrumbSchema, buildPageMetadata, buildServiceSchema } from '@/
 export const metadata = buildPageMetadata({
   title: 'General Dentistry — Digital Diagnostics & Foundational Care',
   description:
-    'Digital X-rays, intraoral diagnostics, biocompatible restorations, and routine dental checkups in Barranquilla with bilingual care in English and Español.',
+    'Digital X-rays, intraoral diagnostics, biocompatible restorations, and routine dental checkups in English with Dr. Jeinner Guerra.',
   path: '/services/general-dentistry',
   keywords: [
-    'general dentistry Barranquilla',
+    'general dentistry checkups',
     'digital dental diagnostics CBCT',
-    'bilingual dentist Colombia',
+    'preventive family dentist',
   ],
 });
 
@@ -192,7 +192,7 @@ export default function GeneralDentistry() {
                     Do you assist USA & international patients in English?
                   </div>
                   <div className="accordion-section-content" id="accordion-a3">
-                    Yes. Our bilingual clinical and concierge team communicates fluently in English and Español, coordinating virtual pre-evaluations before you travel.
+                    Yes. Our English-speaking clinical and support team coordinates virtual pre-evaluations before you travel.
                   </div>
                   <div className="accordion-section-title" data-tab="#accordion-a4">
                     What are my options for replacing missing teeth?

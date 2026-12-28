@@ -60,7 +60,7 @@ export default function Footer() {
           </div>
           <div className="col-lg-4 col-sm-6 order-lg-2 order-sm-1">
             <div className="widget">
-              <h2 className="footer-heading">Contact &amp; Concierge</h2>
+              <h2 className="footer-heading">Contact &amp; Scheduling</h2>
               <div className="fw-bold text-white"><i className="icofont-location-pin me-2 id-color"></i>Clinic &amp; International Care</div>
               {siteConfig.address}
 

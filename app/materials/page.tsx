@@ -89,7 +89,7 @@ export default function MaterialsPage() {
                   E.max is an all-ceramic glass-ceramic system prized for exceptional optical translucency. Porcelain can be hand-layered over the framework to replicate natural enamel depth, subtle opalescence, and lifelike edge light transmission.
                 </p>
                 <ul className="ul-check mb-4">
-                  <li>Ideal for ultra-thin porcelain veneers (lentes cerámicos)</li>
+                  <li>Ideal for ultra-thin porcelain veneers</li>
                   <li>Minimal-prep enamel bonding with high stain resistance</li>
                   <li>Seamless match alongside natural surrounding teeth</li>
                 </ul>
@@ -103,7 +103,7 @@ export default function MaterialsPage() {
             <div className="col-lg-6">
               <div className="bg-white p-40 rounded-1 h-100">
                 <div className="subtitle id-color mb-2">Strength &amp; Oral Rehabilitation</div>
-                <h3 className="mb-3">Zirconia (Zirconio)</h3>
+                <h3 className="mb-3">Zirconia Ceramic</h3>
                 <p>
                   Zirconia is a high-strength white crystalline ceramic engineered for heavy chewing loads without any metal substructure. It serves as the premier restorative material for posterior crowns, fixed bridges, and full-mouth oral rehabilitation.
                 </p>

@@ -127,7 +127,7 @@ export default function About() {
                       aria-label="Message clinic on WhatsApp"
                     >
                       <i className="fa-brands fa-whatsapp"></i>
-                      <span>WhatsApp Concierge</span>
+                      <span>WhatsApp Support</span>
                     </a>
                   </div>
                 </div>
@@ -144,7 +144,7 @@ export default function About() {
                 As a clinical faculty instructor at <strong>Biodentium Academy</strong> teaching international dentists advanced porcelain veneer techniques, Dr. Guerra approaches every case as both a practitioner and an educator. Every exam begins with clear diagnostic photography, digital scanning, and an honest conversation about what your teeth genuinely need before any ceramic or restorative step is recommended.
               </p>
               <p className="mb-4">
-                To eliminate the communication gap common with outsourced dental labs, his practice integrates directly with <strong>Porcelainveneers LAB S.A.S.</strong>, alongside international clinical education collaborations in Spain and bilingual care serving patients traveling from the United States and worldwide.
+                To eliminate the communication gap common with outsourced dental labs, his practice integrates directly with <strong>Porcelainveneers LAB S.A.S.</strong>, alongside international clinical education collaborations in Spain and personalized care serving patients traveling from the United States and worldwide.
               </p>
 
               <div className="row g-3 mb-4">
@@ -281,10 +281,10 @@ export default function About() {
           <div className="bg-color-op-1 border rounded-1 p-4 p-md-5">
             <div className="row g-4 align-items-center">
               <div className="col-lg-8">
-                <div className="subtitle id-color mb-2">Patient Concierge &amp; Appointments</div>
+                <div className="subtitle id-color mb-2">Patient Support &amp; Appointments</div>
                 <h2 className="mb-2">Plan Your Visit or Virtual Smile Review With Dr. Guerra</h2>
                 <p className="text-muted mb-0">
-                  Clinic hours: <strong>{siteConfig.hours}</strong> · Bilingual support in English &amp; Español · Reach us directly at{' '}
+                  Clinic hours: <strong>{siteConfig.hours}</strong> · Reach us directly at{' '}
                   <a href={siteConfig.phoneHref} className="fw-600 text-dark">{siteConfig.phone}</a> or{' '}
                   <a href={`mailto:${siteConfig.email}`} className="fw-600 text-dark">{siteConfig.email}</a>.
                 </p>

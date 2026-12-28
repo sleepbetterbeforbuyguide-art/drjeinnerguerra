@@ -47,7 +47,7 @@ export default function NotFound() {
                 <h1 className="mb-3">We Couldn&apos;t Find That Page</h1>
 
                 <p className="mb-4 op-8" style={{ maxWidth: '520px' }}>
-                  The page you are looking for may have moved or been retired. Use the options below to return home, explore our porcelain veneer treatments, or schedule a bilingual consultation.
+                  The page you are looking for may have moved or been retired. Use the options below to return home, explore our porcelain veneer treatments, or schedule a consultation.
                 </p>
 
                 <div className="d-flex flex-wrap gap-3">
@@ -97,7 +97,7 @@ export default function NotFound() {
                 <img src="/images/icons/tooth-2.png" className="w-50px mb-3" alt="" />
                 <h3 className="h4 mb-2">Porcelain Veneers</h3>
                 <p className="mb-3 op-8 flex-grow-1">
-                  Ultra-thin lentes cerámicos &amp; Digital Smile Design crafted for natural aesthetics.
+                  Ultra-thin porcelain veneers &amp; Digital Smile Design crafted for natural aesthetics.
                 </p>
                 <Link href="/services/cosmetic-dentistry" className="btn-plus">
                   <i className="fa fa-plus"></i>
@@ -137,9 +137,9 @@ export default function NotFound() {
             <div className="col-lg-3 col-md-6">
               <div className="border p-4 rounded-1 h-100 d-flex flex-column bg-white">
                 <img src="/images/icons/tooth-3.png" className="w-50px mb-3" alt="" />
-                <h3 className="h4 mb-2">Contact Concierge</h3>
+                <h3 className="h4 mb-2">Contact Support</h3>
                 <p className="mb-3 op-8 flex-grow-1">
-                  Speak with our English &amp; Español team in Barranquilla or via WhatsApp.
+                  Speak with our English-speaking team directly or message us via WhatsApp.
                 </p>
                 <Link href="/contact" className="btn-plus">
                   <i className="fa fa-plus"></i>

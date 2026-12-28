@@ -120,7 +120,7 @@ export default function BlogArticleView({ post }: { post: BlogPost }) {
                     <div className="p-4 bg-dark text-light rounded-1 d-md-flex align-items-center justify-content-between">
                       <div className="mb-3 mb-md-0 me-md-3">
                         <h2 className="h4 mb-1 text-white">Ready for a Virtual Smile Assessment?</h2>
-                        <p className="mb-0 op-8">Send photos for a personalized porcelain veneer or Digital Smile Design review with Dr. Jeinner Guerra&apos;s bilingual team.</p>
+                        <p className="mb-0 op-8">Send photos for a personalized porcelain veneer or Digital Smile Design review with Dr. Jeinner Guerra&apos;s clinical team.</p>
                       </div>
                       <Link href="/booking" className="btn-main flex-shrink-0">
                         <span>Book Consultation</span>

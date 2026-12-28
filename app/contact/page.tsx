@@ -5,14 +5,14 @@ import { siteConfig } from '@/lib/siteConfig';
 import { buildBreadcrumbSchema, buildPageMetadata } from '@/lib/seo';
 
 export const metadata = buildPageMetadata({
-  title: 'Contact Dr. Jeinner Guerra — Bilingual Dental Concierge',
+  title: 'Contact Dr. Jeinner Guerra — Dental Scheduling & Support',
   description:
-    'Reach Dr. Jeinner Guerra’s clinic at 50 5th Ave, New York, NY 10011, USA or connect via WhatsApp (+1 (651) 314-3273) in English or Español.',
+    'Reach Dr. Jeinner Guerra’s clinic at 50 5th Ave, New York, NY 10011, USA or connect via WhatsApp (+1 (651) 314-3273) for appointments and support.',
   path: '/contact',
   keywords: [
     'contact Dr. Jeinner Guerra',
     'New York cosmetic dentist address',
-    'dental concierge WhatsApp',
+    'dental support WhatsApp',
   ],
 });
 
@@ -45,9 +45,9 @@ export default function Contact() {
           <div className="row g-4">
             <div className="col-lg-6">
               <div className="subtitle">Get In Touch · {siteConfig.languages}</div>
-              <h2 className="wow fadeInUp">Connect With Dr. Jeinner Guerra&apos;s Dental Concierge</h2>
+              <h2 className="wow fadeInUp">Connect With Dr. Jeinner Guerra&apos;s Patient Support Team</h2>
 
-              <p>Whether you are inquiring from the USA, Latin America, or Europe about porcelain veneers, Digital Smile Design, or virtual smile evaluations, our bilingual team is ready to assist you.</p>
+              <p>Whether you are inquiring from the USA, Latin America, or Europe about porcelain veneers, Digital Smile Design, or virtual smile evaluations, our team is ready to assist you.</p>
 
               <div className="row g-4 gx-5">
                 <div className="col-lg-6">
@@ -56,7 +56,7 @@ export default function Contact() {
                 </div>
 
                 <div className="col-lg-6">
-                  <div className="fw-bold text-dark"><i className="icofont-location-pin me-2 id-color-2"></i>Clinic &amp; Concierge</div>
+                  <div className="fw-bold text-dark"><i className="icofont-location-pin me-2 id-color-2"></i>Clinic Address</div>
                   {siteConfig.address}
                 </div>
 

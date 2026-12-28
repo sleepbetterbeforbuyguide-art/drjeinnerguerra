@@ -11,7 +11,7 @@ export const metadata = buildPageMetadata({
   path: '/blog',
   keywords: [
     'porcelain veneers guide',
-    'lentes ceramicos patient education',
+    'ultra-thin veneers patient education',
     'ProDentim dental guides',
     'E.max vs zirconia veneers',
     'oral microbiome daily care',

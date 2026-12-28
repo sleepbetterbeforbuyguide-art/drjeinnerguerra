@@ -7,7 +7,7 @@ import { buildBreadcrumbSchema, buildPageMetadata } from '@/lib/seo';
 export const metadata = buildPageMetadata({
   title: 'Book Smile Consultation — In-Clinic & Virtual USA Pre-Evaluation',
   description:
-    'Schedule your virtual smile photo evaluation or in-person porcelain veneer and Digital Smile Design appointment with Dr. Jeinner Guerra (English & Español).',
+    'Schedule your virtual smile photo evaluation or in-person porcelain veneer and Digital Smile Design appointment with Dr. Jeinner Guerra.',
   path: '/booking',
   keywords: [
     'book porcelain veneers consultation',

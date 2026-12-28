@@ -176,7 +176,7 @@ export default async function DynamicServiceCategoryPage({
           <div className="row g-4 align-items-center">
             <div className="col-md-9">
               <h2 className="mb-0 fs-32">Ready to Discuss Your Dental Care Plan?</h2>
-              <p className="mb-0">Schedule a bilingual consultation with Dr. Jeinner Guerra’s clinic or explore our patient reviews.</p>
+              <p className="mb-0">Schedule a consultation with Dr. Jeinner Guerra’s clinic or explore our patient reviews.</p>
             </div>
             <div className="col-lg-3 text-lg-end">
               <Link className="btn-main fx-slide btn-line" href="/booking">

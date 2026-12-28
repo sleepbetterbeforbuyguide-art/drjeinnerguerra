@@ -251,7 +251,7 @@ export default function RestorativeDentistry() {
                     Do you assist USA & international patients in English?
                   </div>
                   <div className="accordion-section-content" id="accordion-a3">
-                    Yes. Our bilingual clinical and concierge team communicates fluently in English and Español, coordinating virtual pre-evaluations before you travel.
+                    Yes. Our English-speaking clinical and support team coordinates virtual pre-evaluations before you travel.
                   </div>
                   <div className="accordion-section-title" data-tab="#accordion-a4">
                     What are my options for replacing missing teeth?

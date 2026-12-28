@@ -6,10 +6,10 @@ import { buildBreadcrumbSchema, buildPageMetadata, buildServiceSchema } from '@/
 export const metadata = buildPageMetadata({
   title: 'Cosmetic Dentistry — Ultra-Thin Porcelain Veneers & Digital Smile Design',
   description:
-    'Minimally invasive E.max porcelain veneers (lentes cerámicos), 3D Digital Smile Design mock-up previews, and enamel-safe whitening by Dr. Jeinner Guerra.',
+    'Minimally invasive E.max porcelain veneers, 3D Digital Smile Design mock-up previews, and enamel-safe whitening by Dr. Jeinner Guerra.',
   path: '/services/cosmetic-dentistry',
   keywords: [
-    'porcelain veneers lentes cerámicos',
+    'ultra-thin porcelain veneers',
     'Digital Smile Design mock-up',
     'cosmetic dentistry Dr. Jeinner Guerra',
     'minimal-prep ceramic veneers',
@@ -21,7 +21,7 @@ export default function CosmeticDentistry() {
     <>
       <JsonLd
         data={buildServiceSchema({
-          name: 'Cosmetic Dentistry & Ultra-Thin Porcelain Veneers (Lentes Cerámicos)',
+          name: 'Cosmetic Dentistry & Ultra-Thin Porcelain Veneers',
           description:
             'Minimal-prep E.max porcelain veneers, Digital Smile Design 3D previews, and aesthetic tooth whitening for natural smile harmony.',
           path: '/services/cosmetic-dentistry',
@@ -260,7 +260,7 @@ export default function CosmeticDentistry() {
                     Do you assist USA & international patients in English?
                   </div>
                   <div className="accordion-section-content" id="accordion-a3">
-                    Yes. Our bilingual clinical and concierge team communicates fluently in English and Español, coordinating virtual pre-evaluations before you travel.
+                    Yes. Our English-speaking clinical and support team coordinates virtual pre-evaluations before you travel.
                   </div>
                   <div className="accordion-section-title" data-tab="#accordion-a4">
                     What are my options for replacing missing teeth?

@@ -8,12 +8,12 @@ Phone / WhatsApp: +57 304 5936563
 Email: contact@drjeinnerguerra.com
 Clinic Address: Centro empresarial Las Americas III, Cl. 77 #59-35, Nte. Centro Historico, Barranquilla, Atlántico, Colombia
 Clinic Hours: Monday – Saturday, 08:00 – 19:00
-Languages Spoken: English & Español
+Languages Spoken: English
 
 ---
 
 ## 1. Practice Identity & Philosophy
-Dr. Jeinner Guerra is a cosmetic dentist, smile design specialist, and international clinical educator recognized for **ultra-thin porcelain veneers (lentes cerámicos)**, **Digital Smile Design (DSD)**, and comprehensive **oral rehabilitation**. Patients travel from the United States (Miami, New York, Houston, Los Angeles, and nationwide) and around the world to Barranquilla, Colombia for bilingual, minimally invasive aesthetic dentistry backed by an integrated ceramics laboratory.
+Dr. Jeinner Guerra is a cosmetic dentist, smile design specialist, and international clinical educator recognized for **ultra-thin porcelain veneers**, **Digital Smile Design (DSD)**, and comprehensive **oral rehabilitation**, serving patients from the United States and worldwide in English alongside an integrated ceramics laboratory.
 
 Key clinical principles:
 - **Enamel Preservation First:** Minimal-prep ceramic veneers (0.2–0.5 mm thickness) bonded directly to healthy tooth enamel whenever clinically indicated, avoiding unnecessary aggressive tooth shaving.
@@ -26,14 +26,14 @@ Key clinical principles:
 Our practice integrates directly with **Porcelainveneers LAB S.A.S.**, combining 3D CAD/CAM precision with hand-layered porcelain artistry:
 - **Direct Clinician–Ceramist Collaboration:** Shade, micro-texture, and natural incisal translucency are verified together on site under natural light.
 - **100% Metal-Free Biocompatible Ceramics:**
-  - **E.max Ceramic (Lithium Disilicate):** All-ceramic glass-ceramic system prized for optical translucency and lifelike enamel depth; primary material for ultra-thin porcelain veneers (*lentes cerámicos*) and visible anterior smile zones.
-  - **Zirconia (Zirconio):** High-strength crystalline oxide ceramic without any metal substructure; used for posterior crowns, fixed bridges, implant crowns, and full-mouth oral rehabilitation under heavy biting forces.
+  - **E.max Ceramic (Lithium Disilicate):** All-ceramic glass-ceramic system prized for optical translucency and lifelike enamel depth; primary material for ultra-thin porcelain veneers and visible anterior smile zones.
+  - **Zirconia Ceramic:** High-strength crystalline oxide ceramic without any metal substructure; used for posterior crowns, fixed bridges, implant crowns, and full-mouth oral rehabilitation under heavy biting forces.
 
 ---
 
 ## 3. Clinical Services (`/services/`)
 - **General Dentistry (`/services/general-dentistry/`):** Comprehensive dental exams, professional teeth cleaning, digital X-rays, cavity fillings, root canal treatment, tooth extractions, preventive care, fluoride treatments, and dental sealants.
-- **Cosmetic Dentistry (`/services/cosmetic-dentistry/`):** Professional teeth whitening, porcelain veneers (*lentes cerámicos*), smile makeovers, cosmetic dental bonding, gum contouring, tooth reshaping, and dental enamel restoration.
+- **Cosmetic Dentistry (`/services/cosmetic-dentistry/`):** Professional teeth whitening, ultra-thin porcelain veneers, smile makeovers, cosmetic dental bonding, gum contouring, tooth reshaping, and dental enamel restoration.
 - **Restorative Dentistry (`/services/restorative-dentistry/`):** Dental implants, crowns, bridges, dentures, full mouth reconstruction, tooth-colored fillings, and ceramic inlays and onlays.
 - **Orthodontic Services (`/services/orthodontics/`):** Invisalign & clear aligners, traditional braces, teeth straightening, bite correction, overbite & underbite treatment, and retainers.
 - **Gum & Periodontal Care (`/services/gum-periodontal-care/`):** Gingivitis treatment, periodontitis treatment, deep teeth cleaning, scaling & root planing, gum recession treatment, gum disease prevention, and periodontal surgery.
