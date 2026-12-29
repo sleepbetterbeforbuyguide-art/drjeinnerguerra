@@ -1,8 +1,59 @@
+import { Fragment } from 'react';
 import Link from 'next/link';
 import JsonLd from '@/components/JsonLd';
 import { getRelatedBlogPosts, type BlogPost } from '@/lib/blogPosts';
 import { siteConfig } from '@/lib/siteConfig';
 import { buildBreadcrumbSchema, buildPublisherSchema } from '@/lib/seo';
+
+function renderRichText(text: string) {
+  const pattern = /\[([^\]]+)\]\(([^)]+)\)/g;
+  const nodes: React.ReactNode[] = [];
+  let lastIndex = 0;
+  let match: RegExpExecArray | null;
+
+  while ((match = pattern.exec(text)) !== null) {
+    if (match.index > lastIndex) {
+      nodes.push(<Fragment key={`t-${lastIndex}`}>{text.slice(lastIndex, match.index)}</Fragment>);
+    }
+    const label = match[1];
+    const href = match[2];
+    if (href.startsWith('/')) {
+      nodes.push(
+        <Link key={`l-${match.index}`} href={href} className="id-color fw-semibold text-decoration-underline">
+          {label}
+        </Link>,
+      );
+    } else {
+      nodes.push(
+        <a
+          key={`e-${match.index}`}
+          href={href}
+          target="_blank"
+          rel="nofollow noopener noreferrer"
+          className="id-color fw-semibold text-decoration-underline"
+        >
+          {label}
+        </a>,
+      );
+    }
+    lastIndex = pattern.lastIndex;
+  }
+
+  if (lastIndex < text.length) {
+    nodes.push(<Fragment key={`t-${lastIndex}`}>{text.slice(lastIndex)}</Fragment>);
+  }
+
+  return nodes.length > 0 ? nodes : text;
+}
+
+const DEFAULT_REVIEW_CTA_COPY: Record<string, string> = {
+  'dentabiome-reviews':
+    'Read Dr. Jeinner Guerra’s complete clinical breakdown of DentaBiome—covering postbiotic strains, real buyer complaints, safety notes, competitor comparisons, and 60-day ClickBank refund terms.',
+  'provadent-reviews':
+    'Explore Dr. Jeinner Guerra’s full clinical evaluation of ProvaDent—ingredient review, BioFresh enzyme blend, pricing, safety notes, and refund terms.',
+  'prodentim-reviews':
+    'Explore clinical scoring, 3.5B CFU ingredients, side effects, 3 digital bonuses, and official bundle pricing in our full ProDentim review.',
+};
 
 export default function BlogArticleView({ post }: { post: BlogPost }) {
   const otherPosts = getRelatedBlogPosts(post, 4);
@@ -89,12 +140,12 @@ export default function BlogArticleView({ post }: { post: BlogPost }) {
                     <div key={section.heading} className="mb-4">
                       <h2 className="h3">{section.heading}</h2>
                       {section.paragraphs.map((para, idx) => (
-                        <p key={idx}>{para}</p>
+                        <p key={idx}>{renderRichText(para)}</p>
                       ))}
                       {section.bullets && (
                         <ul className="ul-check mb-3">
                           {section.bullets.map((bullet, bIdx) => (
-                            <li key={bIdx}>{bullet}</li>
+                            <li key={bIdx}>{renderRichText(bullet)}</li>
                           ))}
                         </ul>
                       )}
@@ -110,10 +161,14 @@ export default function BlogArticleView({ post }: { post: BlogPost }) {
                     <div className="p-4 bg-dark text-light rounded-1 d-md-flex align-items-center justify-content-between">
                       <div className="mb-3 mb-md-0 me-md-3">
                         <h2 className="h4 mb-1 text-white">Want the Complete Dentist Verdict?</h2>
-                        <p className="mb-0 op-8">Explore clinical scoring, 3.5B CFU ingredients, side effects, 3 digital bonuses, and official bundle pricing in our full ProDentim review.</p>
+                        <p className="mb-0 op-8">
+                          {post.relatedReviewSummary ||
+                            DEFAULT_REVIEW_CTA_COPY[post.relatedReviewSlug] ||
+                            DEFAULT_REVIEW_CTA_COPY['prodentim-reviews']}
+                        </p>
                       </div>
                       <Link href={`/reviews/${post.relatedReviewSlug}`} className="btn-main flex-shrink-0">
-                        <span>{post.relatedReviewLabel || 'Read Full ProDentim Review'}</span>
+                        <span>{post.relatedReviewLabel || 'Read Full Dentist Review'}</span>
                       </Link>
                     </div>
                   ) : (
@@ -161,6 +216,7 @@ export default function BlogArticleView({ post }: { post: BlogPost }) {
               <div className="widget widget_tags">
                 <h2 className="h4">Topics</h2>
                 <ul>
+                  <li><Link href="/reviews/dentabiome-reviews">DentaBiome Dentist Review</Link></li>
                   <li><Link href="/reviews/prodentim-reviews">ProDentim Dentist Review</Link></li>
                   <li><Link href="/services/cosmetic-dentistry">Porcelain Veneers</Link></li>
                   <li><Link href="/materials">E.max &amp; Zirconia Lab</Link></li>

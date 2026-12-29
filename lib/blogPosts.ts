@@ -23,6 +23,7 @@ export interface BlogPost {
   imageAlt: string;
   relatedReviewSlug?: string;
   relatedReviewLabel?: string;
+  relatedReviewSummary?: string;
   excerpt: string;
   intro: string;
   sections: BlogSection[];
