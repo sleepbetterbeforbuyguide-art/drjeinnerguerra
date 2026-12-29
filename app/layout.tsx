@@ -241,7 +241,7 @@ export default function RootLayout({
                     <li><Link href="/services/cosmetic-dentistry">Digital Smile Design</Link></li>
                     <li><Link href="/services/restorative-dentistry">Oral Rehabilitation</Link></li>
                     <li><Link href="/services/general-dentistry">General Dentistry</Link></li>
-                    <li><Link href="/services/preventive-dentistry">Preventive Dentistry</Link></li>
+                    <li><Link href="/services/gum-periodontal-care">Gum &amp; Periodontal Care</Link></li>
                     <li><Link href="/services/orthodontics">Orthodontics</Link></li>
                 </ul>
 

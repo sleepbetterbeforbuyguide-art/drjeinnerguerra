@@ -14,7 +14,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/services/cosmetic-dentistry/',
     '/services/restorative-dentistry/',
     '/services/orthodontics/',
-    '/services/preventive-dentistry/',
     '/services/gum-periodontal-care/',
     '/services/pediatric-dentistry/',
     '/services/oral-surgery-emergency-care/',
