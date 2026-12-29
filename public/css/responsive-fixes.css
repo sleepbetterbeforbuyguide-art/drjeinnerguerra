@@ -106,6 +106,55 @@ header.header-mobile.header-light.smaller {
   visibility: visible !important;
 }
 
+/* Editorial Product Review Hub Cards (/reviews/) */
+.review-hub-card {
+  border-color: #e2e8f0 !important;
+  box-shadow: 0 4px 16px rgba(16, 36, 75, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.review-hub-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(16, 36, 75, 0.09);
+  border-color: #cbd5e1 !important;
+}
+
+.review-category-ribbon {
+  display: inline-block;
+  background: #4a7cd2;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+  padding: 7px 14px;
+  border-radius: 3px;
+  text-transform: uppercase;
+  box-shadow: 0 3px 10px rgba(74, 124, 210, 0.25);
+}
+
+.review-read-link {
+  display: inline-flex;
+  align-items: center;
+  color: #4a7cd2 !important;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none !important;
+  transition: color 0.15s ease, transform 0.15s ease;
+}
+
+.review-read-link:hover {
+  color: #10244b !important;
+}
+
+.review-read-link:hover i {
+  transform: translateX(3px);
+}
+
+.review-read-link i {
+  transition: transform 0.15s ease;
+}
+
 /* Guarantee visible buttons across all light & dark sections on desktop and mobile */
 .btn-main,
 a.btn-main,

@@ -32,9 +32,9 @@ export default function ReviewsPage() {
           <div className="row align-items-center">
             <div className="col-lg-12">
               <div className="subtitle mb-2">Evidence-Based Oral Health Evaluations</div>
-              <h1 className="wow fadeInUp">Dental Supplement Reviews</h1>
+              <h1>Dental Supplement Reviews</h1>
               <div className="border-bottom my-3"></div>
-              <ul className="crumb wow fadeInDown">
+              <ul className="crumb">
                 <li><Link href="/">Home</Link></li>
                 <li className="active">Dental Reviews</li>
               </ul>
